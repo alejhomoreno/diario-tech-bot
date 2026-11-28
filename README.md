@@ -5,7 +5,7 @@
 ### 🛠️ Built with:
 <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg'></code>
 
-📅 **Last Update:** 2026-11-28 20:46 (UTC)
+📅 **Last Update:** 2026-11-28 23:08 (UTC)
 
 ---
 
@@ -24,8 +24,8 @@
 ## 🔖 Top Devops
 
 * **[Our infrastructure was code. We still deployed by hand](https://dev.to/ahi/our-infrastructure-was-code-we-still-deployed-by-hand-3ddm)** — **2** 👍 · 2 💬
+* **[I killed a SQLite writer mid-commit to see what would survive](https://dev.to/alexgeorgiev17/i-killed-a-sqlite-writer-mid-commit-to-see-what-would-survive-b38)** — **1** 👍 · 2 💬
 * **[My AI Agent Kept Pushing Broken Releases Without Asking—So I Built a Hardware Lock to Stop It (git-oops v1.2.1)](https://dev.to/hao610/my-ai-agent-kept-pushing-broken-releases-without-asking-so-i-built-a-hardware-lock-to-stop-it-2k85)** — **1** 👍 · 2 💬
-* **[I killed a SQLite writer mid-commit to see what would survive](https://dev.to/alexgeorgiev17/i-killed-a-sqlite-writer-mid-commit-to-see-what-would-survive-b38)** — **1** 👍 · 1 💬
 
 ## 🔖 Top Networking
 
@@ -33,4 +33,4 @@
 * **[A Python Session Is Not a Proxy Session: Build a Local Lab to See Why](https://dev.to/ipgleamoversea/a-python-session-is-not-a-proxy-session-build-a-local-lab-to-see-why-5d92)** — **0** 👍 · 1 💬
 * **[Fix SNMP Timeout: No Response in snmpwalk and snmpget](https://dev.to/chamav/fix-snmp-timeout-no-response-in-snmpwalk-and-snmpget-ccp)** — **0** 👍 · 1 💬
 
-<!-- Log-ID: 2026-11-28T20:46:46.193113+00:00 -->
+<!-- Log-ID: 2026-11-28T23:08:22.751732+00:00 -->
