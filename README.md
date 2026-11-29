@@ -5,7 +5,7 @@
 ### 🛠️ Built with:
 <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg'></code>
 
-📅 **Last Update:** 2026-11-29 21:10 (UTC)
+📅 **Last Update:** 2026-11-29 23:31 (UTC)
 
 ---
 
@@ -23,8 +23,8 @@
 
 ## 🔖 Top Devops
 
-* **[Who Pages You When Your Incident Bot Breaks?](https://dev.to/le_beltagy/who-pages-you-when-your-incident-bot-breaks-19g3)** — **8** 👍 · 0 💬
-* **[Render vs Railway free tiers: they both sleep, for opposite reasons (measured)](https://dev.to/leksitech/render-vs-railway-free-tiers-they-both-sleep-for-opposite-reasons-measured-5a7d)** — **2** 👍 · 1 💬
+* **[Who Pages You When Your Incident Bot Breaks?](https://dev.to/le_beltagy/who-pages-you-when-your-incident-bot-breaks-19g3)** — **9** 👍 · 0 💬
+* **[📐 Diagram-as-Code: Graphviz HTML Labels to Match Existing Visuals](https://dev.to/zenika/diagram-as-code-graphviz-html-labels-to-match-existing-visuals-48b4)** — **5** 👍 · 0 💬
 * **[Three bugs that only appeared in production (and how I found them)](https://dev.to/panagiotis_panageas/three-bugs-that-only-appeared-in-production-and-how-i-found-them-3j09)** — **1** 👍 · 0 💬
 
 ## 🔖 Top Networking
@@ -33,4 +33,4 @@
 * **[Inside AWS Fargate Networking: What Happens When Your Container Starts](https://dev.to/shawmeer22/inside-aws-fargate-networking-what-happens-when-your-container-starts-3gog)** — **1** 👍 · 0 💬
 * **[A DLNA control point in Kotlin: discovery and eight SOAP actions](https://dev.to/yonto/a-dlna-control-point-in-kotlin-discovery-and-eight-soap-actions-4ghb)** — **0** 👍 · 0 💬
 
-<!-- Log-ID: 2026-11-29T21:10:35.503172+00:00 -->
+<!-- Log-ID: 2026-11-29T23:31:54.651655+00:00 -->
