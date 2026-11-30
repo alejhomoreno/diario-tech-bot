@@ -5,14 +5,14 @@
 ### 🛠️ Built with:
 <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg'></code>
 
-📅 **Last Update:** 2026-11-29 23:31 (UTC)
+📅 **Last Update:** 2026-11-30 03:57 (UTC)
 
 ---
 
 ## 🔖 Top Java
 
-* **[Our flaky-test rule had a hole: the PR that makes a test flaky (and two more "nothing happened" guards)](https://dev.to/sweety717/our-flaky-test-rule-had-a-hole-the-pr-that-makes-a-test-flaky-and-two-more-nothing-happened-3abf)** — **2** 👍 · 1 💬
-* **[Build a Multi-Tenant SaaS Backend That Can't Leak One Customer Into Another](https://dev.to/codenameone/build-a-multi-tenant-saas-backend-that-cant-leak-one-customer-into-another-47i9)** — **1** 👍 · 0 💬
+* **[Build a Multi-Tenant SaaS Backend That Can't Leak One Customer Into Another](https://dev.to/codenameone/build-a-multi-tenant-saas-backend-that-cant-leak-one-customer-into-another-47i9)** — **6** 👍 · 0 💬
+* **[IntelliJ IDEA's Java and Kotlin Engine Hits 1.0 in VS Code and Cursor](https://dev.to/mango7777/intellij-ideas-java-and-kotlin-engine-hits-10-in-vs-code-and-cursor-6c7)** — **1** 👍 · 1 💬
 * **[Java Security Code Review: Sinks and Pitfalls](https://dev.to/securitystefan/java-security-code-review-sinks-and-pitfalls-38fc)** — **1** 👍 · 0 💬
 
 ## 🔖 Top Keycloak
@@ -23,9 +23,9 @@
 
 ## 🔖 Top Devops
 
-* **[Who Pages You When Your Incident Bot Breaks?](https://dev.to/le_beltagy/who-pages-you-when-your-incident-bot-breaks-19g3)** — **9** 👍 · 0 💬
-* **[📐 Diagram-as-Code: Graphviz HTML Labels to Match Existing Visuals](https://dev.to/zenika/diagram-as-code-graphviz-html-labels-to-match-existing-visuals-48b4)** — **5** 👍 · 0 💬
-* **[Three bugs that only appeared in production (and how I found them)](https://dev.to/panagiotis_panageas/three-bugs-that-only-appeared-in-production-and-how-i-found-them-3j09)** — **1** 👍 · 0 💬
+* **[Who Pages You When Your Incident Bot Breaks?](https://dev.to/le_beltagy/who-pages-you-when-your-incident-bot-breaks-19g3)** — **14** 👍 · 3 💬
+* **[📐 Diagram-as-Code: Graphviz HTML Labels to Match Existing Visuals](https://dev.to/zenika/diagram-as-code-graphviz-html-labels-to-match-existing-visuals-48b4)** — **5** 👍 · 1 💬
+* **[Why your EKS node shows 110 Pods when the formula says 234](https://dev.to/nthuy25/why-your-eks-node-shows-110-pods-when-the-formula-says-234-49og)** — **1** 👍 · 2 💬
 
 ## 🔖 Top Networking
 
@@ -33,4 +33,4 @@
 * **[Inside AWS Fargate Networking: What Happens When Your Container Starts](https://dev.to/shawmeer22/inside-aws-fargate-networking-what-happens-when-your-container-starts-3gog)** — **1** 👍 · 0 💬
 * **[A DLNA control point in Kotlin: discovery and eight SOAP actions](https://dev.to/yonto/a-dlna-control-point-in-kotlin-discovery-and-eight-soap-actions-4ghb)** — **0** 👍 · 0 💬
 
-<!-- Log-ID: 2026-11-29T23:31:54.651655+00:00 -->
+<!-- Log-ID: 2026-11-30T03:57:51.033888+00:00 -->
