@@ -5,15 +5,15 @@
 ### 🛠️ Built with:
 <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg'></code>
 
-📅 **Last Update:** 2026-11-30 03:57 (UTC)
+📅 **Last Update:** 2026-12-01 03:37 (UTC)
 
 ---
 
 ## 🔖 Top Java
 
-* **[Build a Multi-Tenant SaaS Backend That Can't Leak One Customer Into Another](https://dev.to/codenameone/build-a-multi-tenant-saas-backend-that-cant-leak-one-customer-into-another-47i9)** — **6** 👍 · 0 💬
-* **[IntelliJ IDEA's Java and Kotlin Engine Hits 1.0 in VS Code and Cursor](https://dev.to/mango7777/intellij-ideas-java-and-kotlin-engine-hits-10-in-vs-code-and-cursor-6c7)** — **1** 👍 · 1 💬
-* **[Java Security Code Review: Sinks and Pitfalls](https://dev.to/securitystefan/java-security-code-review-sinks-and-pitfalls-38fc)** — **1** 👍 · 0 💬
+* **[O que mudou no AWS Transform e o que espero ver no re:Invent](https://dev.to/dati-labs/o-que-mudou-no-aws-transform-e-o-que-espero-ver-no-reinvent-5329)** — **2** 👍 · 0 💬
+* **[Anthropic's Quantum Lattice Attack: What Changes for Your Post-Quantum Migration](https://dev.to/jamilxt/anthropics-quantum-lattice-attack-what-changes-for-your-post-quantum-migration-547d)** — **1** 👍 · 1 💬
+* **[JDBC Mapping Without Reflection: Up to 117 Faster Than Spring JDBC](https://dev.to/hannyu/jdbc-mapping-without-reflection-up-to-117x-faster-than-spring-jdbc-29k)** — **1** 👍 · 1 💬
 
 ## 🔖 Top Keycloak
 
@@ -23,14 +23,14 @@
 
 ## 🔖 Top Devops
 
-* **[Who Pages You When Your Incident Bot Breaks?](https://dev.to/le_beltagy/who-pages-you-when-your-incident-bot-breaks-19g3)** — **14** 👍 · 3 💬
-* **[📐 Diagram-as-Code: Graphviz HTML Labels to Match Existing Visuals](https://dev.to/zenika/diagram-as-code-graphviz-html-labels-to-match-existing-visuals-48b4)** — **5** 👍 · 1 💬
-* **[Why your EKS node shows 110 Pods when the formula says 234](https://dev.to/nthuy25/why-your-eks-node-shows-110-pods-when-the-formula-says-234-49og)** — **1** 👍 · 2 💬
+* **[I Built a Jury for Pull Requests: What Fly.io Sprites Taught Me About "Tests Pass"](https://dev.to/singhamandeep007/i-built-a-jury-for-pull-requests-what-flyio-sprites-taught-me-about-tests-pass-103p)** — **9** 👍 · 2 💬
+* **[My nightly backup job had been green for months. I never restored it once.](https://dev.to/thegdsks/my-nightly-backup-job-had-been-green-for-months-i-never-restored-it-once-3mbg)** — **6** 👍 · 1 💬
+* **[You Don't Need Docker, Redis or a Queue to Run a Real Product](https://dev.to/elliot_brenya/you-dont-need-docker-redis-or-a-queue-to-run-a-real-product-2mm1)** — **1** 👍 · 1 💬
 
 ## 🔖 Top Networking
 
-* **[The hacker group bmulclan has launched a campaign](https://dev.to/cyberstories123/the-hacker-group-bmulclan-has-launched-a-campaign-5ai0)** — **20** 👍 · 2 💬
-* **[Inside AWS Fargate Networking: What Happens When Your Container Starts](https://dev.to/shawmeer22/inside-aws-fargate-networking-what-happens-when-your-container-starts-3gog)** — **1** 👍 · 0 💬
-* **[A DLNA control point in Kotlin: discovery and eight SOAP actions](https://dev.to/yonto/a-dlna-control-point-in-kotlin-discovery-and-eight-soap-actions-4ghb)** — **0** 👍 · 0 💬
+* **[Default-deny egress silently breaks DNS. I timed how each client fails (Go waits 40s)](https://dev.to/fancyapps/default-deny-egress-silently-breaks-dns-i-timed-how-each-client-fails-go-waits-40s-5do2)** — **0** 👍 · 2 💬
+* **[6 Nmap Scans I Actually Use](https://dev.to/nixbitlabs/6-nmap-scans-i-actually-use-133g)** — **0** 👍 · 0 💬
+* **[DNS TTL Propagation Math: Why Negative Caching Stalls Cutovers](https://dev.to/netengineerlabcom/dns-ttl-propagation-math-why-negative-caching-stalls-cutovers-2jod)** — **0** 👍 · 0 💬
 
-<!-- Log-ID: 2026-11-30T03:57:51.033888+00:00 -->
+<!-- Log-ID: 2026-12-01T03:37:14.666057+00:00 -->
