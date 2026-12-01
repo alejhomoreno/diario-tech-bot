@@ -5,15 +5,15 @@
 ### 🛠️ Built with:
 <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg'></code>
 
-📅 **Last Update:** 2026-12-01 03:37 (UTC)
+📅 **Last Update:** 2026-12-01 08:11 (UTC)
 
 ---
 
 ## 🔖 Top Java
 
 * **[O que mudou no AWS Transform e o que espero ver no re:Invent](https://dev.to/dati-labs/o-que-mudou-no-aws-transform-e-o-que-espero-ver-no-reinvent-5329)** — **2** 👍 · 0 💬
+* **[JDBC Mapping Without Reflection: Up to 117 Faster Than Spring JDBC](https://dev.to/hannyu/jdbc-mapping-without-reflection-up-to-117x-faster-than-spring-jdbc-29k)** — **1** 👍 · 2 💬
 * **[Anthropic's Quantum Lattice Attack: What Changes for Your Post-Quantum Migration](https://dev.to/jamilxt/anthropics-quantum-lattice-attack-what-changes-for-your-post-quantum-migration-547d)** — **1** 👍 · 1 💬
-* **[JDBC Mapping Without Reflection: Up to 117 Faster Than Spring JDBC](https://dev.to/hannyu/jdbc-mapping-without-reflection-up-to-117x-faster-than-spring-jdbc-29k)** — **1** 👍 · 1 💬
 
 ## 🔖 Top Keycloak
 
@@ -23,9 +23,9 @@
 
 ## 🔖 Top Devops
 
-* **[I Built a Jury for Pull Requests: What Fly.io Sprites Taught Me About "Tests Pass"](https://dev.to/singhamandeep007/i-built-a-jury-for-pull-requests-what-flyio-sprites-taught-me-about-tests-pass-103p)** — **9** 👍 · 2 💬
-* **[My nightly backup job had been green for months. I never restored it once.](https://dev.to/thegdsks/my-nightly-backup-job-had-been-green-for-months-i-never-restored-it-once-3mbg)** — **6** 👍 · 1 💬
-* **[You Don't Need Docker, Redis or a Queue to Run a Real Product](https://dev.to/elliot_brenya/you-dont-need-docker-redis-or-a-queue-to-run-a-real-product-2mm1)** — **1** 👍 · 1 💬
+* **[My nightly backup job had been green for months. I never restored it once.](https://dev.to/thegdsks/my-nightly-backup-job-had-been-green-for-months-i-never-restored-it-once-3mbg)** — **8** 👍 · 2 💬
+* **[AI+SQLazy: From SQL Novice to Expert](https://dev.to/esproc_spl/aisqlazy-from-sql-novice-to-expert-4nfc)** — **6** 👍 · 0 💬
+* **[Nextcloud "access through untrusted domain": fix](https://dev.to/mikweb2025design/nextcloud-access-through-untrusted-domain-fix-5090)** — **2** 👍 · 1 💬
 
 ## 🔖 Top Networking
 
@@ -33,4 +33,4 @@
 * **[6 Nmap Scans I Actually Use](https://dev.to/nixbitlabs/6-nmap-scans-i-actually-use-133g)** — **0** 👍 · 0 💬
 * **[DNS TTL Propagation Math: Why Negative Caching Stalls Cutovers](https://dev.to/netengineerlabcom/dns-ttl-propagation-math-why-negative-caching-stalls-cutovers-2jod)** — **0** 👍 · 0 💬
 
-<!-- Log-ID: 2026-12-01T03:37:14.666057+00:00 -->
+<!-- Log-ID: 2026-12-01T08:11:22.140063+00:00 -->
