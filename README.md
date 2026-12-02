@@ -5,32 +5,32 @@
 ### 🛠️ Built with:
 <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg'></code>
 
-📅 **Last Update:** 2026-12-01 11:30 (UTC)
+📅 **Last Update:** 2026-12-02 11:36 (UTC)
 
 ---
 
 ## 🔖 Top Java
 
-* **[How Do Servers Handle Thousands of Requests? Understanding Event Loops, epoll, and Virtual Threads](https://dev.to/witcher_1001/how-do-servers-handle-thousands-of-requests-understanding-event-loops-epoll-and-virtual-threads-249n)** — **2** 👍 · 0 💬
-* **[O que mudou no AWS Transform e o que espero ver no re:Invent](https://dev.to/dati-labs/o-que-mudou-no-aws-transform-e-o-que-espero-ver-no-reinvent-5329)** — **2** 👍 · 0 💬
-* **[JDBC Mapping Without Reflection: Up to 117 Faster Than Spring JDBC](https://dev.to/hannyu/jdbc-mapping-without-reflection-up-to-117x-faster-than-spring-jdbc-29k)** — **1** 👍 · 2 💬
+* **[I built a keyboard-driven code editor in JavaFX, and AI has been key to building it](https://dev.to/adriandeleon/i-built-a-keyboard-driven-code-editor-in-javafx-and-ai-has-been-key-to-building-it-509k)** — **1** 👍 · 0 💬
+* **[Threads e Concorrência em Java: dos fundamentos às Virtual Threads](https://dev.to/vitorhabn/threads-e-concorrencia-em-java-dos-fundamentos-as-virtual-threads-44d5)** — **0** 👍 · 1 💬
+* **[From Kubernetes to OpenJDK: Investigating a timing issue on Windows](https://dev.to/flrnd/from-kubernetes-to-openjdk-investigating-a-timing-issue-on-windows-1b4p)** — **0** 👍 · 0 💬
 
 ## 🔖 Top Keycloak
 
-* **[JWT Says ‘Admin’. Should Your API Believe It?](https://dev.to/hadil/jwt-says-admin-should-your-api-believe-it-4m4m)** — **102** 👍 · 16 💬
+* **[JWT Says ‘Admin’. Should Your API Believe It?](https://dev.to/hadil/jwt-says-admin-should-your-api-believe-it-4m4m)** — **103** 👍 · 16 💬
 * **[How to Add Login, SSO, and MFA to a Next.js SaaS with Managed Keycloak](https://dev.to/hadil/how-to-add-login-sso-and-mfa-to-a-nextjs-saas-with-managed-keycloak-56dj)** — **95** 👍 · 2 💬
-* **[Your Login Works. Now Prove Who Did What](https://dev.to/hadil/your-login-works-now-prove-who-did-what-26p5)** — **83** 👍 · 21 💬
+* **[Enterprise SSO for B2B SaaS: How to Prepare Before Your First Big Customer Asks](https://dev.to/hadil/enterprise-sso-for-b2b-saas-how-to-prepare-before-your-first-big-customer-asks-50p6)** — **80** 👍 · 7 💬
 
 ## 🔖 Top Devops
 
-* **[My nightly backup job had been green for months. I never restored it once.](https://dev.to/thegdsks/my-nightly-backup-job-had-been-green-for-months-i-never-restored-it-once-3mbg)** — **9** 👍 · 2 💬
-* **[Pointing two hundred connections at a managed Postgres connection pool](https://dev.to/remdore/pointing-two-hundred-connections-at-a-managed-postgres-connection-pool-1af3)** — **5** 👍 · 2 💬
-* **[How long Traefik keeps routing to a backend that's already gone](https://dev.to/alexgeorgiev17/how-long-traefik-keeps-routing-to-a-backend-thats-already-gone-24jp)** — **5** 👍 · 0 💬
+* **[La sécurité sacrifiée au lancement d’un projet](https://dev.to/onepoint/la-securite-sacrifiee-au-lancement-dun-projet-44dj)** — **3** 👍 · 0 💬
+* **[Why Docker Silently Turns Your Missing Config File Into an Empty Directory](https://dev.to/hoagminh/why-docker-silently-turns-your-missing-config-file-into-an-empty-directory-1l5g)** — **2** 👍 · 1 💬
+* **[Your agent takes the easy PRs. Your reviewers get only the hard ones](https://dev.to/humanonmute401/your-agent-takes-the-easy-prs-your-reviewers-get-only-the-hard-ones-1hdc)** — **1** 👍 · 1 💬
 
 ## 🔖 Top Networking
 
-* **[Default-deny egress silently breaks DNS. I timed how each client fails (Go waits 40s)](https://dev.to/fancyapps/default-deny-egress-silently-breaks-dns-i-timed-how-each-client-fails-go-waits-40s-5do2)** — **0** 👍 · 2 💬
-* **[6 Nmap Scans I Actually Use](https://dev.to/nixbitlabs/6-nmap-scans-i-actually-use-133g)** — **0** 👍 · 0 💬
-* **[DNS TTL Propagation Math: Why Negative Caching Stalls Cutovers](https://dev.to/netengineerlabcom/dns-ttl-propagation-math-why-negative-caching-stalls-cutovers-2jod)** — **0** 👍 · 0 💬
+* **[We tried to keep AI agents out of a 24-hour CTF final. Here is what worked, what broke, and what never could](https://dev.to/hi3ris/we-tried-to-keep-ai-agents-out-of-a-24-hour-ctf-final-here-is-what-worked-what-broke-and-what-3bpo)** — **1** 👍 · 2 💬
+* **[Founder Networking Strategies to Build Business Connections](https://dev.to/sujal_1d6991a8898407db278/founder-networking-strategies-to-build-business-connections-2kh5)** — **1** 👍 · 0 💬
+* **[Surviving iOS NetworkExtension's 50 MB Jetsam Limit with a Go Core](https://dev.to/moeinsadraei/surviving-ios-networkextensions-50-mb-jetsam-limit-with-a-go-core-he4)** — **0** 👍 · 1 💬
 
-<!-- Log-ID: 2026-12-01T11:30:30.614585+00:00 -->
+<!-- Log-ID: 2026-12-02T11:36:45.342978+00:00 -->
