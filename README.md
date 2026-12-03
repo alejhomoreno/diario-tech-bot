@@ -5,7 +5,7 @@
 ### 🛠️ Built with:
 <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg'></code>
 
-📅 **Last Update:** 2026-12-03 19:09 (UTC)
+📅 **Last Update:** 2026-12-03 21:59 (UTC)
 
 ---
 
@@ -23,9 +23,9 @@
 
 ## 🔖 Top Devops
 
-* **[What this week's quantum-safe SSH warning means for my own servers](https://dev.to/alexgeorgiev17/what-this-weeks-quantum-safe-ssh-warning-means-for-my-own-servers-37h9)** — **10** 👍 · 1 💬
-* **[One Claude Code session supervised another. It wouldn't relay my approval to write to prod.](https://dev.to/pierrelaurentmedori/one-claude-code-session-supervised-another-it-wouldnt-relay-my-approval-to-write-to-prod-5d6i)** — **7** 👍 · 3 💬
-* **[Day 98: A Route to a Table and a Requirement That Looked Like Filler](https://dev.to/ndcodes/day-98-a-route-to-a-table-and-a-requirement-that-looked-like-filler-1b5c)** — **4** 👍 · 0 💬
+* **[What this week's quantum-safe SSH warning means for my own servers](https://dev.to/alexgeorgiev17/what-this-weeks-quantum-safe-ssh-warning-means-for-my-own-servers-37h9)** — **10** 👍 · 2 💬
+* **[One Claude Code session supervised another. It wouldn't relay my approval to write to prod.](https://dev.to/pierrelaurentmedori/one-claude-code-session-supervised-another-it-wouldnt-relay-my-approval-to-write-to-prod-5d6i)** — **8** 👍 · 4 💬
+* **[I built a lightweight Coolify-style PaaS: one Go binary, ~200 MB idle, no Postgres to babysit](https://dev.to/thegdsks/i-built-a-lightweight-coolify-style-paas-one-go-binary-200-mb-idle-no-postgres-to-babysit-5168)** — **5** 👍 · 0 💬
 
 ## 🔖 Top Networking
 
@@ -33,4 +33,4 @@
 * **[Our first measurement report: 33 studies from a $1 VPS host](https://dev.to/sarrph/our-first-measurement-report-33-studies-from-a-1-vps-host-106p)** — **0** 👍 · 1 💬
 * **[Fix IONOS VPS Network Connectivity After the December 2026 Outage](https://dev.to/emmadscodes/fix-ionos-vps-network-connectivity-after-the-december-2026-outage-45o4)** — **0** 👍 · 0 💬
 
-<!-- Log-ID: 2026-12-03T19:09:22.305874+00:00 -->
+<!-- Log-ID: 2026-12-03T21:59:03.943932+00:00 -->
