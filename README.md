@@ -5,15 +5,15 @@
 ### 🛠️ Built with:
 <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg'></code>
 
-📅 **Last Update:** 2026-12-02 18:00 (UTC)
+📅 **Last Update:** 2026-12-03 15:40 (UTC)
 
 ---
 
 ## 🔖 Top Java
 
 * **[Natural/Adabas to Java: 7 Hidden Risks in Legacy Code Conversion](https://dev.to/quokkalabs/naturaladabas-to-java-7-hidden-risks-in-legacy-code-conversion-4b4p)** — **6** 👍 · 0 💬
-* **[Flowcharts, Node Editors and Kanban Boards Are Now Standard Components](https://dev.to/codenameone/flowcharts-node-editors-and-kanban-boards-are-now-standard-components-46g5)** — **1** 👍 · 0 💬
-* **[I built a keyboard-driven code editor in JavaFX, and AI has been key to building it](https://dev.to/adriandeleon/i-built-a-keyboard-driven-code-editor-in-javafx-and-ai-has-been-key-to-building-it-509k)** — **1** 👍 · 0 💬
+* **[Deserialization of Untrusted Data](https://dev.to/cybergp/deserialization-of-untrusted-data-3mhj)** — **1** 👍 · 0 💬
+* **[Spring AI : Advisors: What Leaves Your App, What Gets Logged, and What You Pay For](https://dev.to/iamrohit0229/spring-ai-advisors-what-leaves-your-app-what-gets-logged-and-what-you-pay-for-1oab)** — **1** 👍 · 0 💬
 
 ## 🔖 Top Keycloak
 
@@ -23,14 +23,14 @@
 
 ## 🔖 Top Devops
 
-* **[My read-only AI agent found 3 AWS root causes in seconds. Then I learned why it was never wrong.](https://dev.to/aws-builders/my-read-only-ai-agent-found-3-aws-root-causes-in-seconds-then-i-learned-why-it-was-never-wrong-1odd)** — **12** 👍 · 3 💬
-* **[Binary and Bytes Explained: Flip the Bits Yourself and See Why Your 1 TB Disk Shows 931 GB](https://dev.to/devopsdaily/binary-and-bytes-explained-flip-the-bits-yourself-and-see-why-your-1-tb-disk-shows-931-gb-3log)** — **10** 👍 · 0 💬
-* **[Why Docker Silently Turns Your Missing Config File Into an Empty Directory](https://dev.to/hoagminh/why-docker-silently-turns-your-missing-config-file-into-an-empty-directory-1l5g)** — **3** 👍 · 12 💬
+* **[My read-only AI agent found 3 AWS root causes in seconds. Then I learned why it was never wrong.](https://dev.to/aws-builders/my-read-only-ai-agent-found-3-aws-root-causes-in-seconds-then-i-learned-why-it-was-never-wrong-1odd)** — **31** 👍 · 15 💬
+* **[What this week's quantum-safe SSH warning means for my own servers](https://dev.to/alexgeorgiev17/what-this-weeks-quantum-safe-ssh-warning-means-for-my-own-servers-37h9)** — **9** 👍 · 1 💬
+* **[One Claude Code session supervised another. It wouldn't relay my approval to write to prod.](https://dev.to/pierrelaurentmedori/one-claude-code-session-supervised-another-it-wouldnt-relay-my-approval-to-write-to-prod-5d6i)** — **6** 👍 · 0 💬
 
 ## 🔖 Top Networking
 
-* **[We tried to keep AI agents out of a 24-hour CTF final. Here is what worked, what broke, and what never could](https://dev.to/hi3ris/we-tried-to-keep-ai-agents-out-of-a-24-hour-ctf-final-here-is-what-worked-what-broke-and-what-3bpo)** — **1** 👍 · 2 💬
-* **[Founder Networking Strategies to Build Business Connections](https://dev.to/sujal_1d6991a8898407db278/founder-networking-strategies-to-build-business-connections-2kh5)** — **1** 👍 · 0 💬
-* **[Surviving iOS NetworkExtension's 50 MB Jetsam Limit with a Go Core](https://dev.to/moeinsadraei/surviving-ios-networkextensions-50-mb-jetsam-limit-with-a-go-core-he4)** — **0** 👍 · 1 💬
+* **[Calling Amazon Bedrock from a Private VPC Without Internet Access (AWS PrivateLink)](https://dev.to/damdev95/calling-amazon-bedrock-from-a-private-vpc-without-internet-access-aws-privatelink-25j7)** — **1** 👍 · 0 💬
+* **[Our first measurement report: 33 studies from a $1 VPS host](https://dev.to/sarrph/our-first-measurement-report-33-studies-from-a-1-vps-host-106p)** — **0** 👍 · 1 💬
+* **[Fix IONOS VPS Network Connectivity After the December 2026 Outage](https://dev.to/emmadscodes/fix-ionos-vps-network-connectivity-after-the-december-2026-outage-45o4)** — **0** 👍 · 0 💬
 
-<!-- Log-ID: 2026-12-02T18:00:15.214585+00:00 -->
+<!-- Log-ID: 2026-12-03T15:40:26.082370+00:00 -->
