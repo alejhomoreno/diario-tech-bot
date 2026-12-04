@@ -5,32 +5,32 @@
 ### 🛠️ Built with:
 <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg'></code>
 
-📅 **Last Update:** 2026-12-04 11:26 (UTC)
+📅 **Last Update:** 2026-12-04 21:23 (UTC)
 
 ---
 
 ## 🔖 Top Java
 
-* **[ROOTNET VPN: From a Small Project to an International Multi-Platform VPN Ecosystem in Five Months](https://dev.to/infohouse/rootnet-vpn-from-a-small-project-to-an-international-multi-platform-vpn-ecosystem-in-five-months-5839)** — **2** 👍 · 0 💬
+* **[Visual Snapshot Testing for PDFs in Kotlin & Java (JUnit 5 & Kotest)](https://dev.to/adilsoncruz/visual-snapshot-testing-for-pdfs-in-kotlin-java-junit-5-kotest-3iin)** — **1** 👍 · 0 💬
 * **[Kotlin 2.5 through a Java developer’s eyes. Which account did we just debit?](https://dev.to/axelix-labs/kotlin-25-through-a-java-developers-eyes-which-account-did-we-just-debit-1gd)** — **1** 👍 · 0 💬
 * **[Ich wollte eigentlich nur, dass mein Android-Handy anbleibt.](https://dev.to/atec-systems/ich-wollte-eigentlich-nur-dass-mein-android-handy-anbleibt-303b)** — **1** 👍 · 0 💬
 
 ## 🔖 Top Keycloak
 
-* **[JWT Says ‘Admin’. Should Your API Believe It?](https://dev.to/hadil/jwt-says-admin-should-your-api-believe-it-4m4m)** — **108** 👍 · 16 💬
-* **[How to Add Login, SSO, and MFA to a Next.js SaaS with Managed Keycloak](https://dev.to/hadil/how-to-add-login-sso-and-mfa-to-a-nextjs-saas-with-managed-keycloak-56dj)** — **95** 👍 · 2 💬
+* **[JWT Says ‘Admin’. Should Your API Believe It?](https://dev.to/hadil/jwt-says-admin-should-your-api-believe-it-4m4m)** — **112** 👍 · 17 💬
+* **[How to Add Login, SSO, and MFA to a Next.js SaaS with Managed Keycloak](https://dev.to/hadil/how-to-add-login-sso-and-mfa-to-a-nextjs-saas-with-managed-keycloak-56dj)** — **99** 👍 · 3 💬
 * **[Enterprise SSO for B2B SaaS: How to Prepare Before Your First Big Customer Asks](https://dev.to/hadil/enterprise-sso-for-b2b-saas-how-to-prepare-before-your-first-big-customer-asks-50p6)** — **80** 👍 · 7 💬
 
 ## 🔖 Top Devops
 
-* **[My read-only AI agent found 3 AWS root causes in seconds. Then I learned why it was never wrong.](https://dev.to/aws-builders/my-read-only-ai-agent-found-3-aws-root-causes-in-seconds-then-i-learned-why-it-was-never-wrong-1odd)** — **31** 👍 · 22 💬
-* **[Growing a Droplet's disk on DigitalOcean's new v5 plans](https://dev.to/alexgeorgiev17/growing-a-droplets-disk-on-digitaloceans-new-v5-plans-4da0)** — **7** 👍 · 2 💬
-* **[Deploying Apache Kafka with Strimzi on Kubernetes as a Self-Hosted Azure Event Hubs Alternative](https://dev.to/vultr/deploying-apache-kafka-with-strimzi-on-kubernetes-as-a-self-hosted-azure-event-hubs-alternative-1gg8)** — **5** 👍 · 0 💬
+* **[Growing a Droplet's disk on DigitalOcean's new v5 plans](https://dev.to/alexgeorgiev17/growing-a-droplets-disk-on-digitaloceans-new-v5-plans-4da0)** — **9** 👍 · 2 💬
+* **[Day 99: One Link Short and a Header I Did Not Send](https://dev.to/ndcodes/day-99-one-link-short-and-a-header-i-did-not-send-3m4k)** — **8** 👍 · 3 💬
+* **[I let my coding agents decide without me, and judged them afterwards](https://dev.to/dsiacci/i-let-my-coding-agents-decide-without-me-and-judged-them-afterwards-c38)** — **5** 👍 · 10 💬
 
 ## 🔖 Top Networking
 
-* **[Calling Amazon Bedrock from a Private VPC Without Internet Access (AWS PrivateLink)](https://dev.to/damdev95/calling-amazon-bedrock-from-a-private-vpc-without-internet-access-aws-privatelink-25j7)** — **1** 👍 · 0 💬
-* **[Our first measurement report: 33 studies from a $1 VPS host](https://dev.to/sarrph/our-first-measurement-report-33-studies-from-a-1-vps-host-106p)** — **0** 👍 · 1 💬
-* **[Fix IONOS VPS Network Connectivity After the December 2026 Outage](https://dev.to/emmadscodes/fix-ionos-vps-network-connectivity-after-the-december-2026-outage-45o4)** — **0** 👍 · 0 💬
+* **[Dev log # 31 Landing WebRTC Direct v2 in .NET and chasing cross-stack interop](https://dev.to/yashksaini/dev-log-31-landing-webrtc-direct-v2-in-net-and-chasing-cross-stack-interop-14o9)** — **7** 👍 · 0 💬
+* **[Dev log # 32 Hardening the Mesh: A Week of Interop, Spec Compliance, and p2p Refactors](https://dev.to/yashksaini/dev-log-32-hardening-the-mesh-a-week-of-interop-spec-compliance-and-p2p-refactors-3e3e)** — **7** 👍 · 0 💬
+* **[Managing a Raspberry Pi Fleet Without Opening a Single Port](https://dev.to/lightningdev123/managing-a-raspberry-pi-fleet-without-opening-a-single-port-3c74)** — **5** 👍 · 0 💬
 
-<!-- Log-ID: 2026-12-04T11:26:31.923889+00:00 -->
+<!-- Log-ID: 2026-12-04T21:23:29.105385+00:00 -->
