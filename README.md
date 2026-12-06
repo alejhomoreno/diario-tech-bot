@@ -5,7 +5,7 @@
 ### 🛠️ Built with:
 <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg'></code>
 
-📅 **Last Update:** 2026-12-06 21:07 (UTC)
+📅 **Last Update:** 2026-12-06 23:45 (UTC)
 
 ---
 
@@ -23,9 +23,9 @@
 
 ## 🔖 Top Devops
 
-* **[I swapped nginx for Caddy and lost my access log without noticing](https://dev.to/alexgeorgiev17/i-swapped-nginx-for-caddy-and-lost-my-access-log-without-noticing-2d94)** — **9** 👍 · 6 💬
-* **[Your Editor Says Port 3000. Why Is Git About to Commit 8080?](https://dev.to/yash_sonawane25/your-editor-says-port-3000-why-is-git-about-to-commit-8080-5cd7)** — **5** 👍 · 0 💬
+* **[I swapped nginx for Caddy and lost my access log without noticing](https://dev.to/alexgeorgiev17/i-swapped-nginx-for-caddy-and-lost-my-access-log-without-noticing-2d94)** — **10** 👍 · 6 💬
 * **[Dependabot says you're fixed. The code says you're not.](https://dev.to/samuelrojasdev/dependabot-says-youre-fixed-the-code-says-youre-not-e5m)** — **1** 👍 · 1 💬
+* **[Status pages are late. Four times I could prove it from public records](https://dev.to/vovikp/status-pages-are-late-four-times-i-could-prove-it-from-public-records-3p8p)** — **1** 👍 · 1 💬
 
 ## 🔖 Top Networking
 
@@ -33,4 +33,4 @@
 * **[Dev log # 32 Hardening the Mesh: A Week of Interop, Spec Compliance, and p2p Refactors](https://dev.to/yashksaini/dev-log-32-hardening-the-mesh-a-week-of-interop-spec-compliance-and-p2p-refactors-3e3e)** — **7** 👍 · 0 💬
 * **[CCNA v2.0 (200-301): What Changed From v1.1 and How to Lab for It](https://dev.to/accumentum/ccna-v20-200-301-what-changed-from-v11-and-how-to-lab-for-it-2la9)** — **0** 👍 · 1 💬
 
-<!-- Log-ID: 2026-12-06T21:07:05.903978+00:00 -->
+<!-- Log-ID: 2026-12-06T23:45:40.385138+00:00 -->
