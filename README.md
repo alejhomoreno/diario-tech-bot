@@ -5,15 +5,15 @@
 ### 🛠️ Built with:
 <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg'></code>
 
-📅 **Last Update:** 2026-12-06 03:42 (UTC)
+📅 **Last Update:** 2026-12-06 21:07 (UTC)
 
 ---
 
 ## 🔖 Top Java
 
-* **[Open, Edit, Spell Check and Present Word and PowerPoint Files Inside Your App](https://dev.to/codenameone/open-edit-spell-check-and-present-word-and-powerpoint-files-inside-your-app-1c0o)** — **1** 👍 · 0 💬
-* **[Adopting a database that no migration tool built](https://dev.to/fsmutimeer/adopting-a-database-that-no-migration-tool-built-9i2)** — **1** 👍 · 0 💬
-* **[Your Spring Boot config is wrong for production, and your tests can't see it](https://dev.to/change03/your-spring-boot-config-is-wrong-for-production-and-your-tests-cant-see-it-3kda)** — **0** 👍 · 3 💬
+* **[Open Photoshop, Sketch and Figma Files in Your App, and Play Rive Animations](https://dev.to/codenameone/open-photoshop-sketch-and-figma-files-in-your-app-and-play-rive-animations-dbn)** — **2** 👍 · 0 💬
+* **[Spring Boot @Transactional Didn't Roll Back: The Self-Invocation Trap](https://dev.to/toolstackdev/spring-boot-transactional-didnt-roll-back-the-self-invocation-trap-1k4m)** — **0** 👍 · 2 💬
+* **[Scaling Spring Boot Workers with PostgreSQL FOR UPDATE SKIP LOCKED](https://dev.to/czetsuya/scaling-spring-boot-workers-with-postgresql-for-update-skip-locked-217l)** — **0** 👍 · 1 💬
 
 ## 🔖 Top Keycloak
 
@@ -23,9 +23,9 @@
 
 ## 🔖 Top Devops
 
-* **[What happens to MongoDB writes when the primary dies](https://dev.to/alexgeorgiev17/what-happens-to-mongodb-writes-when-the-primary-dies-4c9g)** — **9** 👍 · 4 💬
-* **[Behind the Scenes: My Journey Building Ship It](https://dev.to/coder0214h/behind-the-scenes-my-journey-building-ship-it-541a)** — **6** 👍 · 1 💬
-* **[AlloyDB Without Lock-In: Omni Local Parity, pglogical Migration, and Safe Exit](https://dev.to/gde/alloydb-without-lock-in-omni-local-parity-pglogical-migration-and-safe-exit-m88)** — **4** 👍 · 0 💬
+* **[I swapped nginx for Caddy and lost my access log without noticing](https://dev.to/alexgeorgiev17/i-swapped-nginx-for-caddy-and-lost-my-access-log-without-noticing-2d94)** — **9** 👍 · 6 💬
+* **[Your Editor Says Port 3000. Why Is Git About to Commit 8080?](https://dev.to/yash_sonawane25/your-editor-says-port-3000-why-is-git-about-to-commit-8080-5cd7)** — **5** 👍 · 0 💬
+* **[Dependabot says you're fixed. The code says you're not.](https://dev.to/samuelrojasdev/dependabot-says-youre-fixed-the-code-says-youre-not-e5m)** — **1** 👍 · 1 💬
 
 ## 🔖 Top Networking
 
@@ -33,4 +33,4 @@
 * **[Dev log # 32 Hardening the Mesh: A Week of Interop, Spec Compliance, and p2p Refactors](https://dev.to/yashksaini/dev-log-32-hardening-the-mesh-a-week-of-interop-spec-compliance-and-p2p-refactors-3e3e)** — **7** 👍 · 0 💬
 * **[CCNA v2.0 (200-301): What Changed From v1.1 and How to Lab for It](https://dev.to/accumentum/ccna-v20-200-301-what-changed-from-v11-and-how-to-lab-for-it-2la9)** — **0** 👍 · 1 💬
 
-<!-- Log-ID: 2026-12-06T03:42:06.987976+00:00 -->
+<!-- Log-ID: 2026-12-06T21:07:05.903978+00:00 -->
