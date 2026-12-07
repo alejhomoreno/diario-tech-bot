@@ -5,15 +5,15 @@
 ### 🛠️ Built with:
 <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg'></code>
 
-📅 **Last Update:** 2026-12-06 23:45 (UTC)
+📅 **Last Update:** 2026-12-07 04:01 (UTC)
 
 ---
 
 ## 🔖 Top Java
 
-* **[Open Photoshop, Sketch and Figma Files in Your App, and Play Rive Animations](https://dev.to/codenameone/open-photoshop-sketch-and-figma-files-in-your-app-and-play-rive-animations-dbn)** — **2** 👍 · 0 💬
 * **[Spring Boot @Transactional Didn't Roll Back: The Self-Invocation Trap](https://dev.to/toolstackdev/spring-boot-transactional-didnt-roll-back-the-self-invocation-trap-1k4m)** — **0** 👍 · 2 💬
 * **[Scaling Spring Boot Workers with PostgreSQL FOR UPDATE SKIP LOCKED](https://dev.to/czetsuya/scaling-spring-boot-workers-with-postgresql-for-update-skip-locked-217l)** — **0** 👍 · 1 💬
+* **[Converting Excel to HTML in Java: A Practical Guide](https://dev.to/yahey/converting-excel-to-html-in-java-a-practical-guide-de3)** — **0** 👍 · 0 💬
 
 ## 🔖 Top Keycloak
 
@@ -23,9 +23,9 @@
 
 ## 🔖 Top Devops
 
-* **[I swapped nginx for Caddy and lost my access log without noticing](https://dev.to/alexgeorgiev17/i-swapped-nginx-for-caddy-and-lost-my-access-log-without-noticing-2d94)** — **10** 👍 · 6 💬
-* **[Dependabot says you're fixed. The code says you're not.](https://dev.to/samuelrojasdev/dependabot-says-youre-fixed-the-code-says-youre-not-e5m)** — **1** 👍 · 1 💬
-* **[Status pages are late. Four times I could prove it from public records](https://dev.to/vovikp/status-pages-are-late-four-times-i-could-prove-it-from-public-records-3p8p)** — **1** 👍 · 1 💬
+* **[Silent Failure #26: The 401 I Taught My Scanner to Ignore](https://dev.to/dafili/silent-failure-26-the-401-i-taught-my-scanner-to-ignore-12p2)** — **1** 👍 · 1 💬
+* **[My CI agent ignored every trap instruction. It leaked anyway.](https://dev.to/ndus/my-ci-agent-ignored-every-trap-instruction-it-leaked-anyway-2kc4)** — **0** 👍 · 2 💬
+* **[Three Near Misses While Building an Agent I'd Trust With My Repo](https://dev.to/fajar_keemasan_637007af0f/three-near-misses-while-building-an-agent-id-trust-with-my-repo-2ink)** — **0** 👍 · 1 💬
 
 ## 🔖 Top Networking
 
@@ -33,4 +33,4 @@
 * **[Dev log # 32 Hardening the Mesh: A Week of Interop, Spec Compliance, and p2p Refactors](https://dev.to/yashksaini/dev-log-32-hardening-the-mesh-a-week-of-interop-spec-compliance-and-p2p-refactors-3e3e)** — **7** 👍 · 0 💬
 * **[CCNA v2.0 (200-301): What Changed From v1.1 and How to Lab for It](https://dev.to/accumentum/ccna-v20-200-301-what-changed-from-v11-and-how-to-lab-for-it-2la9)** — **0** 👍 · 1 💬
 
-<!-- Log-ID: 2026-12-06T23:45:40.385138+00:00 -->
+<!-- Log-ID: 2026-12-07T04:01:08.507987+00:00 -->
