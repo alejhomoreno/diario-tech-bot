@@ -5,7 +5,7 @@
 ### 🛠️ Built with:
 <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg'></code>
 
-📅 **Last Update:** 2026-12-08 05:55 (UTC)
+📅 **Last Update:** 2026-12-08 08:00 (UTC)
 
 ---
 
@@ -23,14 +23,14 @@
 
 ## 🔖 Top Devops
 
-* **[Who Tests the Tests? Building an Open Source Test Quality Analyzer](https://dev.to/m4rri4nne/who-tests-the-tests-building-an-open-source-test-quality-analyzer-1hm4)** — **31** 👍 · 2 💬
+* **[Who Tests the Tests? Building an Open Source Test Quality Analyzer](https://dev.to/m4rri4nne/who-tests-the-tests-building-an-open-source-test-quality-analyzer-1hm4)** — **33** 👍 · 3 💬
+* **["Be careful" is not a permission model. Your coding agent's sandbox is.](https://dev.to/cyclopt_dimitrisk/be-careful-is-not-a-permission-model-your-coding-agents-sandbox-is-3587)** — **18** 👍 · 16 💬
 * **[GKE across two regions: two failover layers, each with its own job](https://dev.to/gde/gke-across-two-regions-two-failover-layers-each-with-its-own-job-21km)** — **12** 👍 · 0 💬
-* **[My Security Header Kept Disappearing. My CDN Was Replacing It.](https://dev.to/elliot_brenya/my-security-header-kept-disappearing-my-cdn-was-replacing-it-4e5a)** — **5** 👍 · 0 💬
 
 ## 🔖 Top Networking
 
 * **[I Built a DHCP Client and Server in C - Here Are the 4 Linux Traps That Caught Me Off Guard](https://dev.to/ayush_garg341/i-built-a-dhcp-client-and-server-in-c-here-are-the-4-linux-traps-that-caught-me-off-guard-4b02)** — **4** 👍 · 1 💬
 * **[Post-Quantum Cryptography in Production: Geometric Intuition Behind ML-KEM and Its Real-World Impact on TLS 1.3](https://dev.to/quantumvoid/post-quantum-cryptography-in-production-geometric-intuition-behind-ml-kem-and-its-real-world-46jn)** — **4** 👍 · 0 💬
-* **[dns-persist-01: the DNS validation record you set once, and what it binds you to](https://dev.to/xdsai/dns-persist-01-the-dns-validation-record-you-set-once-and-what-it-binds-you-to-508d)** — **1** 👍 · 0 💬
+* **[DNS Exfiltration From an Air-Gapped VPC: No Route Out Is Not No Way Out](https://dev.to/heyvaldemar/dns-exfiltration-from-an-air-gapped-vpc-no-route-out-is-not-no-way-out-jgf)** — **3** 👍 · 0 💬
 
-<!-- Log-ID: 2026-12-08T05:55:09.578232+00:00 -->
+<!-- Log-ID: 2026-12-08T08:00:50.654165+00:00 -->
