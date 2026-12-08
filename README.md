@@ -5,15 +5,15 @@
 ### 🛠️ Built with:
 <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg'></code>
 
-📅 **Last Update:** 2026-12-08 02:49 (UTC)
+📅 **Last Update:** 2026-12-08 05:55 (UTC)
 
 ---
 
 ## 🔖 Top Java
 
-* **[Sixteen New Components, and Charts You Can Touch](https://dev.to/codenameone/sixteen-new-components-and-charts-you-can-touch-2mid)** — **7** 👍 · 0 💬
-* **[My Technical Interview Experience at Trident Software Solutions, Chennai | December 7, 2026](https://dev.to/narasimma/my-technical-interview-experience-at-trident-software-solutions-chennai-december-7-2026-3ppg)** — **5** 👍 · 0 💬
+* **[Building an LLM-powered Darija translator with Jakarta REST, a Chrome extension, and three clients](https://dev.to/ggniame/building-an-llm-powered-darija-translator-with-jakarta-rest-a-chrome-extension-and-three-clients-4529)** — **1** 👍 · 0 💬
 * **[@Scheduled Task Execution History in Axelix](https://dev.to/axelix-labs/scheduled-task-execution-history-in-axelix-2k86)** — **1** 👍 · 0 💬
+* **[What should block a Kafka consumer release?](https://dev.to/mostavassoli/what-should-block-a-kafka-consumer-release-37db)** — **0** 👍 · 2 💬
 
 ## 🔖 Top Keycloak
 
@@ -23,9 +23,9 @@
 
 ## 🔖 Top Devops
 
-* **[Who Tests the Tests? Building an Open Source Test Quality Analyzer](https://dev.to/m4rri4nne/who-tests-the-tests-building-an-open-source-test-quality-analyzer-1hm4)** — **28** 👍 · 1 💬
-* **[Plakar vs restic: 5 Questions to Pick the Right Backup Tool for Your Team](https://dev.to/devopsdaily/plakar-vs-restic-5-questions-to-pick-the-right-backup-tool-for-your-team-2ngj)** — **17** 👍 · 3 💬
+* **[Who Tests the Tests? Building an Open Source Test Quality Analyzer](https://dev.to/m4rri4nne/who-tests-the-tests-building-an-open-source-test-quality-analyzer-1hm4)** — **31** 👍 · 2 💬
 * **[GKE across two regions: two failover layers, each with its own job](https://dev.to/gde/gke-across-two-regions-two-failover-layers-each-with-its-own-job-21km)** — **12** 👍 · 0 💬
+* **[My Security Header Kept Disappearing. My CDN Was Replacing It.](https://dev.to/elliot_brenya/my-security-header-kept-disappearing-my-cdn-was-replacing-it-4e5a)** — **5** 👍 · 0 💬
 
 ## 🔖 Top Networking
 
@@ -33,4 +33,4 @@
 * **[Post-Quantum Cryptography in Production: Geometric Intuition Behind ML-KEM and Its Real-World Impact on TLS 1.3](https://dev.to/quantumvoid/post-quantum-cryptography-in-production-geometric-intuition-behind-ml-kem-and-its-real-world-46jn)** — **4** 👍 · 0 💬
 * **[dns-persist-01: the DNS validation record you set once, and what it binds you to](https://dev.to/xdsai/dns-persist-01-the-dns-validation-record-you-set-once-and-what-it-binds-you-to-508d)** — **1** 👍 · 0 💬
 
-<!-- Log-ID: 2026-12-08T02:49:20.363983+00:00 -->
+<!-- Log-ID: 2026-12-08T05:55:09.578232+00:00 -->
