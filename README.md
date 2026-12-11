@@ -5,7 +5,7 @@
 ### 🛠️ Built with:
 <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg'></code>
 
-📅 **Last Update:** 2026-12-11 08:45 (UTC)
+📅 **Last Update:** 2026-12-11 11:55 (UTC)
 
 ---
 
@@ -23,14 +23,14 @@
 
 ## 🔖 Top Devops
 
-* **[Your AI Agent Was Cancelled. The External Operation Wasn't.](https://dev.to/alexcodebytes/your-ai-agent-was-cancelled-the-external-operation-wasnt-1hf1)** — **7** 👍 · 8 💬
-* **[Deploying Apache Cassandra as a Self-Hosted Amazon Keyspaces Alternative](https://dev.to/vultr/deploying-apache-cassandra-as-a-self-hosted-amazon-keyspaces-alternative-55lk)** — **5** 👍 · 0 💬
-* **[Deploying Volcano as an AWS Batch Alternative](https://dev.to/vultr/deploying-volcano-as-an-aws-batch-alternative-lmd)** — **5** 👍 · 0 💬
+* **[Your AI Agent Was Cancelled. The External Operation Wasn't.](https://dev.to/alexcodebytes/your-ai-agent-was-cancelled-the-external-operation-wasnt-1hf1)** — **7** 👍 · 9 💬
+* **[Switching a Node script to ES modules cost more than I expected](https://dev.to/alexgeorgiev17/switching-a-node-script-to-es-modules-cost-more-than-i-expected-358c)** — **7** 👍 · 1 💬
+* **[Maintain CI/CD Reliability During Rapid Code Growth](https://dev.to/vpodk/maintain-cicd-reliability-during-rapid-code-growth-1bb9)** — **6** 👍 · 0 💬
 
 ## 🔖 Top Networking
 
-* **[Linux Quietly Throttles TCP in a Memory Cgroup That Can't Reclaim: Reproduced on 6.8 and 7.0](https://dev.to/devopsdaily/linux-quietly-throttles-tcp-in-a-memory-cgroup-that-cant-reclaim-reproduced-on-68-and-70-5f2j)** — **5** 👍 · 0 💬
-* **[I built a tiny always-on-top ping monitor for Windows (no install, no admin)](https://dev.to/islam_mohamed_a3b21a96080/i-built-a-tiny-always-on-top-ping-monitor-for-windows-no-install-no-admin-5885)** — **1** 👍 · 0 💬
-* **[net-snmp Froze My 64-bit Counter at 4 GB While the Kernel Counted 59 GB](https://dev.to/chamav/net-snmp-froze-my-64-bit-counter-at-4-gb-while-the-kernel-counted-59-gb-2d1l)** — **0** 👍 · 2 💬
+* **[DAC vs AOC Cables: How to Choose the Right Interconnect for Data Centers](https://dev.to/yanissss/dac-vs-aoc-cables-how-to-choose-the-right-interconnect-for-data-centers-5gc9)** — **2** 👍 · 0 💬
+* **[Quand un gestionnaire de téléchargement est plus rapide qu'un navigateur (et quand il ne l'est pas)](https://dev.to/larry_deng_e2884b68273e7e/quand-un-gestionnaire-de-telechargement-est-plus-rapide-quun-navigateur-et-quand-il-ne-lest-pas-4amp)** — **1** 👍 · 0 💬
+* **[The WireGuard kill switch rule survives a crash. Restarting is what locks you out (measured)](https://dev.to/ricco020/the-wireguard-kill-switch-rule-survives-a-crash-restarting-is-what-locks-you-out-measured-ppn)** — **0** 👍 · 1 💬
 
-<!-- Log-ID: 2026-12-11T08:45:39.703774+00:00 -->
+<!-- Log-ID: 2026-12-11T11:55:32.785443+00:00 -->
