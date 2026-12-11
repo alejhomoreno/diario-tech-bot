@@ -5,32 +5,32 @@
 ### 🛠️ Built with:
 <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg'></code>
 
-📅 **Last Update:** 2026-12-10 11:05 (UTC)
+📅 **Last Update:** 2026-12-11 06:25 (UTC)
 
 ---
 
 ## 🔖 Top Java
 
-* **[Why Your Date Formatter Will Silently Print 2026 in January 2027](https://dev.to/johnnylemonny/why-your-date-formatter-will-silently-print-2026-in-january-2027-2dem)** — **28** 👍 · 30 💬
-* **[Introducing setup-jar-cart v1.0.0 on GitHub Actions Marketplace (and jar-cart v0.6.3) 🚀](https://dev.to/sudhanshuambastha/jar-cart-v063-sdkman-github-actions-support-the-new-jcr-alias-and-cleaner-cli-execution-5c3a)** — **5** 👍 · 0 💬
-* **[Let Your Agent Freeze Time in the Simulator, and Run the Phone's Own AI Model](https://dev.to/codenameone/let-your-agent-freeze-time-in-the-simulator-and-run-the-phones-own-ai-model-2l4m)** — **1** 👍 · 0 💬
+* **[Building Tarjama: an open Darija translator with Spring Boot, React and Gemini](https://dev.to/aassabhiba/building-tarjama-an-open-darija-translator-with-spring-boot-react-and-gemini-4foa)** — **11** 👍 · 0 💬
+* **[Building a Moroccan Darija Translator with Spring Boot, Gemini and a Chrome Extension](https://dev.to/hamza_kebir_3a70cac2620d1/building-a-moroccan-darija-translator-with-spring-boot-gemini-and-a-chrome-extension-1b8m)** — **5** 👍 · 0 💬
+* **[How I benchmarked my AI-agent guardrail against 660 real Spring commits](https://dev.to/mohd_shahvez/how-i-benchmarked-my-ai-agent-guardrail-against-660-real-spring-commits-3ofb)** — **1** 👍 · 3 💬
 
 ## 🔖 Top Keycloak
 
-* **[JWT Says ‘Admin’. Should Your API Believe It?](https://dev.to/hadil/jwt-says-admin-should-your-api-believe-it-4m4m)** — **112** 👍 · 18 💬
-* **[I Provisioned My Keycloak Infrastructure With Terraform. Here’s What I’d Automate](https://dev.to/hadil/i-provisioned-my-keycloak-infrastructure-with-terraform-heres-what-id-automate-57oa)** — **109** 👍 · 10 💬
+* **[JWT Says ‘Admin’. Should Your API Believe It?](https://dev.to/hadil/jwt-says-admin-should-your-api-believe-it-4m4m)** — **113** 👍 · 18 💬
+* **[I Provisioned My Keycloak Infrastructure With Terraform. Here’s What I’d Automate](https://dev.to/hadil/i-provisioned-my-keycloak-infrastructure-with-terraform-heres-what-id-automate-57oa)** — **110** 👍 · 10 💬
 * **[Let an AI Agent Act for a User, With Consent: Token Exchange Delegation in Keycloak](https://dev.to/anoopgopi/let-an-ai-agent-act-for-a-user-with-consent-token-exchange-delegation-in-keycloak-12jk)** — **1** 👍 · 3 💬
 
 ## 🔖 Top Devops
 
-* **[Best Coolify Alternatives in 2027: 7 Self-Hosted and Managed Options](https://dev.to/thegdsks/best-coolify-alternatives-in-2026-7-self-hosted-and-managed-options-3lb6)** — **6** 👍 · 1 💬
-* **[Checking whether my sortable UUIDs actually stayed sorted in Postgres](https://dev.to/alexgeorgiev17/checking-whether-my-sortable-uuids-actually-stayed-sorted-in-postgres-43cd)** — **5** 👍 · 0 💬
-* **[Time in Status JQL: What Jira Queries Can and Can't Do](https://dev.to/khrystyna_dzhus/time-in-status-jql-what-jira-queries-can-and-cant-do-59ib)** — **5** 👍 · 0 💬
+* **["Exactly-once" doesn't exist when you send an email](https://dev.to/notifizz/exactly-once-doesnt-exist-when-you-send-an-email-2o81)** — **5** 👍 · 1 💬
+* **[Deploying Apache Cassandra as a Self-Hosted Amazon Keyspaces Alternative](https://dev.to/vultr/deploying-apache-cassandra-as-a-self-hosted-amazon-keyspaces-alternative-55lk)** — **5** 👍 · 0 💬
+* **[Deploying Volcano as an AWS Batch Alternative](https://dev.to/vultr/deploying-volcano-as-an-aws-batch-alternative-lmd)** — **5** 👍 · 0 💬
 
 ## 🔖 Top Networking
 
-* **[How to Scan a Network Using Nmap](https://dev.to/lfazioli/how-to-scan-a-network-using-nmap-4nd7)** — **6** 👍 · 0 💬
-* **[How We Made a Pure-Python MIB Compiler Up to 7 Faster Than PySMI (and Rescued 233 Broken Vendor MIBs)](https://dev.to/tosumitdhaka/how-we-made-a-pure-python-mib-compiler-up-to-7x-faster-than-pysmi-and-rescued-233-broken-vendor-4co6)** — **1** 👍 · 11 💬
-* **[Two phone calls: one needs a screen, the other needs a shell](https://dev.to/rescueshell/two-phone-calls-one-needs-a-screen-the-other-needs-a-shell-ngi)** — **1** 👍 · 0 💬
+* **[Linux Quietly Throttles TCP in a Memory Cgroup That Can't Reclaim: Reproduced on 6.8 and 7.0](https://dev.to/devopsdaily/linux-quietly-throttles-tcp-in-a-memory-cgroup-that-cant-reclaim-reproduced-on-68-and-70-5f2j)** — **5** 👍 · 0 💬
+* **[What Is Wireshark and How to Analyze Network Traffic](https://dev.to/lfazioli/what-is-wireshark-and-how-to-analyze-network-traffic-4ni)** — **1** 👍 · 0 💬
+* **[net-snmp Froze My 64-bit Counter at 4 GB While the Kernel Counted 59 GB](https://dev.to/chamav/net-snmp-froze-my-64-bit-counter-at-4-gb-while-the-kernel-counted-59-gb-2d1l)** — **0** 👍 · 2 💬
 
-<!-- Log-ID: 2026-12-10T11:05:49.867978+00:00 -->
+<!-- Log-ID: 2026-12-11T06:25:57.820166+00:00 -->
