@@ -5,7 +5,7 @@
 ### 🛠️ Built with:
 <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg'></code>
 
-📅 **Last Update:** 2026-12-11 06:25 (UTC)
+📅 **Last Update:** 2026-12-11 08:45 (UTC)
 
 ---
 
@@ -23,14 +23,14 @@
 
 ## 🔖 Top Devops
 
-* **["Exactly-once" doesn't exist when you send an email](https://dev.to/notifizz/exactly-once-doesnt-exist-when-you-send-an-email-2o81)** — **5** 👍 · 1 💬
+* **[Your AI Agent Was Cancelled. The External Operation Wasn't.](https://dev.to/alexcodebytes/your-ai-agent-was-cancelled-the-external-operation-wasnt-1hf1)** — **7** 👍 · 8 💬
 * **[Deploying Apache Cassandra as a Self-Hosted Amazon Keyspaces Alternative](https://dev.to/vultr/deploying-apache-cassandra-as-a-self-hosted-amazon-keyspaces-alternative-55lk)** — **5** 👍 · 0 💬
 * **[Deploying Volcano as an AWS Batch Alternative](https://dev.to/vultr/deploying-volcano-as-an-aws-batch-alternative-lmd)** — **5** 👍 · 0 💬
 
 ## 🔖 Top Networking
 
 * **[Linux Quietly Throttles TCP in a Memory Cgroup That Can't Reclaim: Reproduced on 6.8 and 7.0](https://dev.to/devopsdaily/linux-quietly-throttles-tcp-in-a-memory-cgroup-that-cant-reclaim-reproduced-on-68-and-70-5f2j)** — **5** 👍 · 0 💬
-* **[What Is Wireshark and How to Analyze Network Traffic](https://dev.to/lfazioli/what-is-wireshark-and-how-to-analyze-network-traffic-4ni)** — **1** 👍 · 0 💬
+* **[I built a tiny always-on-top ping monitor for Windows (no install, no admin)](https://dev.to/islam_mohamed_a3b21a96080/i-built-a-tiny-always-on-top-ping-monitor-for-windows-no-install-no-admin-5885)** — **1** 👍 · 0 💬
 * **[net-snmp Froze My 64-bit Counter at 4 GB While the Kernel Counted 59 GB](https://dev.to/chamav/net-snmp-froze-my-64-bit-counter-at-4-gb-while-the-kernel-counted-59-gb-2d1l)** — **0** 👍 · 2 💬
 
-<!-- Log-ID: 2026-12-11T06:25:57.820166+00:00 -->
+<!-- Log-ID: 2026-12-11T08:45:39.703774+00:00 -->
