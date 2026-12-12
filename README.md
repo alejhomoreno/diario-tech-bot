@@ -5,15 +5,15 @@
 ### 🛠️ Built with:
 <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg'></code>
 
-📅 **Last Update:** 2026-12-11 11:55 (UTC)
+📅 **Last Update:** 2026-12-12 06:23 (UTC)
 
 ---
 
 ## 🔖 Top Java
 
-* **[Building Tarjama: an open Darija translator with Spring Boot, React and Gemini](https://dev.to/aassabhiba/building-tarjama-an-open-darija-translator-with-spring-boot-react-and-gemini-4foa)** — **11** 👍 · 0 💬
-* **[Building a Moroccan Darija Translator with Spring Boot, Gemini and a Chrome Extension](https://dev.to/hamza_kebir_3a70cac2620d1/building-a-moroccan-darija-translator-with-spring-boot-gemini-and-a-chrome-extension-1b8m)** — **5** 👍 · 0 💬
-* **[How I benchmarked my AI-agent guardrail against 660 real Spring commits](https://dev.to/mohd_shahvez/how-i-benchmarked-my-ai-agent-guardrail-against-660-real-spring-commits-3ofb)** — **1** 👍 · 3 💬
+* **[Multithreading in Java](https://dev.to/narasimma/multithreading-in-java-149c)** — **5** 👍 · 0 💬
+* **[Beyond POJO: Rethinking Java Object Modeling in the Age of AI](https://dev.to/hannyu/beyond-pojo-rethinking-java-object-modeling-in-the-age-of-ai-4bl)** — **1** 👍 · 0 💬
+* **[Why 127 == 127 is true in Java but 128 == 128 is false](https://dev.to/arcaenux/why-127-127-is-true-in-java-but-128-128-is-false-1jgc)** — **1** 👍 · 0 💬
 
 ## 🔖 Top Keycloak
 
@@ -23,14 +23,14 @@
 
 ## 🔖 Top Devops
 
-* **[Your AI Agent Was Cancelled. The External Operation Wasn't.](https://dev.to/alexcodebytes/your-ai-agent-was-cancelled-the-external-operation-wasnt-1hf1)** — **7** 👍 · 9 💬
-* **[Switching a Node script to ES modules cost more than I expected](https://dev.to/alexgeorgiev17/switching-a-node-script-to-es-modules-cost-more-than-i-expected-358c)** — **7** 👍 · 1 💬
-* **[Maintain CI/CD Reliability During Rapid Code Growth](https://dev.to/vpodk/maintain-cicd-reliability-during-rapid-code-growth-1bb9)** — **6** 👍 · 0 💬
+* **[The Environment Variable Was Set. Which Process Read It?](https://dev.to/umeramindurrani/the-environment-variable-was-set-which-process-read-it-4hbf)** — **0** 👍 · 1 💬
+* **[Block Scanner Traffic at the Edge With Cloudflare, Without Breaking Your Site](https://dev.to/harundotdev/block-scanner-traffic-at-the-edge-with-cloudflare-without-breaking-your-site-441l)** — **0** 👍 · 0 💬
+* **[Nginx security headers: a tested configuration that survives location blocks (2026)](https://dev.to/errorbudget/nginx-security-headers-a-tested-configuration-that-survives-location-blocks-2026-27en)** — **0** 👍 · 0 💬
 
 ## 🔖 Top Networking
 
-* **[DAC vs AOC Cables: How to Choose the Right Interconnect for Data Centers](https://dev.to/yanissss/dac-vs-aoc-cables-how-to-choose-the-right-interconnect-for-data-centers-5gc9)** — **2** 👍 · 0 💬
-* **[Quand un gestionnaire de téléchargement est plus rapide qu'un navigateur (et quand il ne l'est pas)](https://dev.to/larry_deng_e2884b68273e7e/quand-un-gestionnaire-de-telechargement-est-plus-rapide-quun-navigateur-et-quand-il-ne-lest-pas-4amp)** — **1** 👍 · 0 💬
-* **[The WireGuard kill switch rule survives a crash. Restarting is what locks you out (measured)](https://dev.to/ricco020/the-wireguard-kill-switch-rule-survives-a-crash-restarting-is-what-locks-you-out-measured-ppn)** — **0** 👍 · 1 💬
+* **[Every Tool Call Is an Outbound Request: Map Your Agent's Network Surface](https://dev.to/debashish_ghosal/every-tool-call-is-an-outbound-request-map-your-agents-network-surface-593i)** — **12** 👍 · 2 💬
+* **[Cloudflare 403 in Python: who sent it, and how to make Cloudflare explain it in JSON](https://dev.to/ishantsinghdev/cloudflare-403-in-python-who-sent-it-and-how-to-make-cloudflare-explain-it-in-json-lad)** — **0** 👍 · 1 💬
+* **[Caddy vs NGINX vs Traefik vs HAProxy: Edge Proxy Guide](https://dev.to/msambare/caddy-vs-nginx-vs-traefik-vs-haproxy-edge-proxy-guide-pd)** — **0** 👍 · 0 💬
 
-<!-- Log-ID: 2026-12-11T11:55:32.785443+00:00 -->
+<!-- Log-ID: 2026-12-12T06:23:20.921190+00:00 -->
