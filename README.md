@@ -5,7 +5,7 @@
 ### 🛠️ Built with:
 <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg'></code>
 
-📅 **Last Update:** 2026-12-12 06:23 (UTC)
+📅 **Last Update:** 2026-12-12 08:59 (UTC)
 
 ---
 
@@ -23,9 +23,9 @@
 
 ## 🔖 Top Devops
 
+* **[What stays running after I delete a DigitalOcean autoscale pool](https://dev.to/alexgeorgiev17/what-stays-running-after-i-delete-a-digitalocean-autoscale-pool-4hnk)** — **6** 👍 · 0 💬
+* **[You Recreated app.log. Why Is Linux Still Writing to the Deleted File?](https://dev.to/yash_sonawane25/you-recreated-applog-why-is-linux-still-writing-to-the-deleted-file-5a5a)** — **5** 👍 · 0 💬
 * **[The Environment Variable Was Set. Which Process Read It?](https://dev.to/umeramindurrani/the-environment-variable-was-set-which-process-read-it-4hbf)** — **0** 👍 · 1 💬
-* **[Block Scanner Traffic at the Edge With Cloudflare, Without Breaking Your Site](https://dev.to/harundotdev/block-scanner-traffic-at-the-edge-with-cloudflare-without-breaking-your-site-441l)** — **0** 👍 · 0 💬
-* **[Nginx security headers: a tested configuration that survives location blocks (2026)](https://dev.to/errorbudget/nginx-security-headers-a-tested-configuration-that-survives-location-blocks-2026-27en)** — **0** 👍 · 0 💬
 
 ## 🔖 Top Networking
 
@@ -33,4 +33,4 @@
 * **[Cloudflare 403 in Python: who sent it, and how to make Cloudflare explain it in JSON](https://dev.to/ishantsinghdev/cloudflare-403-in-python-who-sent-it-and-how-to-make-cloudflare-explain-it-in-json-lad)** — **0** 👍 · 1 💬
 * **[Caddy vs NGINX vs Traefik vs HAProxy: Edge Proxy Guide](https://dev.to/msambare/caddy-vs-nginx-vs-traefik-vs-haproxy-edge-proxy-guide-pd)** — **0** 👍 · 0 💬
 
-<!-- Log-ID: 2026-12-12T06:23:20.921190+00:00 -->
+<!-- Log-ID: 2026-12-12T08:59:38.455701+00:00 -->
