@@ -5,7 +5,7 @@
 ### 🛠️ Built with:
 <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg'></code>
 
-📅 **Last Update:** 2026-12-12 08:59 (UTC)
+📅 **Last Update:** 2026-12-12 12:10 (UTC)
 
 ---
 
@@ -25,7 +25,7 @@
 
 * **[What stays running after I delete a DigitalOcean autoscale pool](https://dev.to/alexgeorgiev17/what-stays-running-after-i-delete-a-digitalocean-autoscale-pool-4hnk)** — **6** 👍 · 0 💬
 * **[You Recreated app.log. Why Is Linux Still Writing to the Deleted File?](https://dev.to/yash_sonawane25/you-recreated-applog-why-is-linux-still-writing-to-the-deleted-file-5a5a)** — **5** 👍 · 0 💬
-* **[The Environment Variable Was Set. Which Process Read It?](https://dev.to/umeramindurrani/the-environment-variable-was-set-which-process-read-it-4hbf)** — **0** 👍 · 1 💬
+* **[Your ACME account key can revoke every certificate it issued](https://dev.to/xdsai/your-acme-account-key-can-revoke-every-certificate-it-issued-4214)** — **0** 👍 · 1 💬
 
 ## 🔖 Top Networking
 
@@ -33,4 +33,4 @@
 * **[Cloudflare 403 in Python: who sent it, and how to make Cloudflare explain it in JSON](https://dev.to/ishantsinghdev/cloudflare-403-in-python-who-sent-it-and-how-to-make-cloudflare-explain-it-in-json-lad)** — **0** 👍 · 1 💬
 * **[Caddy vs NGINX vs Traefik vs HAProxy: Edge Proxy Guide](https://dev.to/msambare/caddy-vs-nginx-vs-traefik-vs-haproxy-edge-proxy-guide-pd)** — **0** 👍 · 0 💬
 
-<!-- Log-ID: 2026-12-12T08:59:38.455701+00:00 -->
+<!-- Log-ID: 2026-12-12T12:10:17.207489+00:00 -->
