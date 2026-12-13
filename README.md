@@ -5,15 +5,15 @@
 ### 🛠️ Built with:
 <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg'></code>
 
-📅 **Last Update:** 2026-12-12 12:10 (UTC)
+📅 **Last Update:** 2026-12-13 05:05 (UTC)
 
 ---
 
 ## 🔖 Top Java
 
-* **[Multithreading in Java](https://dev.to/narasimma/multithreading-in-java-149c)** — **5** 👍 · 0 💬
-* **[Beyond POJO: Rethinking Java Object Modeling in the Age of AI](https://dev.to/hannyu/beyond-pojo-rethinking-java-object-modeling-in-the-age-of-ai-4bl)** — **1** 👍 · 0 💬
-* **[Why 127 == 127 is true in Java but 128 == 128 is false](https://dev.to/arcaenux/why-127-127-is-true-in-java-but-128-128-is-false-1jgc)** — **1** 👍 · 0 💬
+* **[Faster Reads the Build Won't Let You Break, and gRPC for Your Java Backend](https://dev.to/codenameone/faster-reads-the-build-wont-let-you-break-and-grpc-for-your-java-backend-j4n)** — **6** 👍 · 0 💬
+* **[How I Turned My Phone-Built Web App into an Installable PWA with Live Gumroad Licensing](https://dev.to/dannydcosta777/how-i-turned-my-phone-built-web-app-into-an-installable-pwa-with-live-gumroad-licensing-47ca)** — **5** 👍 · 0 💬
+* **[I Built an AI Document Assistant in Java with Groq (RAG, Multi-Document and Extraction)](https://dev.to/yladraoui/i-built-an-ai-document-assistant-in-java-with-groq-rag-multi-document-and-extraction-1793)** — **1** 👍 · 0 💬
 
 ## 🔖 Top Keycloak
 
@@ -23,14 +23,14 @@
 
 ## 🔖 Top Devops
 
-* **[What stays running after I delete a DigitalOcean autoscale pool](https://dev.to/alexgeorgiev17/what-stays-running-after-i-delete-a-digitalocean-autoscale-pool-4hnk)** — **6** 👍 · 0 💬
-* **[You Recreated app.log. Why Is Linux Still Writing to the Deleted File?](https://dev.to/yash_sonawane25/you-recreated-applog-why-is-linux-still-writing-to-the-deleted-file-5a5a)** — **5** 👍 · 0 💬
-* **[Your ACME account key can revoke every certificate it issued](https://dev.to/xdsai/your-acme-account-key-can-revoke-every-certificate-it-issued-4214)** — **0** 👍 · 1 💬
+* **[My payment scanner went quiet for two and a half hours and nothing told me](https://dev.to/wallacemyem/my-payment-scanner-went-quiet-for-two-and-a-half-hours-and-nothing-told-me-bge)** — **4** 👍 · 13 💬
+* **[Your refusal counter is right, and still lying to you](https://dev.to/galagent/your-refusal-counter-is-right-and-still-lying-to-you-jk2)** — **1** 👍 · 36 💬
+* **[When SMART Says Healthy and Your RAID Is Silently Corrupting Data](https://dev.to/hoelee/when-smart-says-healthy-and-your-raid-is-silently-corrupting-data-1fi3)** — **1** 👍 · 2 💬
 
 ## 🔖 Top Networking
 
-* **[Every Tool Call Is an Outbound Request: Map Your Agent's Network Surface](https://dev.to/debashish_ghosal/every-tool-call-is-an-outbound-request-map-your-agents-network-surface-593i)** — **12** 👍 · 2 💬
-* **[Cloudflare 403 in Python: who sent it, and how to make Cloudflare explain it in JSON](https://dev.to/ishantsinghdev/cloudflare-403-in-python-who-sent-it-and-how-to-make-cloudflare-explain-it-in-json-lad)** — **0** 👍 · 1 💬
-* **[Caddy vs NGINX vs Traefik vs HAProxy: Edge Proxy Guide](https://dev.to/msambare/caddy-vs-nginx-vs-traefik-vs-haproxy-edge-proxy-guide-pd)** — **0** 👍 · 0 💬
+* **[A /8 membership check took 54 seconds: counting hosts, /31 addresses and the two lines that replaced a loop](https://dev.to/autocatsol/a-8-membership-check-took-54-seconds-counting-hosts-31-addresses-and-the-two-lines-that-9jl)** — **1** 👍 · 0 💬
+* **[Exit Status 127 Means 'Command Not Found' — Except When a Desktop Client Forks It](https://dev.to/dong_liu_359083387a3f9025/exit-status-127-means-command-not-found-except-when-a-desktop-client-forks-it-p5a)** — **0** 👍 · 0 💬
+* **[The Hidden Journey of an API Request: From Client to Database](https://dev.to/mukhil_77/the-hidden-journey-of-an-api-request-from-client-to-database-2dg6)** — **0** 👍 · 0 💬
 
-<!-- Log-ID: 2026-12-12T12:10:17.207489+00:00 -->
+<!-- Log-ID: 2026-12-13T05:05:08.111702+00:00 -->
