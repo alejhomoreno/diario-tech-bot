@@ -5,7 +5,7 @@
 ### 🛠️ Built with:
 <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg'></code>
 
-📅 **Last Update:** 2026-12-13 05:05 (UTC)
+📅 **Last Update:** 2026-12-13 07:12 (UTC)
 
 ---
 
@@ -23,9 +23,9 @@
 
 ## 🔖 Top Devops
 
-* **[My payment scanner went quiet for two and a half hours and nothing told me](https://dev.to/wallacemyem/my-payment-scanner-went-quiet-for-two-and-a-half-hours-and-nothing-told-me-bge)** — **4** 👍 · 13 💬
-* **[Your refusal counter is right, and still lying to you](https://dev.to/galagent/your-refusal-counter-is-right-and-still-lying-to-you-jk2)** — **1** 👍 · 36 💬
+* **[How to Export a Remote MySQL Database via SSH Without Installing Anything (And Leave Zero Footprint)](https://dev.to/tahsin000/how-to-export-a-remote-mysql-database-via-ssh-without-installing-anything-and-leave-zero-footprint-494d)** — **5** 👍 · 0 💬
 * **[When SMART Says Healthy and Your RAID Is Silently Corrupting Data](https://dev.to/hoelee/when-smart-says-healthy-and-your-raid-is-silently-corrupting-data-1fi3)** — **1** 👍 · 2 💬
+* **[Claude Code Auto Mode: why .claudeignore fails and how to lock it](https://dev.to/axrisi/claude-code-auto-mode-why-claudeignore-fails-and-how-to-lock-it-2fl0)** — **1** 👍 · 1 💬
 
 ## 🔖 Top Networking
 
@@ -33,4 +33,4 @@
 * **[Exit Status 127 Means 'Command Not Found' — Except When a Desktop Client Forks It](https://dev.to/dong_liu_359083387a3f9025/exit-status-127-means-command-not-found-except-when-a-desktop-client-forks-it-p5a)** — **0** 👍 · 0 💬
 * **[The Hidden Journey of an API Request: From Client to Database](https://dev.to/mukhil_77/the-hidden-journey-of-an-api-request-from-client-to-database-2dg6)** — **0** 👍 · 0 💬
 
-<!-- Log-ID: 2026-12-13T05:05:08.111702+00:00 -->
+<!-- Log-ID: 2026-12-13T07:12:26.407252+00:00 -->
