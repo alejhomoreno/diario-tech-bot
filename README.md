@@ -5,15 +5,15 @@
 ### 🛠️ Built with:
 <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg'></code>
 
-📅 **Last Update:** 2026-12-13 09:54 (UTC)
+📅 **Last Update:** 2026-12-14 04:09 (UTC)
 
 ---
 
 ## 🔖 Top Java
 
-* **[Faster Reads the Build Won't Let You Break, and gRPC for Your Java Backend](https://dev.to/codenameone/faster-reads-the-build-wont-let-you-break-and-grpc-for-your-java-backend-j4n)** — **6** 👍 · 0 💬
-* **[Build a Side Scroller Your Server Can Replay Frame for Frame](https://dev.to/codenameone/build-a-side-scroller-your-server-can-replay-frame-for-frame-fmb)** — **1** 👍 · 0 💬
-* **[I Built an AI Document Assistant in Java with Groq (RAG, Multi-Document and Extraction)](https://dev.to/yladraoui/i-built-an-ai-document-assistant-in-java-with-groq-rag-multi-document-and-extraction-1793)** — **1** 👍 · 0 💬
+* **[Java Problem Solving: 3 Important String Reversal Problems with Logic and Code](https://dev.to/narasimma/java-problem-solving-3-important-string-reversal-problems-with-logic-and-code-3eel)** — **5** 👍 · 0 💬
+* **[Design Patterns: Singleton Design Pattern](https://dev.to/rohithv07/design-patterns-singleton-design-pattern-hd1)** — **3** 👍 · 0 💬
+* **[My AI code reviewer blocked a PR for a slow test suite. Here's what I fixed in 1.1.5](https://dev.to/sweety717/my-ai-code-reviewer-blocked-a-pr-for-a-slow-test-suite-heres-what-i-fixed-in-115-58j3)** — **2** 👍 · 4 💬
 
 ## 🔖 Top Keycloak
 
@@ -23,14 +23,14 @@
 
 ## 🔖 Top Devops
 
-* **[I Got Tired of Switching Between PuTTY and WinSCP, So I Built Ferry](https://dev.to/thienng65/i-got-tired-of-switching-between-putty-and-winscp-so-i-built-ferry-1fe3)** — **6** 👍 · 1 💬
-* **[How to Export a Remote MySQL Database via SSH Without Installing Anything (And Leave Zero Footprint)](https://dev.to/tahsin000/how-to-export-a-remote-mysql-database-via-ssh-without-installing-anything-and-leave-zero-footprint-494d)** — **5** 👍 · 0 💬
-* **[Claude Code Auto Mode: why .claudeignore fails and how to lock it](https://dev.to/axrisi/claude-code-auto-mode-why-claudeignore-fails-and-how-to-lock-it-2fl0)** — **2** 👍 · 1 💬
+* **[Our Product Hunt Demo Took Blender, Claude, Four Laptops and a Farm of Strangers](https://dev.to/lovestaco/our-product-hunt-demo-took-blender-claude-four-laptops-and-a-farm-of-strangers-2j30)** — **41** 👍 · 2 💬
+* **[Solana Pulse is back online: what I rebuilt, and what I'd do differently](https://dev.to/timothymycompc/solana-pulse-is-back-online-what-i-rebuilt-and-what-id-do-differently-3kej)** — **0** 👍 · 2 💬
+* **[I built a zero-network (CSP connect-src 'none') browser tool to sanitize .env, K8s YAML & DB URIs before pasting into Claude/ChatGPT](https://dev.to/phc_phm_6f5a3088ef49674/i-built-a-zero-network-csp-connect-src-none-browser-tool-to-sanitize-env-k8s-yaml-db-uris-36in)** — **0** 👍 · 1 💬
 
 ## 🔖 Top Networking
 
-* **[Why a green VPN icon doesn't stop Chrome from leaking DNS and WebRTC](https://dev.to/tokenbeez/why-a-green-vpn-icon-doesnt-stop-chrome-from-leaking-dns-and-webrtc-191k)** — **0** 👍 · 1 💬
-* **[When cert-manager stops renewing: reading the Certificate, Order, and Challenge chain](https://dev.to/xdsai/when-cert-manager-stops-renewing-reading-the-certificate-order-and-challenge-chain-1nig)** — **0** 👍 · 0 💬
-* **[The NSA Said "Move to Post-Quantum Now." Here's the 15-Minute Audit for Your Network (Real Commands)](https://dev.to/thinqtank/the-nsa-said-move-to-post-quantum-now-heres-the-15-minute-audit-for-your-network-real-commands-4nmn)** — **0** 👍 · 0 💬
+* **[Two processes, one port, no error: a Windows socket option that cost me two days](https://dev.to/hymanchou/two-processes-one-port-no-error-a-windows-socket-option-that-cost-me-two-days-l0l)** — **1** 👍 · 2 💬
+* **[WireGuard exclude LAN: the exact AllowedIPs lists (24, 31 and 40 blocks)](https://dev.to/ricco020/wireguard-exclude-lan-the-exact-allowedips-lists-24-31-and-40-blocks-43p)** — **0** 👍 · 2 💬
+* **[Zero-Dependency HSMS & SECS/GEM on .NET Framework 4.8 through .NET 10: Custom Engine vs. Secs4Net Benchmarks](https://dev.to/xuanye_li_48609558692e2e6/zero-dependency-hsms-secsgem-on-net-framework-48-through-net-10-custom-engine-vs-secs4net-2hn7)** — **0** 👍 · 0 💬
 
-<!-- Log-ID: 2026-12-13T09:54:19.180812+00:00 -->
+<!-- Log-ID: 2026-12-14T04:09:48.225733+00:00 -->
