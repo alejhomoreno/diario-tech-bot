@@ -5,7 +5,7 @@
 ### 🛠️ Built with:
 <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg'></code>
 
-📅 **Last Update:** 2026-12-16 21:33 (UTC)
+📅 **Last Update:** 2026-12-16 23:38 (UTC)
 
 ---
 
@@ -23,8 +23,8 @@
 
 ## 🔖 Top Devops
 
-* **[Nobody Orders the Documentation ☕](https://dev.to/thethirdcup/nobody-orders-the-documentation-1m1o)** — **45** 👍 · 10 💬
-* **[I Tested 40 Prompt Injection Attacks on My AWS AI SRE. 12 Worked. Then I Fixed It.](https://dev.to/aws-builders/i-tested-40-prompt-injection-attacks-on-my-aws-ai-sre-12-worked-then-i-fixed-it-1ojl)** — **35** 👍 · 51 💬
+* **[Nobody Orders the Documentation ☕](https://dev.to/thethirdcup/nobody-orders-the-documentation-1m1o)** — **48** 👍 · 11 💬
+* **[I Tested 40 Prompt Injection Attacks on My AWS AI SRE. 12 Worked. Then I Fixed It.](https://dev.to/aws-builders/i-tested-40-prompt-injection-attacks-on-my-aws-ai-sre-12-worked-then-i-fixed-it-1ojl)** — **40** 👍 · 52 💬
 * **[We cut our cloud bill 42% in a week using Claude Code (with prompts)](https://dev.to/dailydotdev/we-cut-our-cloud-bill-42-in-a-week-using-claude-code-with-prompts-hab)** — **1** 👍 · 1 💬
 
 ## 🔖 Top Networking
@@ -33,4 +33,4 @@
 * **[Blog 1: Getting In — Or, How I Spent An Afternoon Fighting Just To Log Into My Own Server](https://dev.to/melnet/blog-1-getting-in-or-how-i-spent-an-afternoon-fighting-just-to-log-into-my-own-server-1gac)** — **1** 👍 · 0 💬
 * **[How to debug a DNS SERVFAIL with dig: DNSSEC mismatches, lame delegation and the stale DS record](https://dev.to/upordownonline/how-to-debug-a-dns-servfail-with-dig-dnssec-mismatches-lame-delegation-and-the-stale-ds-record-4n2a)** — **1** 👍 · 0 💬
 
-<!-- Log-ID: 2026-12-16T21:33:10.112195+00:00 -->
+<!-- Log-ID: 2026-12-16T23:38:49.724259+00:00 -->
