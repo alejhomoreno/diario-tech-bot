@@ -5,32 +5,32 @@
 ### 🛠️ Built with:
 <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg'></code>
 
-📅 **Last Update:** 2026-12-15 16:24 (UTC)
+📅 **Last Update:** 2026-12-16 06:22 (UTC)
 
 ---
 
 ## 🔖 Top Java
 
-* **[Design Patterns: Builder Pattern](https://dev.to/rohithv07/design-patterns-builder-pattern-3fbf)** — **1** 👍 · 0 💬
-* **[Calculate Excel Formulas in Java: XLOOKUP, FILTER & More](https://dev.to/potix/calculate-excel-formulas-in-java-xlookup-filter-more-426p)** — **1** 👍 · 0 💬
-* **[Quartz Scheduler from Scratch. Part 1. Core Components](https://dev.to/axelix-labs/quartz-scheduler-from-scratch-part-1-core-components-259h)** — **1** 👍 · 0 💬
+* **[EasyBuggy Boot 2.0 is out: a deliberately vulnerable Spring Boot app, now with LLM attacks, OpenID Connect flaws and a mini-CTF](https://dev.to/ktamura/easybuggy-boot-20-is-out-a-deliberately-vulnerable-spring-boot-app-now-with-llm-attacks-openid-2dpk)** — **1** 👍 · 1 💬
+* **[Design Patterns: Builder Pattern](https://dev.to/rohithv07/design-patterns-builder-pattern-3fbf)** — **1** 👍 · 1 💬
+* **[Inheritance... (OOP)D-3 [inheritance, Types of inheritance, Method overriding]](https://dev.to/nandhu_1105/inheritance-oopd-3-inheritance-types-of-inheritance-method-overriding-2h3)** — **1** 👍 · 0 💬
 
 ## 🔖 Top Keycloak
 
-* **[Securing a TypeScript MCP Server with Keycloak and OAuth 2.0](https://dev.to/hadil/securing-a-typescript-mcp-server-with-keycloak-and-oauth-20-jka)** — **44** 👍 · 19 💬
+* **[Securing a TypeScript MCP Server with Keycloak and OAuth 2.0](https://dev.to/hadil/securing-a-typescript-mcp-server-with-keycloak-and-oauth-20-jka)** — **47** 👍 · 23 💬
 * **[Let an AI Agent Act for a User, With Consent: Token Exchange Delegation in Keycloak](https://dev.to/anoopgopi/let-an-ai-agent-act-for-a-user-with-consent-token-exchange-delegation-in-keycloak-12jk)** — **1** 👍 · 3 💬
 * **[Authentication for Kubernetes Using OpenID (Keycloak)](https://dev.to/muratcabuk/authentication-for-kubernetes-using-openid-keycloak-lj3)** — **1** 👍 · 0 💬
 
 ## 🔖 Top Devops
 
-* **[I Tested 40 Prompt Injection Attacks on My AWS AI SRE. 12 Worked. Then I Fixed It.](https://dev.to/aws-builders/i-tested-40-prompt-injection-attacks-on-my-aws-ai-sre-12-worked-then-i-fixed-it-1ojl)** — **15** 👍 · 17 💬
+* **[I Tested 40 Prompt Injection Attacks on My AWS AI SRE. 12 Worked. Then I Fixed It.](https://dev.to/aws-builders/i-tested-40-prompt-injection-attacks-on-my-aws-ai-sre-12-worked-then-i-fixed-it-1ojl)** — **26** 👍 · 34 💬
 * **[Linux Server Backup Strategies: How to Protect Your Business Data](https://dev.to/arthur_luca/linux-server-backup-strategies-how-to-protect-your-business-data-4lmd)** — **5** 👍 · 0 💬
-* **[I kept running git commands after its disk filled up](https://dev.to/alexgeorgiev17/i-kept-running-git-commands-after-its-disk-filled-up-41b7)** — **3** 👍 · 1 💬
+* **[UFW without the lockout: the order of commands that matters](https://dev.to/bigdomainhost/ufw-without-the-lockout-the-order-of-commands-that-matters-3k82)** — **2** 👍 · 3 💬
 
 ## 🔖 Top Networking
 
-* **[Transit Gateway Policy-Based Routing Reaches GovCloud: Rules, Limits, CLI Sample](https://dev.to/damogallagher/transit-gateway-policy-based-routing-reaches-govcloud-rules-limits-cli-sample-958)** — **0** 👍 · 1 💬
-* **[LTE and 5G Link Budgets, Explained with Real Numbers](https://dev.to/pmpdilshan/lte-and-5g-link-budgets-explained-with-real-numbers-4mgl)** — **0** 👍 · 1 💬
-* **[My Cloudflare tunnel worked everywhere except my home Wi-Fi](https://dev.to/fxdgif/from-localhost-to-your-phone-with-a-cloudflare-quick-tunnel-3-things-that-broke-300e)** — **0** 👍 · 0 💬
+* **[6G Is Now on a Calendar. Here's What It Means for RF Planners](https://dev.to/pmpdilshan/6g-is-now-on-a-calendar-heres-what-it-means-for-rf-planners-535f)** — **0** 👍 · 1 💬
+* **[My Cloudflare tunnel worked everywhere except my home Wi-Fi](https://dev.to/fxdgif/from-localhost-to-your-phone-with-a-cloudflare-quick-tunnel-3-things-that-broke-300e)** — **0** 👍 · 1 💬
+* **[Two-pass nmap: find live hosts first, scan ports second](https://dev.to/rockyyy/two-pass-nmap-find-live-hosts-first-scan-ports-second-j2m)** — **0** 👍 · 1 💬
 
-<!-- Log-ID: 2026-12-15T16:24:47.835531+00:00 -->
+<!-- Log-ID: 2026-12-16T06:22:11.940232+00:00 -->
