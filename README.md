@@ -5,15 +5,15 @@
 ### 🛠️ Built with:
 <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg'></code>
 
-📅 **Last Update:** 2026-12-16 06:22 (UTC)
+📅 **Last Update:** 2026-12-16 08:16 (UTC)
 
 ---
 
 ## 🔖 Top Java
 
-* **[EasyBuggy Boot 2.0 is out: a deliberately vulnerable Spring Boot app, now with LLM attacks, OpenID Connect flaws and a mini-CTF](https://dev.to/ktamura/easybuggy-boot-20-is-out-a-deliberately-vulnerable-spring-boot-app-now-with-llm-attacks-openid-2dpk)** — **1** 👍 · 1 💬
-* **[Design Patterns: Builder Pattern](https://dev.to/rohithv07/design-patterns-builder-pattern-3fbf)** — **1** 👍 · 1 💬
+* **[EasyBuggy Boot 2.0 is out: a deliberately vulnerable Spring Boot app, now with LLM attacks, OpenID Connect flaws and a mini-CTF](https://dev.to/ktamura/easybuggy-boot-20-is-out-a-deliberately-vulnerable-spring-boot-app-now-with-llm-attacks-openid-2dpk)** — **1** 👍 · 7 💬
 * **[Inheritance... (OOP)D-3 [inheritance, Types of inheritance, Method overriding]](https://dev.to/nandhu_1105/inheritance-oopd-3-inheritance-types-of-inheritance-method-overriding-2h3)** — **1** 👍 · 0 💬
+* **[Calculate Excel Formulas in Java: XLOOKUP, FILTER & More](https://dev.to/potix/calculate-excel-formulas-in-java-xlookup-filter-more-426p)** — **1** 👍 · 0 💬
 
 ## 🔖 Top Keycloak
 
@@ -23,14 +23,14 @@
 
 ## 🔖 Top Devops
 
-* **[I Tested 40 Prompt Injection Attacks on My AWS AI SRE. 12 Worked. Then I Fixed It.](https://dev.to/aws-builders/i-tested-40-prompt-injection-attacks-on-my-aws-ai-sre-12-worked-then-i-fixed-it-1ojl)** — **26** 👍 · 34 💬
-* **[Linux Server Backup Strategies: How to Protect Your Business Data](https://dev.to/arthur_luca/linux-server-backup-strategies-how-to-protect-your-business-data-4lmd)** — **5** 👍 · 0 💬
-* **[UFW without the lockout: the order of commands that matters](https://dev.to/bigdomainhost/ufw-without-the-lockout-the-order-of-commands-that-matters-3k82)** — **2** 👍 · 3 💬
+* **[I Tested 40 Prompt Injection Attacks on My AWS AI SRE. 12 Worked. Then I Fixed It.](https://dev.to/aws-builders/i-tested-40-prompt-injection-attacks-on-my-aws-ai-sre-12-worked-then-i-fixed-it-1ojl)** — **30** 👍 · 35 💬
+* **[Nobody Orders the Documentation ☕](https://dev.to/thethirdcup/nobody-orders-the-documentation-1m1o)** — **25** 👍 · 1 💬
+* **[Lessons I learned from building a Mac app for Colima!](https://dev.to/necoz/lessons-i-learned-from-building-a-mac-app-for-colima-4id7)** — **17** 👍 · 1 💬
 
 ## 🔖 Top Networking
 
 * **[6G Is Now on a Calendar. Here's What It Means for RF Planners](https://dev.to/pmpdilshan/6g-is-now-on-a-calendar-heres-what-it-means-for-rf-planners-535f)** — **0** 👍 · 1 💬
 * **[My Cloudflare tunnel worked everywhere except my home Wi-Fi](https://dev.to/fxdgif/from-localhost-to-your-phone-with-a-cloudflare-quick-tunnel-3-things-that-broke-300e)** — **0** 👍 · 1 💬
-* **[Two-pass nmap: find live hosts first, scan ports second](https://dev.to/rockyyy/two-pass-nmap-find-live-hosts-first-scan-ports-second-j2m)** — **0** 👍 · 1 💬
+* **[HTTP Status Codes Explained: 200, 301, 403, 404, 500 and More](https://dev.to/tutocore/http-status-codes-explained-200-301-403-404-500-and-more-401o)** — **0** 👍 · 0 💬
 
-<!-- Log-ID: 2026-12-16T06:22:11.940232+00:00 -->
+<!-- Log-ID: 2026-12-16T08:16:46.737320+00:00 -->
