@@ -5,7 +5,7 @@
 ### 🛠️ Built with:
 <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg'></code>
 
-📅 **Last Update:** 2026-12-17 18:13 (UTC)
+📅 **Last Update:** 2026-12-17 21:38 (UTC)
 
 ---
 
@@ -24,13 +24,13 @@
 ## 🔖 Top Devops
 
 * **[Local Kubernetes on your Mac, without Docker Desktop](https://dev.to/necoz/local-kubernetes-on-your-mac-without-docker-desktop-1l34)** — **39** 👍 · 3 💬
-* **[The Test Was Green. Production Disagreed.](https://dev.to/debashish_ghosal/the-test-was-green-production-disagreed-3jgo)** — **10** 👍 · 3 💬
+* **[The Test Was Green. Production Disagreed.](https://dev.to/debashish_ghosal/the-test-was-green-production-disagreed-3jgo)** — **11** 👍 · 3 💬
 * **[What happened when I pointed a Valkey replica at my Redis primary](https://dev.to/alexgeorgiev17/what-happened-when-i-pointed-a-valkey-replica-at-my-redis-primary-32i9)** — **8** 👍 · 1 💬
 
 ## 🔖 Top Networking
 
-* **[I built the network in Cisco Packet Tracer: two firewalls, a DMZ, an internal LAN](https://dev.to/prostodiva/i-built-the-network-in-cisco-packet-tracer-two-firewalls-a-dmz-an-internal-lan-2862)** — **0** 👍 · 1 💬
-* **[Fixing 192.168.1.100 IP Collisions When a New Camera or Switch Meets Your Router's First DHCP Lease](https://dev.to/routeripguide/fixing-1921681100-ip-collisions-when-a-new-camera-or-switch-meets-your-routers-first-dhcp-lease-4ag5)** — **0** 👍 · 0 💬
-* **[Why Do Games Lag? Frame Rate, Ping, and What Actually Causes It](https://dev.to/simulatedsphere/why-do-games-lag-frame-rate-ping-and-what-actually-causes-it-57p3)** — **0** 👍 · 0 💬
+* **[The 20-day TLS trap: Windows drops ECDSA P-256 roots on Feb 23, 2027 (before Chrome and Edge)](https://dev.to/ironkem/the-20-day-tls-trap-windows-drops-ecdsa-p-256-roots-on-feb-23-2027-before-chrome-and-edge-844)** — **1** 👍 · 0 💬
+* **[I built the network in Cisco Packet Tracer: two firewalls, a DMZ, an internal LAN](https://dev.to/prostodiva/i-built-the-network-in-cisco-packet-tracer-two-firewalls-a-dmz-an-internal-lan-2862)** — **0** 👍 · 2 💬
+* **[What 460 Device Upgrades Taught Me About Network Resilience](https://dev.to/aqueeluddin/what-460-device-upgrades-taught-me-about-network-resilience-4hb7)** — **0** 👍 · 0 💬
 
-<!-- Log-ID: 2026-12-17T18:13:41.280261+00:00 -->
+<!-- Log-ID: 2026-12-17T21:38:30.259830+00:00 -->
