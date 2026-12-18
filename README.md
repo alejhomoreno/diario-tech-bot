@@ -5,7 +5,7 @@
 ### 🛠️ Built with:
 <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg'></code>
 
-📅 **Last Update:** 2026-12-17 21:38 (UTC)
+📅 **Last Update:** 2026-12-18 01:57 (UTC)
 
 ---
 
@@ -23,9 +23,9 @@
 
 ## 🔖 Top Devops
 
-* **[Local Kubernetes on your Mac, without Docker Desktop](https://dev.to/necoz/local-kubernetes-on-your-mac-without-docker-desktop-1l34)** — **39** 👍 · 3 💬
-* **[The Test Was Green. Production Disagreed.](https://dev.to/debashish_ghosal/the-test-was-green-production-disagreed-3jgo)** — **11** 👍 · 3 💬
-* **[What happened when I pointed a Valkey replica at my Redis primary](https://dev.to/alexgeorgiev17/what-happened-when-i-pointed-a-valkey-replica-at-my-redis-primary-32i9)** — **8** 👍 · 1 💬
+* **[The Test Was Green. Production Disagreed.](https://dev.to/debashish_ghosal/the-test-was-green-production-disagreed-3jgo)** — **12** 👍 · 3 💬
+* **[How to build a queue dashboard that tells you when to act](https://dev.to/robertpaschal/how-to-build-a-queue-dashboard-that-tells-you-when-to-act-2ko6)** — **6** 👍 · 14 💬
+* **[Deploying LobeHub — AI Agent Harness](https://dev.to/vultr/deploying-lobehub-ai-agent-harness-27ii)** — **5** 👍 · 0 💬
 
 ## 🔖 Top Networking
 
@@ -33,4 +33,4 @@
 * **[I built the network in Cisco Packet Tracer: two firewalls, a DMZ, an internal LAN](https://dev.to/prostodiva/i-built-the-network-in-cisco-packet-tracer-two-firewalls-a-dmz-an-internal-lan-2862)** — **0** 👍 · 2 💬
 * **[What 460 Device Upgrades Taught Me About Network Resilience](https://dev.to/aqueeluddin/what-460-device-upgrades-taught-me-about-network-resilience-4hb7)** — **0** 👍 · 0 💬
 
-<!-- Log-ID: 2026-12-17T21:38:30.259830+00:00 -->
+<!-- Log-ID: 2026-12-18T01:57:09.462688+00:00 -->
