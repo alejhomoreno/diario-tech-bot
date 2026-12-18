@@ -5,27 +5,27 @@
 ### 🛠️ Built with:
 <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg'></code>
 
-📅 **Last Update:** 2026-12-18 01:57 (UTC)
+📅 **Last Update:** 2026-12-18 17:59 (UTC)
 
 ---
 
 ## 🔖 Top Java
 
-* **[Java Collection FrameWork?](https://dev.to/narasimma/java-collection-framework-3eg5)** — **5** 👍 · 0 💬
-* **[Twenty New Components You Won't Have to Write Yourself](https://dev.to/codenameone/twenty-new-components-you-wont-have-to-write-yourself-2233)** — **1** 👍 · 0 💬
-* **[Spring AI Agent: qué agrega sobre ChatClient](https://dev.to/matigfv/spring-ai-agent-que-agrega-sobre-chatclient-2gci)** — **1** 👍 · 0 💬
+* **[MVI Technologies Technical Interview Experience | Java Developer Interview Questions](https://dev.to/narasimma/mvi-technologies-technical-interview-experience-java-developer-interview-questions-103j)** — **5** 👍 · 0 💬
+* **[What I fixed in my AI code reviewer after running it on commons-lang and gson](https://dev.to/sweety717/what-i-fixed-in-my-ai-code-reviewer-after-running-it-on-commons-lang-and-gson-483l)** — **1** 👍 · 4 💬
+* **[I See Dead Apps](https://dev.to/codenameone/i-see-dead-apps-3h4l)** — **1** 👍 · 0 💬
 
 ## 🔖 Top Keycloak
 
-* **[Securing a TypeScript MCP Server with Keycloak and OAuth 2.0](https://dev.to/hadil/securing-a-typescript-mcp-server-with-keycloak-and-oauth-20-jka)** — **53** 👍 · 25 💬
-* **[AWS CDK 100 Drill Exercises #024: ALB OIDC Authentication Backed by Keycloak on ECS Fargate](https://dev.to/aws-builders/aws-cdk-100-drill-exercises-024-alb-oidc-authentication-backed-by-keycloak-on-ecs-fargate-21nn)** — **1** 👍 · 0 💬
-* **[Adding SSE Live Updates Logged Out Users With Multiple Tabs: Fixing the Refresh Token Race](https://dev.to/nazrinsuleymanli/adding-sse-live-updates-logged-out-users-with-multiple-tabs-fixing-the-refresh-token-race-5om)** — **0** 👍 · 2 💬
+* **[Securing a TypeScript MCP Server with Keycloak and OAuth 2.0](https://dev.to/hadil/securing-a-typescript-mcp-server-with-keycloak-and-oauth-20-jka)** — **99** 👍 · 29 💬
+* **[I measured what patching Keycloak's new broker bug actually costs](https://dev.to/alexgeorgiev17/i-measured-what-patching-keycloaks-new-broker-bug-actually-costs-3m5g)** — **7** 👍 · 1 💬
+* **[Deploying Keycloak — Open-Source Identity and Access Management](https://dev.to/vultr/deploying-keycloak-open-source-identity-and-access-management-3mi2)** — **5** 👍 · 0 💬
 
 ## 🔖 Top Devops
 
-* **[The Test Was Green. Production Disagreed.](https://dev.to/debashish_ghosal/the-test-was-green-production-disagreed-3jgo)** — **12** 👍 · 3 💬
-* **[How to build a queue dashboard that tells you when to act](https://dev.to/robertpaschal/how-to-build-a-queue-dashboard-that-tells-you-when-to-act-2ko6)** — **6** 👍 · 14 💬
-* **[Deploying LobeHub — AI Agent Harness](https://dev.to/vultr/deploying-lobehub-ai-agent-harness-27ii)** — **5** 👍 · 0 💬
+* **[Deploy FastAPI to Cloud Run in an existing Google Cloud project with Encore](https://dev.to/encore/deploy-fastapi-to-cloud-run-in-an-existing-google-cloud-project-with-encore-djn)** — **30** 👍 · 0 💬
+* **[The Dashboard Was Green. The Data Was 47 Minutes Old.](https://dev.to/le_beltagy/the-dashboard-was-green-the-data-was-47-minutes-old-30ej)** — **20** 👍 · 6 💬
+* **[Managed Kafka disaster recovery across regions: one address, one approval, every confirmed message delivered](https://dev.to/gde/managed-kafka-disaster-recovery-across-regions-one-address-one-approval-every-confirmed-message-14bb)** — **14** 👍 · 6 💬
 
 ## 🔖 Top Networking
 
@@ -33,4 +33,4 @@
 * **[I built the network in Cisco Packet Tracer: two firewalls, a DMZ, an internal LAN](https://dev.to/prostodiva/i-built-the-network-in-cisco-packet-tracer-two-firewalls-a-dmz-an-internal-lan-2862)** — **0** 👍 · 2 💬
 * **[What 460 Device Upgrades Taught Me About Network Resilience](https://dev.to/aqueeluddin/what-460-device-upgrades-taught-me-about-network-resilience-4hb7)** — **0** 👍 · 0 💬
 
-<!-- Log-ID: 2026-12-18T01:57:09.462688+00:00 -->
+<!-- Log-ID: 2026-12-18T17:59:19.759024+00:00 -->
