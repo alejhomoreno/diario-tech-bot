@@ -5,27 +5,27 @@
 ### 🛠️ Built with:
 <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg'></code>
 
-📅 **Last Update:** 2026-12-19 01:54 (UTC)
+📅 **Last Update:** 2026-12-19 17:28 (UTC)
 
 ---
 
 ## 🔖 Top Java
 
-* **[MVI Technologies Technical Interview Experience | Java Developer Interview Questions](https://dev.to/narasimma/mvi-technologies-technical-interview-experience-java-developer-interview-questions-103j)** — **5** 👍 · 0 💬
-* **[What I fixed in my AI code reviewer after running it on commons-lang and gson](https://dev.to/sweety717/what-i-fixed-in-my-ai-code-reviewer-after-running-it-on-commons-lang-and-gson-483l)** — **2** 👍 · 6 💬
-* **[I See Dead Apps](https://dev.to/codenameone/i-see-dead-apps-3h4l)** — **1** 👍 · 0 💬
+* **[Java Coding Practice: 4 Real-World Problems Using ArrayList, HashSet, HashMap & Nested Loops](https://dev.to/narasimma/java-coding-practice-4-real-world-problems-using-arraylist-hashset-hashmap-nested-loops-l8h)** — **5** 👍 · 0 💬
+* **[How I Built a Fast SaaS Note App With Java 21, Sharded SQLite, and Solid 2.0 (No Cloud)](https://dev.to/fckueve/how-i-built-a-fast-saas-note-app-with-java-21-sharded-sqlite-and-solid-20-no-cloud-1470)** — **0** 👍 · 2 💬
+* **[TLS without the magic: what happens when an application calls an HTTPS endpoint](https://dev.to/denis_toropov/tls-without-the-magic-what-happens-when-an-application-calls-an-https-endpoint-28fa)** — **0** 👍 · 1 💬
 
 ## 🔖 Top Keycloak
 
-* **[Securing a TypeScript MCP Server with Keycloak and OAuth 2.0](https://dev.to/hadil/securing-a-typescript-mcp-server-with-keycloak-and-oauth-20-jka)** — **99** 👍 · 31 💬
+* **[Securing a TypeScript MCP Server with Keycloak and OAuth 2.0](https://dev.to/hadil/securing-a-typescript-mcp-server-with-keycloak-and-oauth-20-jka)** — **109** 👍 · 32 💬
 * **[I measured what patching Keycloak's new broker bug actually costs](https://dev.to/alexgeorgiev17/i-measured-what-patching-keycloaks-new-broker-bug-actually-costs-3m5g)** — **8** 👍 · 2 💬
 * **[Deploying Keycloak — Open-Source Identity and Access Management](https://dev.to/vultr/deploying-keycloak-open-source-identity-and-access-management-3mi2)** — **5** 👍 · 0 💬
 
 ## 🔖 Top Devops
 
-* **[Deploy FastAPI to Cloud Run in an existing Google Cloud project with Encore](https://dev.to/encore/deploy-fastapi-to-cloud-run-in-an-existing-google-cloud-project-with-encore-djn)** — **30** 👍 · 0 💬
-* **[Postgres Is Healthy. Can My Agent Use Its Database Yet?](https://dev.to/gde/postgres-is-healthy-can-my-agent-use-its-database-yet-3133)** — **17** 👍 · 5 💬
-* **[Managed Kafka disaster recovery across regions: one address, one approval, every confirmed message delivered](https://dev.to/gde/managed-kafka-disaster-recovery-across-regions-one-address-one-approval-every-confirmed-message-14bb)** — **15** 👍 · 6 💬
+* **[Postgres Is Healthy. Can My Agent Use Its Database Yet?](https://dev.to/gde/postgres-is-healthy-can-my-agent-use-its-database-yet-3133)** — **22** 👍 · 8 💬
+* **[Stop Collecting DevOps Tools: Build This Git-to-Kubernetes Workflow Instead](https://dev.to/yash_sonawane25/stop-collecting-devops-tools-build-this-git-to-kubernetes-workflow-instead-4lge)** — **6** 👍 · 0 💬
+* **[One line of YAML gave me 1,800 failed pods in three minutes](https://dev.to/devopsbishal/one-line-of-yaml-gave-me-1800-failed-pods-in-three-minutes-3h09)** — **1** 👍 · 6 💬
 
 ## 🔖 Top Networking
 
@@ -33,4 +33,4 @@
 * **[I built the network in Cisco Packet Tracer: two firewalls, a DMZ, an internal LAN](https://dev.to/prostodiva/i-built-the-network-in-cisco-packet-tracer-two-firewalls-a-dmz-an-internal-lan-2862)** — **0** 👍 · 2 💬
 * **[What 460 Device Upgrades Taught Me About Network Resilience](https://dev.to/aqueeluddin/what-460-device-upgrades-taught-me-about-network-resilience-4hb7)** — **0** 👍 · 0 💬
 
-<!-- Log-ID: 2026-12-19T01:54:47.072149+00:00 -->
+<!-- Log-ID: 2026-12-19T17:28:32.937904+00:00 -->
