@@ -5,7 +5,7 @@
 ### 🛠️ Built with:
 <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg'></code>
 
-📅 **Last Update:** 2026-12-19 20:44 (UTC)
+📅 **Last Update:** 2026-12-20 01:42 (UTC)
 
 ---
 
@@ -24,13 +24,13 @@
 ## 🔖 Top Devops
 
 * **[Stop Collecting DevOps Tools: Build This Git-to-Kubernetes Workflow Instead](https://dev.to/yash_sonawane25/stop-collecting-devops-tools-build-this-git-to-kubernetes-workflow-instead-4lge)** — **6** 👍 · 0 💬
+* **[Bringing NVIDIA Run:ai Control Plane Ideas to Docker Compose: Node Pools, Fair-Share Borrowing, 3-Layer Policies & Read-Only MCP](https://dev.to/gde/bringing-nvidia-runai-control-plane-ideas-to-docker-compose-node-pools-fair-share-borrowing-51d2)** — **3** 👍 · 2 💬
 * **[A 25 MB log file became 287 GB in 3.5 hours](https://dev.to/wild_devs_net/a-25-mb-log-file-became-287-gb-in-35-hours-26oc)** — **2** 👍 · 3 💬
-* **[How Hindsight Caught a Migration and Connection Pool Collision](https://dev.to/cbscu4cse25641/how-hindsight-caught-a-migration-and-connection-pool-collision-189e)** — **1** 👍 · 0 💬
 
 ## 🔖 Top Networking
 
-* **[The 20-day TLS trap: Windows drops ECDSA P-256 roots on Feb 23, 2027 (before Chrome and Edge)](https://dev.to/ironkem/the-20-day-tls-trap-windows-drops-ecdsa-p-256-roots-on-feb-23-2027-before-chrome-and-edge-844)** — **1** 👍 · 0 💬
-* **[I built the network in Cisco Packet Tracer: two firewalls, a DMZ, an internal LAN](https://dev.to/prostodiva/i-built-the-network-in-cisco-packet-tracer-two-firewalls-a-dmz-an-internal-lan-2862)** — **0** 👍 · 2 💬
-* **[What 460 Device Upgrades Taught Me About Network Resilience](https://dev.to/aqueeluddin/what-460-device-upgrades-taught-me-about-network-resilience-4hb7)** — **0** 👍 · 0 💬
+* **[Reassembling ISO-TP Messages from a candump Log in Plain Python](https://dev.to/ocsaly/reassembling-iso-tp-messages-from-a-candump-log-in-plain-python-34fl)** — **1** 👍 · 0 💬
+* **[Per-app routing without proxy settings: WinDivert on Windows, nftables + NFQUEUE on Linux](https://dev.to/zaidx88/per-app-routing-without-proxy-settings-windivert-on-windows-nftables-nfqueue-on-linux-1if0)** — **0** 👍 · 1 💬
+* **[Ping works by IP but not by name: what the packets show](https://dev.to/znetlab/ping-works-by-ip-but-not-by-name-a-dns-troubleshooting-checklist-pk3)** — **0** 👍 · 1 💬
 
-<!-- Log-ID: 2026-12-19T20:44:14.303141+00:00 -->
+<!-- Log-ID: 2026-12-20T01:42:12.802484+00:00 -->
