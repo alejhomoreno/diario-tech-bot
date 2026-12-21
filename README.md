@@ -5,32 +5,32 @@
 ### 🛠️ Built with:
 <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg'></code>
 
-📅 **Last Update:** 2026-12-21 01:51 (UTC)
+📅 **Last Update:** 2026-12-21 21:29 (UTC)
 
 ---
 
 ## 🔖 Top Java
 
-* **[All your prompt tests passed. So why did the agent refund the customer twice?](https://dev.to/srijithunni7182/all-your-prompt-tests-passed-so-why-did-the-agent-refund-the-customer-twice-3el0)** — **1** 👍 · 1 💬
-* **[Your Settings Screen From One Annotated Class](https://dev.to/codenameone/your-settings-screen-from-one-annotated-class-27ig)** — **1** 👍 · 0 💬
-* **[Batch Updates in Spring Boot with JdbcTemplate: Stop Saving One Row at a Time](https://dev.to/backendautomationlab/batch-updates-in-spring-boot-with-jdbctemplate-stop-saving-one-row-at-a-time-45kd)** — **0** 👍 · 10 💬
+* **[Building an Advanced CRUD REST API with Spring Boot: DTOs, Validation & Exception Handling](https://dev.to/gihan_benaragama/building-an-advanced-crud-rest-api-with-spring-boot-dtos-validation-exception-handling-8ff)** — **6** 👍 · 1 💬
+* **[Design Patterns: Abstract Factory Pattern](https://dev.to/rohithv07/design-patterns-abstract-factory-pattern-5c1j)** — **1** 👍 · 0 💬
+* **[Google Play Will Rank Apps by Memory. Here's What Changed in Your Build.](https://dev.to/codenameone/google-play-will-rank-apps-by-memory-heres-what-changed-in-your-build-2g2o)** — **1** 👍 · 0 💬
 
 ## 🔖 Top Keycloak
 
-* **[Securing a TypeScript MCP Server with Keycloak and OAuth 2.0](https://dev.to/hadil/securing-a-typescript-mcp-server-with-keycloak-and-oauth-20-jka)** — **110** 👍 · 35 💬
+* **[Auth0 Alternatives in 2027: 5 Identity Platforms Worth Considering](https://dev.to/hadil/auth0-alternatives-in-2027-5-identity-platforms-worth-considering-3oa2)** — **37** 👍 · 2 💬
 * **[I measured what patching Keycloak's new broker bug actually costs](https://dev.to/alexgeorgiev17/i-measured-what-patching-keycloaks-new-broker-bug-actually-costs-3m5g)** — **8** 👍 · 3 💬
 * **[Deploying Keycloak — Open-Source Identity and Access Management](https://dev.to/vultr/deploying-keycloak-open-source-identity-and-access-management-3mi2)** — **5** 👍 · 0 💬
 
 ## 🔖 Top Devops
 
-* **[Unpinned GitHub Actions: 17 refs found and how to pin them by SHA](https://dev.to/0xcindersec/unpinned-github-actions-17-refs-found-and-how-to-pin-them-by-sha-3pl4)** — **1** 👍 · 6 💬
-* **[Running Local Coding LLMs 24/7 on a Single M5 Max 128GB](https://dev.to/rannte/running-local-coding-llms-247-on-a-single-m5-max-128gb-2gjc)** — **1** 👍 · 1 💬
-* **[Optimizing a 1 GB RAM VPS for Side Projects: Swap, Disk IOPS, and the firewalld Double-Gate Trap](https://dev.to/jadenvo259/optimizing-a-1-gb-ram-vps-for-side-projects-swap-disk-iops-and-the-firewalld-double-gate-trap-2j4p)** — **1** 👍 · 1 💬
+* **[Before Blaming a Docker Sandbox Policy, Count the Requests That Arrived](https://dev.to/gde/before-blaming-a-docker-sandbox-policy-count-the-requests-that-arrived-1n62)** — **17** 👍 · 4 💬
+* **[My Agent Ran for 3 Hours, Opened 12 Loops, and the Summary Forgot the Commit Hash](https://dev.to/debashish_ghosal/my-agent-ran-for-3-hours-opened-12-loops-and-the-summary-forgot-the-commit-hash-43km)** — **13** 👍 · 10 💬
+* **[My Own App Got My IP Blocked by My Own Firewall](https://dev.to/elliot_brenya/my-own-app-got-my-ip-blocked-by-my-own-firewall-47ef)** — **2** 👍 · 2 💬
 
 ## 🔖 Top Networking
 
-* **[How I built a 5 MB Windows VPN tray switcher in Rust without Electron or daily UAC prompts](https://dev.to/akm2006/how-i-built-a-5-mb-windows-vpn-tray-switcher-in-rust-without-electron-or-daily-uac-prompts-fd2)** — **2** 👍 · 3 💬
-* **[Received, then destroyed: Ubuntu's Google Cloud kernel silently cuts up to 61 KB off TCP packets it already holds](https://dev.to/christian_schnapka_19de9f/received-then-destroyed-ubuntus-google-cloud-kernel-silently-cuts-up-to-61-kb-off-tcp-packets-it-8mm)** — **2** 👍 · 1 💬
-* **[A Fast HTTPS Proxy in ~60 Lines of Rust: Tokio, CONNECT Tunnels and Backpressure](https://dev.to/eugene_rustgo/a-fast-https-proxy-in-60-lines-of-rust-tokio-connect-tunnels-and-backpressure-4apc)** — **1** 👍 · 2 💬
+* **[Auditing encrypted VPC traffic with VPC Flow Logs encryption_details and jq](https://dev.to/googlecloud/auditing-encrypted-vpc-traffic-with-vpc-flow-logs-encryptiondetails-and-jq-5flm)** — **6** 👍 · 3 💬
+* **[What actually breaks in a mail migration](https://dev.to/mohamednawar/what-actually-breaks-in-a-mail-migration-2036)** — **1** 👍 · 1 💬
+* **[One room, one public IP: how an on-site CTF final broke every per-IP assumption we had](https://dev.to/hi3ris/one-room-one-public-ip-how-an-on-site-ctf-final-broke-every-per-ip-assumption-we-had-oj7)** — **0** 👍 · 2 💬
 
-<!-- Log-ID: 2026-12-21T01:51:38.920504+00:00 -->
+<!-- Log-ID: 2026-12-21T21:29:49.591410+00:00 -->
