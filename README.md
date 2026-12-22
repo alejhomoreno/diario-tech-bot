@@ -5,15 +5,15 @@
 ### 🛠️ Built with:
 <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg'></code>
 
-📅 **Last Update:** 2026-12-22 03:41 (UTC)
+📅 **Last Update:** 2026-12-22 19:49 (UTC)
 
 ---
 
 ## 🔖 Top Java
 
-* **[Building an Advanced CRUD REST API with Spring Boot: DTOs, Validation & Exception Handling](https://dev.to/gihan_benaragama/building-an-advanced-crud-rest-api-with-spring-boot-dtos-validation-exception-handling-8ff)** — **6** 👍 · 1 💬
-* **[Six regex checks that stop an AI recipe generator from publishing nonsense](https://dev.to/guidedesknotes/six-regex-checks-that-stop-an-ai-recipe-generator-from-publishing-nonsense-1ok2)** — **0** 👍 · 1 💬
-* **[SpringBoot Validation: Beyond @NotNull with Core & Custom Bean Validation](https://dev.to/gaurav101/springboot-validation-beyond-notnull-with-core-custom-bean-validation-3e1h)** — **0** 👍 · 1 💬
+* **[ACI Automation Chennai Interview Experience | Java Coding Round Questions for Freshers](https://dev.to/narasimma/aci-automation-chennai-interview-experience-java-coding-round-questions-for-freshers-23p5)** — **5** 👍 · 1 💬
+* **[Introduce Kubernetes, CI/CD to Finovara](https://dev.to/m4rc1nek/introduce-kubernetes-cicd-to-finovara-123)** — **5** 👍 · 0 💬
+* **[Take Card Payments and Run a Register From Java](https://dev.to/codenameone/take-card-payments-and-run-a-register-from-java-1od)** — **1** 👍 · 0 💬
 
 ## 🔖 Top Keycloak
 
@@ -23,14 +23,14 @@
 
 ## 🔖 Top Devops
 
-* **[Before Blaming a Docker Sandbox Policy, Count the Requests That Arrived](https://dev.to/gde/before-blaming-a-docker-sandbox-policy-count-the-requests-that-arrived-1n62)** — **17** 👍 · 6 💬
-* **[My Agent Ran for 3 Hours, Opened 12 Loops, and the Summary Forgot the Commit Hash](https://dev.to/debashish_ghosal/my-agent-ran-for-3-hours-opened-12-loops-and-the-summary-forgot-the-commit-hash-43km)** — **16** 👍 · 16 💬
-* **[AI-Style Text Programming in SQL: How Far Can You Get Without an LLM?](https://dev.to/esproc_spl/ai-style-text-programming-in-sql-how-far-can-you-get-without-an-llm-1fij)** — **6** 👍 · 0 💬
+* **[I Banned the Script That Writes My Test Report](https://dev.to/debashish_ghosal/i-banned-the-script-that-writes-my-test-report-1ahn)** — **12** 👍 · 4 💬
+* **[Timing Git's new way to fold commits against the old one](https://dev.to/alexgeorgiev17/timing-gits-new-way-to-fold-commits-against-the-old-one-2848)** — **10** 👍 · 3 💬
+* **[I benchmarked six PgBouncer pool sizes. Reads and writes wanted different ones](https://dev.to/hamza_rafique544/i-benchmarked-six-pgbouncer-pool-sizes-reads-and-writes-wanted-different-ones-2pk4)** — **2** 👍 · 0 💬
 
 ## 🔖 Top Networking
 
-* **[Auditing encrypted VPC traffic with VPC Flow Logs encryption_details and jq](https://dev.to/googlecloud/auditing-encrypted-vpc-traffic-with-vpc-flow-logs-encryptiondetails-and-jq-5flm)** — **6** 👍 · 4 💬
-* **[One room, one public IP: how an on-site CTF final broke every per-IP assumption we had](https://dev.to/hi3ris/one-room-one-public-ip-how-an-on-site-ctf-final-broke-every-per-ip-assumption-we-had-oj7)** — **0** 👍 · 2 💬
-* **[How a listen() backlog of 16 locked a fleet of devices out for over a minute](https://dev.to/thor-51/how-a-listen-backlog-of-16-locked-a-fleet-of-devices-out-for-over-a-minute-393j)** — **0** 👍 · 1 💬
+* **[IPv6 in AWS: Dual-Stack VPCs, Egress-Only Gateways, and What Doesn't Carry Over from IPv4](https://dev.to/aloknecessary/ipv6-in-aws-dual-stack-vpcs-egress-only-gateways-and-what-doesnt-carry-over-from-ipv4-557o)** — **0** 👍 · 1 💬
+* **[151 of 623: Do Your Azure Private Endpoints Actually Resolve Privately?](https://dev.to/harshit3355/151-of-623-do-your-azure-private-endpoints-actually-resolve-privately-33ok)** — **0** 👍 · 0 💬
+* **[BeaconHunter: measuring C2 beacon detection on 18 captures, then checking whether the number survives](https://dev.to/dwivedula_samrudh_e8cad8d/beaconhunter-measuring-c2-beacon-detection-on-18-captures-then-checking-whether-the-number-48pg)** — **0** 👍 · 0 💬
 
-<!-- Log-ID: 2026-12-22T03:41:51.640689+00:00 -->
+<!-- Log-ID: 2026-12-22T19:49:48.237125+00:00 -->
