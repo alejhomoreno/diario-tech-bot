@@ -5,7 +5,7 @@
 ### 🛠️ Built with:
 <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg'></code>
 
-📅 **Last Update:** 2026-12-23 19:28 (UTC)
+📅 **Last Update:** 2026-12-23 22:26 (UTC)
 
 ---
 
@@ -23,9 +23,9 @@
 
 ## 🔖 Top Devops
 
-* **[The 30 seconds Compose made me wait for an already-fine container](https://dev.to/alexgeorgiev17/the-30-seconds-compose-made-me-wait-for-an-already-fine-container-42e3)** — **15** 👍 · 3 💬
-* **[Logtide 1.10.0: Sigma Rules That Admit They Can't Match (Plus Regex Search)](https://dev.to/polliog/logtide-1100-sigma-rules-that-admit-they-cant-match-plus-regex-search-13lb)** — **4** 👍 · 0 💬
-* **[`uses: actions/checkout@v4` Is a Trust Decision 🔐](https://dev.to/aheadkit/uses-actionscheckoutv4-is-a-trust-decision-4o0p)** — **3** 👍 · 3 💬
+* **[The 30 seconds Compose made me wait for an already-fine container](https://dev.to/alexgeorgiev17/the-30-seconds-compose-made-me-wait-for-an-already-fine-container-42e3)** — **16** 👍 · 3 💬
+* **[CloudWatch now speaks OpenTelemetry. You might not need that Collector](https://dev.to/ndcodes/cloudwatch-now-speaks-opentelemetry-you-might-not-need-that-collector-d6i)** — **12** 👍 · 2 💬
+* **[Logtide 1.10.0: Sigma Rules That Admit They Can't Match (Plus Regex Search)](https://dev.to/polliog/logtide-1100-sigma-rules-that-admit-they-cant-match-plus-regex-search-13lb)** — **5** 👍 · 1 💬
 
 ## 🔖 Top Networking
 
@@ -33,4 +33,4 @@
 * **[The tcpdump and dig Examples I Wish I Had Years Ago](https://dev.to/schiff_heimlich/the-tcpdump-and-dig-examples-i-wish-i-had-years-ago-4fa0)** — **0** 👍 · 0 💬
 * **[How I built a WebDV station on HAMNET with Python and WebRTC](https://dev.to/lus_pinto_95394c9a559459/how-i-built-a-webdv-station-on-hamnet-with-python-and-webrtc-iko)** — **0** 👍 · 0 💬
 
-<!-- Log-ID: 2026-12-23T19:28:57.551761+00:00 -->
+<!-- Log-ID: 2026-12-23T22:26:14.498927+00:00 -->
