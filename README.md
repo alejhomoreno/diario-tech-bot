@@ -5,32 +5,32 @@
 ### 🛠️ Built with:
 <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg'></code>
 
-📅 **Last Update:** 2026-12-23 03:07 (UTC)
+📅 **Last Update:** 2026-12-23 19:28 (UTC)
 
 ---
 
 ## 🔖 Top Java
 
-* **[ACI Automation Chennai Interview Experience | Java Coding Round Questions for Freshers](https://dev.to/narasimma/aci-automation-chennai-interview-experience-java-coding-round-questions-for-freshers-23p5)** — **5** 👍 · 1 💬
-* **[Introduce Kubernetes, CI/CD to Finovara](https://dev.to/m4rc1nek/introduce-kubernetes-cicd-to-finovara-123)** — **5** 👍 · 0 💬
-* **[Take Card Payments and Run a Register From Java](https://dev.to/codenameone/take-card-payments-and-run-a-register-from-java-1od)** — **1** 👍 · 1 💬
+* **[Photo and Video Editing Your Users Can Describe in Words](https://dev.to/codenameone/photo-and-video-editing-your-users-can-describe-in-words-27nj)** — **2** 👍 · 1 💬
+* **[Where a Java break, continue and Label Really Jump](https://dev.to/juste_pakou/where-a-java-break-continue-and-label-really-jump-13ma)** — **0** 👍 · 1 💬
+* **[Brute-forcing a 6-digit OTP: rate limits that actually work](https://dev.to/ayushwing/brute-forcing-a-6-digit-otp-rate-limits-that-actually-work-2lad)** — **0** 👍 · 1 💬
 
 ## 🔖 Top Keycloak
 
-* **[Auth0 Alternatives in 2027: 5 Identity Platforms Worth Considering](https://dev.to/hadil/auth0-alternatives-in-2027-5-identity-platforms-worth-considering-3oa2)** — **49** 👍 · 4 💬
 * **[I measured what patching Keycloak's new broker bug actually costs](https://dev.to/alexgeorgiev17/i-measured-what-patching-keycloaks-new-broker-bug-actually-costs-3m5g)** — **8** 👍 · 3 💬
 * **[Deploying Keycloak — Open-Source Identity and Access Management](https://dev.to/vultr/deploying-keycloak-open-source-identity-and-access-management-3mi2)** — **5** 👍 · 0 💬
+* **[AWS CDK 100 Drill Exercises #024: ALB OIDC Authentication Backed by Keycloak on ECS Fargate](https://dev.to/aws-builders/aws-cdk-100-drill-exercises-024-alb-oidc-authentication-backed-by-keycloak-on-ecs-fargate-21nn)** — **1** 👍 · 0 💬
 
 ## 🔖 Top Devops
 
-* **[I Banned the Script That Writes My Test Report](https://dev.to/debashish_ghosal/i-banned-the-script-that-writes-my-test-report-1ahn)** — **13** 👍 · 4 💬
-* **[The backup ran, the monitor is green, and the file is 20 bytes](https://dev.to/cronlark/the-backup-ran-the-monitor-is-green-and-the-file-is-20-bytes-2gjn)** — **1** 👍 · 1 💬
-* **[Your Logs Are Lying by Omission: Log the Decision, Not Just the Error](https://dev.to/muse_link/your-logs-are-lying-by-omission-log-the-decision-not-just-the-error-o77)** — **1** 👍 · 0 💬
+* **[The 30 seconds Compose made me wait for an already-fine container](https://dev.to/alexgeorgiev17/the-30-seconds-compose-made-me-wait-for-an-already-fine-container-42e3)** — **15** 👍 · 3 💬
+* **[Logtide 1.10.0: Sigma Rules That Admit They Can't Match (Plus Regex Search)](https://dev.to/polliog/logtide-1100-sigma-rules-that-admit-they-cant-match-plus-regex-search-13lb)** — **4** 👍 · 0 💬
+* **[`uses: actions/checkout@v4` Is a Trust Decision 🔐](https://dev.to/aheadkit/uses-actionscheckoutv4-is-a-trust-decision-4o0p)** — **3** 👍 · 3 💬
 
 ## 🔖 Top Networking
 
-* **[Measuring the network between DigitalOcean regions](https://dev.to/remdore/measuring-the-network-between-digitalocean-regions-2l5)** — **0** 👍 · 0 💬
-* **[Dropped on the Way Back, Counted All the Same: A Return-Drop Control Test](https://dev.to/ezrazhao/dropped-on-the-way-back-counted-all-the-same-a-return-drop-control-test-45e4)** — **0** 👍 · 0 💬
-* **[The sysctl Settings I Apply to Every VPS (and What Each One Blocks)](https://dev.to/kaizhou_sec/the-sysctl-settings-i-apply-to-every-vps-and-what-each-one-blocks-4915)** — **0** 👍 · 0 💬
+* **[Check a Domain's Age in Python with RDAP (No API Key, No Dependencies)](https://dev.to/spinger21/check-a-domains-age-in-python-with-rdap-no-api-key-no-dependencies-3e2i)** — **0** 👍 · 0 💬
+* **[The tcpdump and dig Examples I Wish I Had Years Ago](https://dev.to/schiff_heimlich/the-tcpdump-and-dig-examples-i-wish-i-had-years-ago-4fa0)** — **0** 👍 · 0 💬
+* **[How I built a WebDV station on HAMNET with Python and WebRTC](https://dev.to/lus_pinto_95394c9a559459/how-i-built-a-webdv-station-on-hamnet-with-python-and-webrtc-iko)** — **0** 👍 · 0 💬
 
-<!-- Log-ID: 2026-12-23T03:07:02.690159+00:00 -->
+<!-- Log-ID: 2026-12-23T19:28:57.551761+00:00 -->
