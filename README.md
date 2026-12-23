@@ -5,7 +5,7 @@
 ### 🛠️ Built with:
 <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg'></code>
 
-📅 **Last Update:** 2026-12-22 22:38 (UTC)
+📅 **Last Update:** 2026-12-23 03:07 (UTC)
 
 ---
 
@@ -24,13 +24,13 @@
 ## 🔖 Top Devops
 
 * **[I Banned the Script That Writes My Test Report](https://dev.to/debashish_ghosal/i-banned-the-script-that-writes-my-test-report-1ahn)** — **13** 👍 · 4 💬
-* **[Timing Git's new way to fold commits against the old one](https://dev.to/alexgeorgiev17/timing-gits-new-way-to-fold-commits-against-the-old-one-2848)** — **11** 👍 · 4 💬
-* **[What Is a Runbook? What Belongs in One, With an Example](https://dev.to/reliability-eng/what-is-a-runbook-what-belongs-in-one-with-an-example-2egf)** — **1** 👍 · 0 💬
+* **[The backup ran, the monitor is green, and the file is 20 bytes](https://dev.to/cronlark/the-backup-ran-the-monitor-is-green-and-the-file-is-20-bytes-2gjn)** — **1** 👍 · 1 💬
+* **[Your Logs Are Lying by Omission: Log the Decision, Not Just the Error](https://dev.to/muse_link/your-logs-are-lying-by-omission-log-the-decision-not-just-the-error-o77)** — **1** 👍 · 0 💬
 
 ## 🔖 Top Networking
 
-* **[IPv6 in AWS: Dual-Stack VPCs, Egress-Only Gateways, and What Doesn't Carry Over from IPv4](https://dev.to/aloknecessary/ipv6-in-aws-dual-stack-vpcs-egress-only-gateways-and-what-doesnt-carry-over-from-ipv4-557o)** — **0** 👍 · 1 💬
-* **[151 of 623: Do Your Azure Private Endpoints Actually Resolve Privately?](https://dev.to/harshit3355/151-of-623-do-your-azure-private-endpoints-actually-resolve-privately-33ok)** — **0** 👍 · 0 💬
-* **[BeaconHunter: measuring C2 beacon detection on 18 captures, then checking whether the number survives](https://dev.to/dwivedula_samrudh_e8cad8d/beaconhunter-measuring-c2-beacon-detection-on-18-captures-then-checking-whether-the-number-48pg)** — **0** 👍 · 0 💬
+* **[Measuring the network between DigitalOcean regions](https://dev.to/remdore/measuring-the-network-between-digitalocean-regions-2l5)** — **0** 👍 · 0 💬
+* **[Dropped on the Way Back, Counted All the Same: A Return-Drop Control Test](https://dev.to/ezrazhao/dropped-on-the-way-back-counted-all-the-same-a-return-drop-control-test-45e4)** — **0** 👍 · 0 💬
+* **[The sysctl Settings I Apply to Every VPS (and What Each One Blocks)](https://dev.to/kaizhou_sec/the-sysctl-settings-i-apply-to-every-vps-and-what-each-one-blocks-4915)** — **0** 👍 · 0 💬
 
-<!-- Log-ID: 2026-12-22T22:38:47.203931+00:00 -->
+<!-- Log-ID: 2026-12-23T03:07:02.690159+00:00 -->
