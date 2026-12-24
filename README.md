@@ -5,15 +5,15 @@
 ### 🛠️ Built with:
 <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg'></code>
 
-📅 **Last Update:** 2026-12-24 03:00 (UTC)
+📅 **Last Update:** 2026-12-24 19:25 (UTC)
 
 ---
 
 ## 🔖 Top Java
 
-* **[Photo and Video Editing Your Users Can Describe in Words](https://dev.to/codenameone/photo-and-video-editing-your-users-can-describe-in-words-27nj)** — **8** 👍 · 1 💬
-* **[Where a Java break, continue and Label Really Jump](https://dev.to/juste_pakou/where-a-java-break-continue-and-label-really-jump-13ma)** — **0** 👍 · 1 💬
-* **[Brute-forcing a 6-digit OTP: rate limits that actually work](https://dev.to/ayushwing/brute-forcing-a-6-digit-otp-rate-limits-that-actually-work-2lad)** — **0** 👍 · 1 💬
+* **[Building a Zero-Dependency Java 21 Adaptive Reverse Proxy Cache with Virtual Threads & Online Workload Classification](https://dev.to/aryangup451del/building-a-zero-dependency-java-21-adaptive-reverse-proxy-cache-with-virtual-threads-online-3n3g)** — **1** 👍 · 0 💬
+* **[Quartz Scheduler from Scratch. Part 2. Running Quartz Jobs in Spring Boot](https://dev.to/axelix-labs/quartz-scheduler-from-scratch-part-2-running-quartz-jobs-in-spring-boot-gma)** — **1** 👍 · 0 💬
+* **[Production Debugging, Part 1: The Database Is Idle and the Service Is Down](https://dev.to/devrim_ozcay_77596289f06b/production-debugging-part-1-the-database-is-idle-and-the-service-is-down-2n13)** — **0** 👍 · 2 💬
 
 ## 🔖 Top Keycloak
 
@@ -23,14 +23,14 @@
 
 ## 🔖 Top Devops
 
-* **[CloudWatch now speaks OpenTelemetry. You might not need that Collector](https://dev.to/ndcodes/cloudwatch-now-speaks-opentelemetry-you-might-not-need-that-collector-d6i)** — **28** 👍 · 3 💬
-* **[Logtide 1.10.0: Sigma Rules That Admit They Can't Match (Plus Regex Search)](https://dev.to/polliog/logtide-1100-sigma-rules-that-admit-they-cant-match-plus-regex-search-13lb)** — **5** 👍 · 1 💬
-* **[That 3 GB/s Linux VPS Disk Benchmark Is Just RAM: fsync Latency in Numbers](https://dev.to/nokyccloudhq/that-3-gbs-linux-vps-disk-benchmark-is-just-ram-fsync-latency-in-numbers-1amn)** — **1** 👍 · 1 💬
+* **[CloudWatch now speaks OpenTelemetry. You might not need that Collector](https://dev.to/ndcodes/cloudwatch-now-speaks-opentelemetry-you-might-not-need-that-collector-d6i)** — **41** 👍 · 18 💬
+* **[A quiet scanner is not a fixed bug. Give your AI fixer a blast-radius budget.](https://dev.to/cyclopt_dimitrisk/a-quiet-scanner-is-not-a-fixed-bug-give-your-ai-fixer-a-blast-radius-budget-7p3)** — **19** 👍 · 6 💬
+* **[Levelrail 2.0: a self-hosted Coolify alternative](https://dev.to/thegdsks/levelrail-20-a-self-hosted-coolify-alternative-1bjn)** — **6** 👍 · 4 💬
 
 ## 🔖 Top Networking
 
-* **[Check a Domain's Age in Python with RDAP (No API Key, No Dependencies)](https://dev.to/spinger21/check-a-domains-age-in-python-with-rdap-no-api-key-no-dependencies-3e2i)** — **0** 👍 · 0 💬
-* **[The tcpdump and dig Examples I Wish I Had Years Ago](https://dev.to/schiff_heimlich/the-tcpdump-and-dig-examples-i-wish-i-had-years-ago-4fa0)** — **0** 👍 · 0 💬
-* **[How I built a WebDV station on HAMNET with Python and WebRTC](https://dev.to/lus_pinto_95394c9a559459/how-i-built-a-webdv-station-on-hamnet-with-python-and-webrtc-iko)** — **0** 👍 · 0 💬
+* **[Santa's route through eleven DigitalOcean regions](https://dev.to/remdore/santas-route-through-eleven-digitalocean-regions-1bj8)** — **11** 👍 · 0 💬
+* **[I Built a 1.9 MB Windows DNS, DoH/DoT & ICS Manager in Pure Rust + Win32 (No Electron)](https://dev.to/sk_faisal_ahamed/i-built-a-19-mb-windows-dns-dohdot-ics-manager-in-pure-rust-win32-no-electron-16pe)** — **0** 👍 · 3 💬
+* **[[Building HostPulse #3] Zero-Downtime Edge Routing in Go: Retrying POST Payloads Across 502/504 Gateways](https://dev.to/eresko/building-hostpulse-3-zero-downtime-edge-routing-in-go-retrying-post-payloads-across-502504-5fd9)** — **0** 👍 · 2 💬
 
-<!-- Log-ID: 2026-12-24T03:00:52.217189+00:00 -->
+<!-- Log-ID: 2026-12-24T19:25:39.195796+00:00 -->
