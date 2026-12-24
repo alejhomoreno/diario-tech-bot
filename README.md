@@ -5,13 +5,13 @@
 ### 🛠️ Built with:
 <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg'></code>
 
-📅 **Last Update:** 2026-12-23 22:26 (UTC)
+📅 **Last Update:** 2026-12-24 03:00 (UTC)
 
 ---
 
 ## 🔖 Top Java
 
-* **[Photo and Video Editing Your Users Can Describe in Words](https://dev.to/codenameone/photo-and-video-editing-your-users-can-describe-in-words-27nj)** — **2** 👍 · 1 💬
+* **[Photo and Video Editing Your Users Can Describe in Words](https://dev.to/codenameone/photo-and-video-editing-your-users-can-describe-in-words-27nj)** — **8** 👍 · 1 💬
 * **[Where a Java break, continue and Label Really Jump](https://dev.to/juste_pakou/where-a-java-break-continue-and-label-really-jump-13ma)** — **0** 👍 · 1 💬
 * **[Brute-forcing a 6-digit OTP: rate limits that actually work](https://dev.to/ayushwing/brute-forcing-a-6-digit-otp-rate-limits-that-actually-work-2lad)** — **0** 👍 · 1 💬
 
@@ -23,9 +23,9 @@
 
 ## 🔖 Top Devops
 
-* **[The 30 seconds Compose made me wait for an already-fine container](https://dev.to/alexgeorgiev17/the-30-seconds-compose-made-me-wait-for-an-already-fine-container-42e3)** — **16** 👍 · 3 💬
-* **[CloudWatch now speaks OpenTelemetry. You might not need that Collector](https://dev.to/ndcodes/cloudwatch-now-speaks-opentelemetry-you-might-not-need-that-collector-d6i)** — **12** 👍 · 2 💬
+* **[CloudWatch now speaks OpenTelemetry. You might not need that Collector](https://dev.to/ndcodes/cloudwatch-now-speaks-opentelemetry-you-might-not-need-that-collector-d6i)** — **28** 👍 · 3 💬
 * **[Logtide 1.10.0: Sigma Rules That Admit They Can't Match (Plus Regex Search)](https://dev.to/polliog/logtide-1100-sigma-rules-that-admit-they-cant-match-plus-regex-search-13lb)** — **5** 👍 · 1 💬
+* **[That 3 GB/s Linux VPS Disk Benchmark Is Just RAM: fsync Latency in Numbers](https://dev.to/nokyccloudhq/that-3-gbs-linux-vps-disk-benchmark-is-just-ram-fsync-latency-in-numbers-1amn)** — **1** 👍 · 1 💬
 
 ## 🔖 Top Networking
 
@@ -33,4 +33,4 @@
 * **[The tcpdump and dig Examples I Wish I Had Years Ago](https://dev.to/schiff_heimlich/the-tcpdump-and-dig-examples-i-wish-i-had-years-ago-4fa0)** — **0** 👍 · 0 💬
 * **[How I built a WebDV station on HAMNET with Python and WebRTC](https://dev.to/lus_pinto_95394c9a559459/how-i-built-a-webdv-station-on-hamnet-with-python-and-webrtc-iko)** — **0** 👍 · 0 💬
 
-<!-- Log-ID: 2026-12-23T22:26:14.498927+00:00 -->
+<!-- Log-ID: 2026-12-24T03:00:52.217189+00:00 -->
