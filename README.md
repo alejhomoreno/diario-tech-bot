@@ -5,7 +5,7 @@
 ### 🛠️ Built with:
 <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg'></code>
 
-📅 **Last Update:** 2026-12-24 19:25 (UTC)
+📅 **Last Update:** 2026-12-24 22:21 (UTC)
 
 ---
 
@@ -24,13 +24,13 @@
 ## 🔖 Top Devops
 
 * **[CloudWatch now speaks OpenTelemetry. You might not need that Collector](https://dev.to/ndcodes/cloudwatch-now-speaks-opentelemetry-you-might-not-need-that-collector-d6i)** — **41** 👍 · 18 💬
-* **[A quiet scanner is not a fixed bug. Give your AI fixer a blast-radius budget.](https://dev.to/cyclopt_dimitrisk/a-quiet-scanner-is-not-a-fixed-bug-give-your-ai-fixer-a-blast-radius-budget-7p3)** — **19** 👍 · 6 💬
-* **[Levelrail 2.0: a self-hosted Coolify alternative](https://dev.to/thegdsks/levelrail-20-a-self-hosted-coolify-alternative-1bjn)** — **6** 👍 · 4 💬
+* **[AI Agent Automation Bottlenecks: Why Verification and Oversight Stall Level 4](https://dev.to/phantom-byte/ai-agent-automation-bottlenecks-why-verification-and-oversight-stall-level-4-3o2i)** — **1** 👍 · 7 💬
+* **[aws acm list-certificates does not list all your certificates](https://dev.to/ritompuzari/aws-acm-list-certificates-does-not-list-all-your-certificates-5o1)** — **0** 👍 · 1 💬
 
 ## 🔖 Top Networking
 
-* **[Santa's route through eleven DigitalOcean regions](https://dev.to/remdore/santas-route-through-eleven-digitalocean-regions-1bj8)** — **11** 👍 · 0 💬
+* **[Santa's route through eleven DigitalOcean regions](https://dev.to/remdore/santas-route-through-eleven-digitalocean-regions-1bj8)** — **12** 👍 · 1 💬
 * **[I Built a 1.9 MB Windows DNS, DoH/DoT & ICS Manager in Pure Rust + Win32 (No Electron)](https://dev.to/sk_faisal_ahamed/i-built-a-19-mb-windows-dns-dohdot-ics-manager-in-pure-rust-win32-no-electron-16pe)** — **0** 👍 · 3 💬
-* **[[Building HostPulse #3] Zero-Downtime Edge Routing in Go: Retrying POST Payloads Across 502/504 Gateways](https://dev.to/eresko/building-hostpulse-3-zero-downtime-edge-routing-in-go-retrying-post-payloads-across-502504-5fd9)** — **0** 👍 · 2 💬
+* **[My downloads took minutes instead of seconds. IPv6, HTTP/3 and TCP were to blame](https://dev.to/saveowl/my-downloads-took-minutes-instead-of-seconds-ipv6-http3-and-tcp-were-to-blame-oie)** — **0** 👍 · 0 💬
 
-<!-- Log-ID: 2026-12-24T19:25:39.195796+00:00 -->
+<!-- Log-ID: 2026-12-24T22:21:25.456467+00:00 -->
