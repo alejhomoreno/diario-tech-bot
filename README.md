@@ -5,32 +5,32 @@
 ### 🛠️ Built with:
 <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg'></code>
 
-📅 **Last Update:** 2026-12-25 02:54 (UTC)
+📅 **Last Update:** 2026-12-25 19:13 (UTC)
 
 ---
 
 ## 🔖 Top Java
 
-* **[Build a Static Linux Server Binary on Your Mac](https://dev.to/codenameone/build-a-static-linux-server-binary-on-your-mac-49jd)** — **5** 👍 · 0 💬
-* **[Building a Zero-Dependency Java 21 Adaptive Reverse Proxy Cache with Virtual Threads & Online Workload Classification](https://dev.to/aryangup451del/building-a-zero-dependency-java-21-adaptive-reverse-proxy-cache-with-virtual-threads-online-3n3g)** — **1** 👍 · 1 💬
-* **[Production Debugging, Part 1: The Database Is Idle and the Service Is Down](https://dev.to/devrim_ozcay_77596289f06b/production-debugging-part-1-the-database-is-idle-and-the-service-is-down-2n13)** — **0** 👍 · 2 💬
+* **[Can JSON Schema Validation Be Truly Streaming?](https://dev.to/hannyu/can-json-schema-validation-be-truly-streaming-dfp)** — **1** 👍 · 0 💬
+* **[Your AI Agent Said "Refund Processed". Nothing Was. What an Agent Harness Does](https://dev.to/gautam_gupta_0c13c8486c70/your-ai-agent-said-refund-processed-nothing-was-what-an-agent-harness-does-1b6i)** — **1** 👍 · 0 💬
+* **[And Now for Something Completely Different](https://dev.to/codenameone/and-now-for-something-completely-different-2a23)** — **0** 👍 · 0 💬
 
 ## 🔖 Top Keycloak
 
-* **[I measured what patching Keycloak's new broker bug actually costs](https://dev.to/alexgeorgiev17/i-measured-what-patching-keycloaks-new-broker-bug-actually-costs-3m5g)** — **8** 👍 · 3 💬
 * **[Deploying Keycloak — Open-Source Identity and Access Management](https://dev.to/vultr/deploying-keycloak-open-source-identity-and-access-management-3mi2)** — **5** 👍 · 0 💬
-* **[AWS CDK 100 Drill Exercises #024: ALB OIDC Authentication Backed by Keycloak on ECS Fargate](https://dev.to/aws-builders/aws-cdk-100-drill-exercises-024-alb-oidc-authentication-backed-by-keycloak-on-ecs-fargate-21nn)** — **1** 👍 · 0 💬
+* **[Adding SSE Live Updates Logged Out Users With Multiple Tabs: Fixing the Refresh Token Race](https://dev.to/nazrinsuleymanli/adding-sse-live-updates-logged-out-users-with-multiple-tabs-fixing-the-refresh-token-race-5om)** — **0** 👍 · 2 💬
+* **[JWKS explained: rotation, caching, validating tokens](https://dev.to/xgp/jwks-explained-rotation-caching-validating-tokens-2d93)** — **0** 👍 · 0 💬
 
 ## 🔖 Top Devops
 
-* **[Verification Is the Bottleneck: Why Our AI-Native Dev Environments Run on TiDB Branches](https://dev.to/ryantsuji/verification-is-the-bottleneck-why-our-ai-native-dev-environments-run-on-tidb-branches-2369)** — **2** 👍 · 0 💬
-* **[How to Prevent Infinite Loops and Runaway Execution in Autonomous AI Agents](https://dev.to/kami_butt_69b922ade8de012/how-to-prevent-infinite-loops-and-runaway-execution-in-autonomous-ai-agents-4h)** — **0** 👍 · 3 💬
-* **[Exit code 137 does not mean "out of memory", and OOMKilled=true does not prove it either](https://dev.to/buranhost/exit-code-137-does-not-mean-out-of-memory-and-oomkilledtrue-does-not-prove-it-either-2394)** — **0** 👍 · 1 💬
+* **[How to Prevent Infinite Loops and Runaway Execution in Autonomous AI Agents](https://dev.to/kami_butt_69b922ade8de012/how-to-prevent-infinite-loops-and-runaway-execution-in-autonomous-ai-agents-4h)** — **12** 👍 · 42 💬
+* **[I Trusted My Agent's Reasoning Trace. Then I Compared It to the Tool Calls.](https://dev.to/debashish_ghosal/i-trusted-my-agents-reasoning-trace-then-i-compared-it-to-the-tool-calls-4ec7)** — **12** 👍 · 8 💬
+* **[Checking which Debian and Ubuntu releases got the anacron backdoor](https://dev.to/alexgeorgiev17/checking-which-debian-and-ubuntu-releases-got-the-anacron-backdoor-3hk)** — **4** 👍 · 1 💬
 
 ## 🔖 Top Networking
 
-* **[Santa's route through eleven DigitalOcean regions](https://dev.to/remdore/santas-route-through-eleven-digitalocean-regions-1bj8)** — **12** 👍 · 3 💬
-* **[Silent Failure #40: The Address Was Valid and That Was the Problem](https://dev.to/dafili/silent-failure-40-the-address-was-valid-and-that-was-the-problem-58eo)** — **2** 👍 · 0 💬
-* **[The Gap Waits for Oversubscription: A Controlled CPU-Load Measurement of a Test-Bench Packet Gap](https://dev.to/ezrazhao/the-gap-waits-for-oversubscription-a-controlled-cpu-load-measurement-of-a-test-bench-packet-gap-dh6)** — **1** 👍 · 0 💬
+* **[Ansible: So, when is this automation tool going to start automating?](https://dev.to/melnet/ansible-so-when-is-this-automation-tool-going-to-start-automating-1mk)** — **1** 👍 · 0 💬
+* **[How We Built 8-Second Zero-Refresh Failover Across 7 Servers (iptables DNAT, DNS TTL=60, and Invisible UDP Drops)](https://dev.to/brigadirfound/how-we-built-8-second-zero-refresh-failover-across-7-servers-iptables-dnat-dns-ttl60-and-46ma)** — **0** 👍 · 3 💬
+* **[My Email Alerts Went Blind for 30 Hours. Here's the Postmortem.](https://dev.to/kaizhou_sec/my-email-alerts-went-blind-for-30-hours-heres-the-postmortem-2154)** — **0** 👍 · 1 💬
 
-<!-- Log-ID: 2026-12-25T02:54:08.649243+00:00 -->
+<!-- Log-ID: 2026-12-25T19:13:22.226742+00:00 -->
