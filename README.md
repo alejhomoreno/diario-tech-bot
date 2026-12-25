@@ -5,14 +5,14 @@
 ### 🛠️ Built with:
 <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg'></code>
 
-📅 **Last Update:** 2026-12-24 22:21 (UTC)
+📅 **Last Update:** 2026-12-25 02:54 (UTC)
 
 ---
 
 ## 🔖 Top Java
 
-* **[Building a Zero-Dependency Java 21 Adaptive Reverse Proxy Cache with Virtual Threads & Online Workload Classification](https://dev.to/aryangup451del/building-a-zero-dependency-java-21-adaptive-reverse-proxy-cache-with-virtual-threads-online-3n3g)** — **1** 👍 · 0 💬
-* **[Quartz Scheduler from Scratch. Part 2. Running Quartz Jobs in Spring Boot](https://dev.to/axelix-labs/quartz-scheduler-from-scratch-part-2-running-quartz-jobs-in-spring-boot-gma)** — **1** 👍 · 0 💬
+* **[Build a Static Linux Server Binary on Your Mac](https://dev.to/codenameone/build-a-static-linux-server-binary-on-your-mac-49jd)** — **5** 👍 · 0 💬
+* **[Building a Zero-Dependency Java 21 Adaptive Reverse Proxy Cache with Virtual Threads & Online Workload Classification](https://dev.to/aryangup451del/building-a-zero-dependency-java-21-adaptive-reverse-proxy-cache-with-virtual-threads-online-3n3g)** — **1** 👍 · 1 💬
 * **[Production Debugging, Part 1: The Database Is Idle and the Service Is Down](https://dev.to/devrim_ozcay_77596289f06b/production-debugging-part-1-the-database-is-idle-and-the-service-is-down-2n13)** — **0** 👍 · 2 💬
 
 ## 🔖 Top Keycloak
@@ -23,14 +23,14 @@
 
 ## 🔖 Top Devops
 
-* **[CloudWatch now speaks OpenTelemetry. You might not need that Collector](https://dev.to/ndcodes/cloudwatch-now-speaks-opentelemetry-you-might-not-need-that-collector-d6i)** — **41** 👍 · 18 💬
-* **[AI Agent Automation Bottlenecks: Why Verification and Oversight Stall Level 4](https://dev.to/phantom-byte/ai-agent-automation-bottlenecks-why-verification-and-oversight-stall-level-4-3o2i)** — **1** 👍 · 7 💬
-* **[aws acm list-certificates does not list all your certificates](https://dev.to/ritompuzari/aws-acm-list-certificates-does-not-list-all-your-certificates-5o1)** — **0** 👍 · 1 💬
+* **[Verification Is the Bottleneck: Why Our AI-Native Dev Environments Run on TiDB Branches](https://dev.to/ryantsuji/verification-is-the-bottleneck-why-our-ai-native-dev-environments-run-on-tidb-branches-2369)** — **2** 👍 · 0 💬
+* **[How to Prevent Infinite Loops and Runaway Execution in Autonomous AI Agents](https://dev.to/kami_butt_69b922ade8de012/how-to-prevent-infinite-loops-and-runaway-execution-in-autonomous-ai-agents-4h)** — **0** 👍 · 3 💬
+* **[Exit code 137 does not mean "out of memory", and OOMKilled=true does not prove it either](https://dev.to/buranhost/exit-code-137-does-not-mean-out-of-memory-and-oomkilledtrue-does-not-prove-it-either-2394)** — **0** 👍 · 1 💬
 
 ## 🔖 Top Networking
 
-* **[Santa's route through eleven DigitalOcean regions](https://dev.to/remdore/santas-route-through-eleven-digitalocean-regions-1bj8)** — **12** 👍 · 1 💬
-* **[I Built a 1.9 MB Windows DNS, DoH/DoT & ICS Manager in Pure Rust + Win32 (No Electron)](https://dev.to/sk_faisal_ahamed/i-built-a-19-mb-windows-dns-dohdot-ics-manager-in-pure-rust-win32-no-electron-16pe)** — **0** 👍 · 3 💬
-* **[My downloads took minutes instead of seconds. IPv6, HTTP/3 and TCP were to blame](https://dev.to/saveowl/my-downloads-took-minutes-instead-of-seconds-ipv6-http3-and-tcp-were-to-blame-oie)** — **0** 👍 · 0 💬
+* **[Santa's route through eleven DigitalOcean regions](https://dev.to/remdore/santas-route-through-eleven-digitalocean-regions-1bj8)** — **12** 👍 · 3 💬
+* **[Silent Failure #40: The Address Was Valid and That Was the Problem](https://dev.to/dafili/silent-failure-40-the-address-was-valid-and-that-was-the-problem-58eo)** — **2** 👍 · 0 💬
+* **[The Gap Waits for Oversubscription: A Controlled CPU-Load Measurement of a Test-Bench Packet Gap](https://dev.to/ezrazhao/the-gap-waits-for-oversubscription-a-controlled-cpu-load-measurement-of-a-test-bench-packet-gap-dh6)** — **1** 👍 · 0 💬
 
-<!-- Log-ID: 2026-12-24T22:21:25.456467+00:00 -->
+<!-- Log-ID: 2026-12-25T02:54:08.649243+00:00 -->
