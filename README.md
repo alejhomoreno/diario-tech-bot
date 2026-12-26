@@ -5,7 +5,7 @@
 ### 🛠️ Built with:
 <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg'></code>
 
-📅 **Last Update:** 2026-12-26 17:55 (UTC)
+📅 **Last Update:** 2026-12-26 21:14 (UTC)
 
 ---
 
@@ -23,14 +23,14 @@
 
 ## 🔖 Top Devops
 
-* **[How to Prevent Infinite Loops and Runaway Execution in Autonomous AI Agents](https://dev.to/kami_butt_69b922ade8de012/how-to-prevent-infinite-loops-and-runaway-execution-in-autonomous-ai-agents-4h)** — **13** 👍 · 70 💬
-* **[When Do Multi-Agent Systems Suffer From Communication Overhead and Coordination Failure?](https://dev.to/kami_butt_69b922ade8de012/when-do-multi-agent-systems-suffer-from-communication-overhead-and-coordination-failure-dkd)** — **10** 👍 · 25 💬
-* **[I made Valkey's old save method crash a container on purpose](https://dev.to/alexgeorgiev17/i-made-valkeys-old-save-method-crash-a-container-on-purpose-1pb5)** — **2** 👍 · 1 💬
+* **[When Do Multi-Agent Systems Suffer From Communication Overhead and Coordination Failure?](https://dev.to/kami_butt_69b922ade8de012/when-do-multi-agent-systems-suffer-from-communication-overhead-and-coordination-failure-dkd)** — **11** 👍 · 26 💬
+* **[Retrying a cron job after an API timeout without duplicating the write](https://dev.to/reidmarlow/retrying-a-cron-job-after-an-api-timeout-without-duplicating-the-write-321h)** — **2** 👍 · 8 💬
+* **[Your coding agent turned CI green. Check what it turned off.](https://dev.to/mohakbajaj/your-coding-agent-turned-ci-green-check-what-it-turned-off-2kia)** — **2** 👍 · 4 💬
 
 ## 🔖 Top Networking
 
 * **[The group bmulclan has claimed responsibility for hacking the largest chain of fitness centers in Ukraine.](https://dev.to/cyberstories123/the-group-bmulclan-has-claimed-responsibility-for-hacking-the-largest-chain-of-fitness-centers-in-498g)** — **15** 👍 · 0 💬
-* **[Two WireGuard peers with the same AllowedIPs: wg moves the route silently](https://dev.to/ricco020/two-wireguard-peers-with-the-same-allowedips-wg-moves-the-route-silently-1jd)** — **1** 👍 · 0 💬
-* **[Adding a WireGuard peer without a restart: what wg set, syncconf and wg-quick really do](https://dev.to/ricco020/adding-a-wireguard-peer-without-a-restart-what-wg-set-syncconf-and-wg-quick-really-do-31cg)** — **0** 👍 · 1 💬
+* **[I Couldn't Understand My Fiber Modem Settings — So I Built a Zero-Dependency Local Dashboard in Node.js](https://dev.to/anassarfraz/i-couldnt-understand-my-fiber-modem-settings-so-i-built-a-zero-dependency-local-dashboard-in-13kh)** — **1** 👍 · 0 💬
+* **[ikewhy: find the VPN setting behind NO_PROPOSAL_CHOSEN](https://dev.to/denny-lin/ikewhy-find-the-vpn-setting-behind-noproposalchosen-geh)** — **1** 👍 · 0 💬
 
-<!-- Log-ID: 2026-12-26T17:55:53.698238+00:00 -->
+<!-- Log-ID: 2026-12-26T21:14:09.993851+00:00 -->
