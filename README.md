@@ -5,7 +5,7 @@
 ### 🛠️ Built with:
 <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg'></code>
 
-📅 **Last Update:** 2026-12-25 22:19 (UTC)
+📅 **Last Update:** 2026-12-26 02:46 (UTC)
 
 ---
 
@@ -23,14 +23,14 @@
 
 ## 🔖 Top Devops
 
-* **[I Trusted My Agent's Reasoning Trace. Then I Compared It to the Tool Calls.](https://dev.to/debashish_ghosal/i-trusted-my-agents-reasoning-trace-then-i-compared-it-to-the-tool-calls-4ec7)** — **13** 👍 · 12 💬
-* **[How to Prevent Infinite Loops and Runaway Execution in Autonomous AI Agents](https://dev.to/kami_butt_69b922ade8de012/how-to-prevent-infinite-loops-and-runaway-execution-in-autonomous-ai-agents-4h)** — **12** 👍 · 43 💬
-* **[A website status page and downtime alerts for $0 a month](https://dev.to/ideamechanic/a-website-status-page-and-downtime-alerts-for-0-a-month-2ek3)** — **5** 👍 · 0 💬
+* **[Stop Running Terraform Apply Until You Understand These 3 Symbols](https://dev.to/yash_sonawane25/stop-running-terraform-apply-until-you-understand-these-3-symbols-27b5)** — **5** 👍 · 0 💬
+* **[A bot restarted 354 times overnight, and every check said it was fine](https://dev.to/mamalubitlal/a-bot-restarted-354-times-overnight-and-every-check-said-it-was-fine-66p)** — **2** 👍 · 54 💬
+* **[When Do Multi-Agent Systems Suffer From Communication Overhead and Coordination Failure?](https://dev.to/kami_butt_69b922ade8de012/when-do-multi-agent-systems-suffer-from-communication-overhead-and-coordination-failure-dkd)** — **2** 👍 · 3 💬
 
 ## 🔖 Top Networking
 
-* **[Security Groups vs NACLs: rompí mi VPC tres veces para ver la diferencia en Flow Logs](https://dev.to/aws-builders/security-groups-vs-nacls-rompi-mi-vpc-tres-veces-para-ver-la-diferencia-en-flow-logs-4m4d)** — **1** 👍 · 3 💬
+* **[Security Groups vs NACLs: rompí mi VPC tres veces para ver la diferencia en Flow Logs](https://dev.to/aws-builders/security-groups-vs-nacls-rompi-mi-vpc-tres-veces-para-ver-la-diferencia-en-flow-logs-4m4d)** — **2** 👍 · 3 💬
 * **[How We Built 8-Second Zero-Refresh Failover Across 7 Servers (iptables DNAT, DNS TTL=60, and Invisible UDP Drops)](https://dev.to/brigadirfound/how-we-built-8-second-zero-refresh-failover-across-7-servers-iptables-dnat-dns-ttl60-and-46ma)** — **0** 👍 · 3 💬
-* **[How Windows pktmon Wraps 802.11 Wi-Fi Inside Fake Ethernet Frames (Pure-Python PCAPNG Parser)](https://dev.to/merutolabs/how-windows-pktmon-wraps-80211-wi-fi-inside-fake-ethernet-frames-pure-python-pcapng-parser-1kf4)** — **0** 👍 · 1 💬
+* **[Which DNS resolver does the internet actually see? Three dig commands, real output](https://dev.to/ricco020/which-dns-resolver-does-the-internet-actually-see-three-dig-commands-real-output-ido)** — **0** 👍 · 1 💬
 
-<!-- Log-ID: 2026-12-25T22:19:11.288260+00:00 -->
+<!-- Log-ID: 2026-12-26T02:46:22.205691+00:00 -->
