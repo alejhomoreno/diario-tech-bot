@@ -5,15 +5,15 @@
 ### 🛠️ Built with:
 <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg'></code>
 
-📅 **Last Update:** 2026-12-26 02:46 (UTC)
+📅 **Last Update:** 2026-12-26 17:55 (UTC)
 
 ---
 
 ## 🔖 Top Java
 
-* **[Can JSON Schema Validation Be Truly Streaming?](https://dev.to/hannyu/can-json-schema-validation-be-truly-streaming-dfp)** — **1** 👍 · 0 💬
-* **[Your AI Agent Said "Refund Processed". Nothing Was. What an Agent Harness Does](https://dev.to/gautam_gupta_0c13c8486c70/your-ai-agent-said-refund-processed-nothing-was-what-an-agent-harness-does-1b6i)** — **1** 👍 · 0 💬
-* **[The Bank Credited the Customer. Then the Reply Got Lost. Can You Retry?](https://dev.to/mohan_lal/the-bank-credited-the-customer-then-the-reply-got-lost-can-you-retry-pfc)** — **0** 👍 · 0 💬
+* **[How I Took My Java API from 4 Seconds to 120ms (Without Adding More Servers)](https://dev.to/tech_tea/how-i-took-my-java-api-from-4-seconds-to-120ms-without-adding-more-servers-1hg5)** — **2** 👍 · 0 💬
+* **[equals and hashCode in Java: why your HashMap can’t find your key](https://dev.to/avadhesh_singh/equals-and-hashcode-in-java-why-your-hashmap-cant-find-your-key-472c)** — **1** 👍 · 1 💬
+* **[Java Interview Question: The Billing Job That Ran Twice](https://dev.to/suraj_mishra/java-interview-question-the-billing-job-that-ran-twice-1dih)** — **1** 👍 · 0 💬
 
 ## 🔖 Top Keycloak
 
@@ -23,14 +23,14 @@
 
 ## 🔖 Top Devops
 
-* **[Stop Running Terraform Apply Until You Understand These 3 Symbols](https://dev.to/yash_sonawane25/stop-running-terraform-apply-until-you-understand-these-3-symbols-27b5)** — **5** 👍 · 0 💬
-* **[A bot restarted 354 times overnight, and every check said it was fine](https://dev.to/mamalubitlal/a-bot-restarted-354-times-overnight-and-every-check-said-it-was-fine-66p)** — **2** 👍 · 54 💬
-* **[When Do Multi-Agent Systems Suffer From Communication Overhead and Coordination Failure?](https://dev.to/kami_butt_69b922ade8de012/when-do-multi-agent-systems-suffer-from-communication-overhead-and-coordination-failure-dkd)** — **2** 👍 · 3 💬
+* **[How to Prevent Infinite Loops and Runaway Execution in Autonomous AI Agents](https://dev.to/kami_butt_69b922ade8de012/how-to-prevent-infinite-loops-and-runaway-execution-in-autonomous-ai-agents-4h)** — **13** 👍 · 70 💬
+* **[When Do Multi-Agent Systems Suffer From Communication Overhead and Coordination Failure?](https://dev.to/kami_butt_69b922ade8de012/when-do-multi-agent-systems-suffer-from-communication-overhead-and-coordination-failure-dkd)** — **10** 👍 · 25 💬
+* **[I made Valkey's old save method crash a container on purpose](https://dev.to/alexgeorgiev17/i-made-valkeys-old-save-method-crash-a-container-on-purpose-1pb5)** — **2** 👍 · 1 💬
 
 ## 🔖 Top Networking
 
-* **[Security Groups vs NACLs: rompí mi VPC tres veces para ver la diferencia en Flow Logs](https://dev.to/aws-builders/security-groups-vs-nacls-rompi-mi-vpc-tres-veces-para-ver-la-diferencia-en-flow-logs-4m4d)** — **2** 👍 · 3 💬
-* **[How We Built 8-Second Zero-Refresh Failover Across 7 Servers (iptables DNAT, DNS TTL=60, and Invisible UDP Drops)](https://dev.to/brigadirfound/how-we-built-8-second-zero-refresh-failover-across-7-servers-iptables-dnat-dns-ttl60-and-46ma)** — **0** 👍 · 3 💬
-* **[Which DNS resolver does the internet actually see? Three dig commands, real output](https://dev.to/ricco020/which-dns-resolver-does-the-internet-actually-see-three-dig-commands-real-output-ido)** — **0** 👍 · 1 💬
+* **[The group bmulclan has claimed responsibility for hacking the largest chain of fitness centers in Ukraine.](https://dev.to/cyberstories123/the-group-bmulclan-has-claimed-responsibility-for-hacking-the-largest-chain-of-fitness-centers-in-498g)** — **15** 👍 · 0 💬
+* **[Two WireGuard peers with the same AllowedIPs: wg moves the route silently](https://dev.to/ricco020/two-wireguard-peers-with-the-same-allowedips-wg-moves-the-route-silently-1jd)** — **1** 👍 · 0 💬
+* **[Adding a WireGuard peer without a restart: what wg set, syncconf and wg-quick really do](https://dev.to/ricco020/adding-a-wireguard-peer-without-a-restart-what-wg-set-syncconf-and-wg-quick-really-do-31cg)** — **0** 👍 · 1 💬
 
-<!-- Log-ID: 2026-12-26T02:46:22.205691+00:00 -->
+<!-- Log-ID: 2026-12-26T17:55:53.698238+00:00 -->
