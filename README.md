@@ -5,15 +5,15 @@
 ### 🛠️ Built with:
 <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg'></code>
 
-📅 **Last Update:** 2026-12-27 02:16 (UTC)
+📅 **Last Update:** 2026-12-27 18:21 (UTC)
 
 ---
 
 ## 🔖 Top Java
 
 * **[One service request resets the login limit: Apache MINA SSHD 2.21.0 fixes six CVEs](https://dev.to/dohyeontech/one-service-request-resets-the-login-limit-apache-mina-sshd-2210-fixes-six-cves-4gge)** — **2** 👍 · 1 💬
-* **[How I Took My Java API from 4 Seconds to 120ms (Without Adding More Servers)](https://dev.to/tech_tea/how-i-took-my-java-api-from-4-seconds-to-120ms-without-adding-more-servers-1hg5)** — **2** 👍 · 0 💬
-* **[equals and hashCode in Java: why your HashMap can’t find your key](https://dev.to/avadhesh_singh/equals-and-hashcode-in-java-why-your-hashmap-cant-find-your-key-472c)** — **1** 👍 · 1 💬
+* **[Design Patterns: Facade Pattern](https://dev.to/rohithv07/design-patterns-facade-pattern-501g)** — **1** 👍 · 0 💬
+* **[Can AI convert COBOL to Java? What a differential-testing oracle teaches you](https://dev.to/servpp/can-ai-convert-cobol-to-java-what-a-differential-testing-oracle-teaches-you-2mc6)** — **0** 👍 · 1 💬
 
 ## 🔖 Top Keycloak
 
@@ -23,14 +23,14 @@
 
 ## 🔖 Top Devops
 
-* **[When AI Agents Stop Following the Script: What Developers Need to Know Now](https://dev.to/anne_jacobs_ac166227aa92b/when-ai-agents-stop-following-the-script-what-developers-need-to-know-now-9d)** — **5** 👍 · 0 💬
-* **[Your coding agent turned CI green. Check what it turned off.](https://dev.to/mohakbajaj/your-coding-agent-turned-ci-green-check-what-it-turned-off-2kia)** — **2** 👍 · 4 💬
-* **[PCI DSS 11.6.1 and HTTP headers: diffing Content-Security-Policy, HSTS and X-Frame-Options between two HAR files, and 7 traps](https://dev.to/clearlinetools/pci-dss-1161-and-http-headers-diffing-content-security-policy-hsts-and-x-frame-options-between-2850)** — **2** 👍 · 1 💬
+* **[When Do Multi-Agent Systems Suffer From Communication Overhead and Coordination Failure?](https://dev.to/kami_butt_69b922ade8de012/when-do-multi-agent-systems-suffer-from-communication-overhead-and-coordination-failure-dkd)** — **14** 👍 · 43 💬
+* **[I checked what Postgres's new compression default actually changes](https://dev.to/alexgeorgiev17/i-checked-what-postgress-new-compression-default-actually-changes-16d2)** — **7** 👍 · 3 💬
+* **[When should an AI agent ask a human? Google DeepMind's numbers](https://dev.to/drew_60e8126e2de2f177050e/when-should-an-ai-agent-ask-a-human-google-deepminds-numbers-414k)** — **1** 👍 · 1 💬
 
 ## 🔖 Top Networking
 
-* **[The group bmulclan has claimed responsibility for hacking the largest chain of fitness centers in Ukraine.](https://dev.to/cyberstories123/the-group-bmulclan-has-claimed-responsibility-for-hacking-the-largest-chain-of-fitness-centers-in-498g)** — **15** 👍 · 0 💬
-* **[I Couldn't Understand My Fiber Modem Settings — So I Built a Zero-Dependency Local Dashboard in Node.js](https://dev.to/anassarfraz/i-couldnt-understand-my-fiber-modem-settings-so-i-built-a-zero-dependency-local-dashboard-in-13kh)** — **1** 👍 · 0 💬
-* **[ikewhy: find the VPN setting behind NO_PROPOSAL_CHOSEN](https://dev.to/denny-lin/ikewhy-find-the-vpn-setting-behind-noproposalchosen-geh)** — **1** 👍 · 0 💬
+* **[DEV.to feels human, while LinkedIn feels like a robot town.](https://dev.to/thethirdcup/devto-feels-human-while-linkedin-feels-like-a-robot-town-2675)** — **36** 👍 · 14 💬
+* **[I tested TCP BBR vs CUBIC on my download server: no gain on good links, 3x to 36x on lossy ones](https://dev.to/usman_farooqi_f3ef266029b/i-tested-tcp-bbr-vs-cubic-on-my-download-server-no-gain-on-good-links-3x-to-36x-on-lossy-ones-6ea)** — **1** 👍 · 1 💬
+* **[Why 5G Feels Fast on Speed Tests but Still Lags in BGMI (Understanding Bufferbloat)](https://dev.to/goodklkl/why-5g-feels-fast-on-speed-tests-but-still-lags-in-bgmi-understanding-bufferbloat-3nfp)** — **0** 👍 · 1 💬
 
-<!-- Log-ID: 2026-12-27T02:16:46.966224+00:00 -->
+<!-- Log-ID: 2026-12-27T18:21:53.241251+00:00 -->
