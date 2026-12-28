@@ -5,15 +5,15 @@
 ### 🛠️ Built with:
 <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg'></code>
 
-📅 **Last Update:** 2026-12-27 21:42 (UTC)
+📅 **Last Update:** 2026-12-28 02:41 (UTC)
 
 ---
 
 ## 🔖 Top Java
 
-* **[10 Months of Local AI in Java: What Actually Works on a JVM CPU (and What Doesn't)](https://dev.to/viniciusccarvalho/10-months-of-local-ai-in-java-what-actually-works-on-a-jvm-cpu-and-what-doesnt-108o)** — **2** 👍 · 1 💬
+* **[We Moved Our Production Cloud Off Spring Boot. Here's What Broke.](https://dev.to/codenameone/we-moved-our-production-cloud-off-spring-boot-heres-what-broke-4m01)** — **5** 👍 · 2 💬
+* **[10 Months of Local AI in Java: What Actually Works on a JVM CPU (and What Doesn't)](https://dev.to/viniciusccarvalho/10-months-of-local-ai-in-java-what-actually-works-on-a-jvm-cpu-and-what-doesnt-108o)** — **2** 👍 · 2 💬
 * **[One service request resets the login limit: Apache MINA SSHD 2.21.0 fixes six CVEs](https://dev.to/dohyeontech/one-service-request-resets-the-login-limit-apache-mina-sshd-2210-fixes-six-cves-4gge)** — **2** 👍 · 1 💬
-* **[My Minecraft server template had 0% health: the Java heap was bigger than the container](https://dev.to/talha_ramzan_3878156fea8c/my-minecraft-server-template-had-0-health-the-java-heap-was-bigger-than-the-container-1hl2)** — **0** 👍 · 1 💬
 
 ## 🔖 Top Keycloak
 
@@ -23,14 +23,14 @@
 
 ## 🔖 Top Devops
 
-* **[When Do Multi-Agent Systems Suffer From Communication Overhead and Coordination Failure?](https://dev.to/kami_butt_69b922ade8de012/when-do-multi-agent-systems-suffer-from-communication-overhead-and-coordination-failure-dkd)** — **14** 👍 · 44 💬
-* **[I checked what Postgres's new compression default actually changes](https://dev.to/alexgeorgiev17/i-checked-what-postgress-new-compression-default-actually-changes-16d2)** — **7** 👍 · 3 💬
+* **[The AI Adoption Gap Is Partly an Infrastructure Problem](https://dev.to/alifunk/the-ai-adoption-gap-is-partly-an-infrastructure-problem-4957)** — **4** 👍 · 1 💬
 * **[Building a Crash-Safe Local Photo Organizer: fsync, SHA-256 Verification, and Pure-Python QuickTime Atom Parsing](https://dev.to/santoshn26/building-a-crash-safe-local-photo-organizer-fsync-sha-256-verification-and-pure-python-quicktime-4f0e)** — **1** 👍 · 0 💬
+* **[A crash-loop guard goes blind the moment someone presses Start](https://dev.to/mamalubitlal/a-crash-loop-guard-goes-blind-the-moment-someone-presses-start-4b1m)** — **0** 👍 · 8 💬
 
 ## 🔖 Top Networking
 
-* **[DEV.to feels human, while LinkedIn feels like a robot town.](https://dev.to/thethirdcup/devto-feels-human-while-linkedin-feels-like-a-robot-town-2675)** — **48** 👍 · 16 💬
-* **[I tested TCP BBR vs CUBIC on my download server: no gain on good links, 3x to 36x on lossy ones](https://dev.to/usman_farooqi_f3ef266029b/i-tested-tcp-bbr-vs-cubic-on-my-download-server-no-gain-on-good-links-3x-to-36x-on-lossy-ones-6ea)** — **1** 👍 · 1 💬
+* **[DEV.to feels human, while LinkedIn feels like a robot town.](https://dev.to/thethirdcup/devto-feels-human-while-linkedin-feels-like-a-robot-town-2675)** — **59** 👍 · 21 💬
 * **[Why 5G Feels Fast on Speed Tests but Still Lags in BGMI (Understanding Bufferbloat)](https://dev.to/goodklkl/why-5g-feels-fast-on-speed-tests-but-still-lags-in-bgmi-understanding-bufferbloat-3nfp)** — **0** 👍 · 1 💬
+* **[Your Upload Stalls for Exactly One Second Past 1 MB. That Is Expect: 100-continue.](https://dev.to/socks5ip/your-upload-stalls-for-exactly-one-second-past-1-mb-that-is-expect-100-continue-16ah)** — **0** 👍 · 0 💬
 
-<!-- Log-ID: 2026-12-27T21:42:52.672386+00:00 -->
+<!-- Log-ID: 2026-12-28T02:41:16.509842+00:00 -->
