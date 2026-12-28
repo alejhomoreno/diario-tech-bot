@@ -5,15 +5,15 @@
 ### 🛠️ Built with:
 <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg'></code>
 
-📅 **Last Update:** 2026-12-28 02:41 (UTC)
+📅 **Last Update:** 2026-12-28 23:13 (UTC)
 
 ---
 
 ## 🔖 Top Java
 
-* **[We Moved Our Production Cloud Off Spring Boot. Here's What Broke.](https://dev.to/codenameone/we-moved-our-production-cloud-off-spring-boot-heres-what-broke-4m01)** — **5** 👍 · 2 💬
-* **[10 Months of Local AI in Java: What Actually Works on a JVM CPU (and What Doesn't)](https://dev.to/viniciusccarvalho/10-months-of-local-ai-in-java-what-actually-works-on-a-jvm-cpu-and-what-doesnt-108o)** — **2** 👍 · 2 💬
-* **[One service request resets the login limit: Apache MINA SSHD 2.21.0 fixes six CVEs](https://dev.to/dohyeontech/one-service-request-resets-the-login-limit-apache-mina-sshd-2210-fixes-six-cves-4gge)** — **2** 👍 · 1 💬
+* **[Evaluating Open-Source AI Data Extraction: Schema-Driven Extraction, VLMs and Multi-Page Business Tables](https://dev.to/lyraethyx/evaluating-open-source-ai-data-extraction-schema-driven-extraction-vlms-and-multi-page-business-4ebl)** — **4** 👍 · 0 💬
+* **[Building an Authorization Layer for AI Agent Actions with Spring Boot](https://dev.to/ashwin-giridharan/building-an-authorization-layer-for-ai-agent-actions-with-spring-boot-a)** — **0** 👍 · 1 💬
+* **[My APK worked, Google Play said no: fixing 16 KB page size with libVLC](https://dev.to/notifyhub/my-apk-worked-google-play-said-no-fixing-16-kb-page-size-with-libvlc-1gb7)** — **0** 👍 · 1 💬
 
 ## 🔖 Top Keycloak
 
@@ -23,14 +23,14 @@
 
 ## 🔖 Top Devops
 
-* **[The AI Adoption Gap Is Partly an Infrastructure Problem](https://dev.to/alifunk/the-ai-adoption-gap-is-partly-an-infrastructure-problem-4957)** — **4** 👍 · 1 💬
-* **[Building a Crash-Safe Local Photo Organizer: fsync, SHA-256 Verification, and Pure-Python QuickTime Atom Parsing](https://dev.to/santoshn26/building-a-crash-safe-local-photo-organizer-fsync-sha-256-verification-and-pure-python-quicktime-4f0e)** — **1** 👍 · 0 💬
-* **[A crash-loop guard goes blind the moment someone presses Start](https://dev.to/mamalubitlal/a-crash-loop-guard-goes-blind-the-moment-someone-presses-start-4b1m)** — **0** 👍 · 8 💬
+* **[The Script That Overwrote the Report It Was Guarding](https://dev.to/debashish_ghosal/the-script-that-overwrote-the-report-it-was-guarding-4md)** — **18** 👍 · 3 💬
+* **[What happens when you resize a running DigitalOcean Droplet](https://dev.to/alexgeorgiev17/what-happens-when-you-resize-a-running-digitalocean-droplet-1jon)** — **7** 👍 · 1 💬
+* **[I indexed 1,846 VPS plans, 570 GPU routes, and 512 LLM APIs. Here are the actual 2026 price floors.](https://dev.to/offersninja/i-indexed-1846-vps-plans-570-gpu-routes-and-512-llm-apis-here-are-the-actual-2026-price-floors-ce2)** — **1** 👍 · 0 💬
 
 ## 🔖 Top Networking
 
-* **[DEV.to feels human, while LinkedIn feels like a robot town.](https://dev.to/thethirdcup/devto-feels-human-while-linkedin-feels-like-a-robot-town-2675)** — **59** 👍 · 21 💬
-* **[Why 5G Feels Fast on Speed Tests but Still Lags in BGMI (Understanding Bufferbloat)](https://dev.to/goodklkl/why-5g-feels-fast-on-speed-tests-but-still-lags-in-bgmi-understanding-bufferbloat-3nfp)** — **0** 👍 · 1 💬
-* **[Your Upload Stalls for Exactly One Second Past 1 MB. That Is Expect: 100-continue.](https://dev.to/socks5ip/your-upload-stalls-for-exactly-one-second-past-1-mb-that-is-expect-100-continue-16ah)** — **0** 👍 · 0 💬
+* **[DEV.to feels human, while LinkedIn feels like a robot town.](https://dev.to/thethirdcup/devto-feels-human-while-linkedin-feels-like-a-robot-town-2675)** — **112** 👍 · 101 💬
+* **[Sometimes, the best learning resource is another curious person.](https://dev.to/embedded/sometimes-the-best-learning-resource-is-another-curious-person-3g0h)** — **50** 👍 · 18 💬
+* **[Your Laptop Trusts Strangers: How ARP Spoofing Tricks Your Wi-Fi](https://dev.to/sharma07/your-laptop-trusts-strangers-how-arp-spoofing-tricks-your-wi-fi-fc9)** — **5** 👍 · 0 💬
 
-<!-- Log-ID: 2026-12-28T02:41:16.509842+00:00 -->
+<!-- Log-ID: 2026-12-28T23:13:00.765224+00:00 -->
