@@ -5,15 +5,15 @@
 ### 🛠️ Built with:
 <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg'></code>
 
-📅 **Last Update:** 2026-12-29 04:34 (UTC)
+📅 **Last Update:** 2026-12-29 20:38 (UTC)
 
 ---
 
 ## 🔖 Top Java
 
-* **[Understanding Variables in Java: Instance, Static and Local Variables](https://dev.to/mukesh_tech_46/understanding-variables-in-java-instance-static-and-local-variables-54le)** — **5** 👍 · 1 💬
-* **[Evaluating Open-Source AI Data Extraction: Schema-Driven Extraction, VLMs and Multi-Page Business Tables](https://dev.to/lyraethyx/evaluating-open-source-ai-data-extraction-schema-driven-extraction-vlms-and-multi-page-business-4ebl)** — **4** 👍 · 0 💬
-* **[Scaling Spring Boot on ECS with a Shared PostgreSQL Database: Patterns for Safe Concurrency](https://dev.to/lotusteksolution/scaling-spring-boot-on-ecs-with-a-shared-postgresql-database-patterns-for-safe-concurrency-5gbp)** — **0** 👍 · 1 💬
+* **[Vibe Code 3D Apps That Compile: A three.js API in Java](https://dev.to/codenameone/vibe-code-3d-apps-that-compile-a-threejs-api-in-java-497a)** — **5** 👍 · 1 💬
+* **[Our long-lived headless Chrome kept degrading. We had four leaks and one bad fix](https://dev.to/pedro_switchpdf/our-long-lived-headless-chrome-kept-degrading-we-had-four-leaks-and-one-bad-fix-2efo)** — **0** 👍 · 2 💬
+* **[Log4j createOnDemand not working? What each file appender really does](https://dev.to/ramanathan/log4j-createondemand-not-working-what-each-file-appender-really-does-kjm)** — **0** 👍 · 1 💬
 
 ## 🔖 Top Keycloak
 
@@ -23,14 +23,14 @@
 
 ## 🔖 Top Devops
 
-* **[Claude Code's Bash(sed *) allow rule ran xargs sed on 2.1.346 and refuses it on 2.1.357. Our own script still got through](https://dev.to/rulestack/claude-codes-bashsed-allow-rule-ran-xargs-sed-on-21346-and-refuses-it-on-21357-our-own-32ab)** — **2** 👍 · 0 💬
-* **[How we catch disguised proxies on shared containers with Mistral (0% false positives, $0.0014/review)](https://dev.to/giorebil/how-we-catch-disguised-proxies-on-shared-containers-with-mistral-0-false-positives-22bh)** — **0** 👍 · 3 💬
-* **[One 100M-Request API, Three Bills: $33.40 on Workers, $179.80 on Lambda](https://dev.to/kartalioai/one-100m-request-api-three-bills-3340-on-workers-17980-on-lambda-48g5)** — **0** 👍 · 1 💬
+* **[🌐 THE UNITED NATIONS OF DEVELOPERS HAS BEEN ESTABLISHED.](https://dev.to/united-nations/the-united-nations-of-developers-has-been-established-3ka3)** — **42** 👍 · 43 💬
+* **[CI/CD is underrated](https://dev.to/thomasbnt/cicd-is-underrated-40j9)** — **24** 👍 · 10 💬
+* **[My AI agent said it cleared two queues. It never made the call.](https://dev.to/aws-builders/my-ai-agent-said-it-cleared-two-queues-it-never-made-the-call-5bg)** — **12** 👍 · 9 💬
 
 ## 🔖 Top Networking
 
-* **[DEV.to feels human, while LinkedIn feels like a robot town.](https://dev.to/thethirdcup/devto-feels-human-while-linkedin-feels-like-a-robot-town-2675)** — **118** 👍 · 113 💬
-* **[Your Laptop Trusts Strangers: How ARP Spoofing Tricks Your Wi-Fi](https://dev.to/sharma07/your-laptop-trusts-strangers-how-arp-spoofing-tricks-your-wi-fi-fc9)** — **5** 👍 · 0 💬
-* **[Post-Quantum Certificates Are 8x Bigger. Here's What Breaks.](https://dev.to/dr_delta234/post-quantum-certificates-are-8x-bigger-heres-what-breaks-51pp)** — **1** 👍 · 10 💬
+* **[DEV.to feels human, while LinkedIn feels like a robot town.](https://dev.to/thethirdcup/devto-feels-human-while-linkedin-feels-like-a-robot-town-2675)** — **135** 👍 · 130 💬
+* **[HSTS and the certificate expiry you can't click past](https://dev.to/xdsai/hsts-and-the-certificate-expiry-you-cant-click-past-3cpf)** — **1** 👍 · 1 💬
+* **[Hardening IP Cameras, NVRs and Access Controllers: A Practical Checklist for Building Projects](https://dev.to/sardsolution/hardening-ip-cameras-nvrs-and-access-controllers-a-practical-checklist-for-building-projects-5g84)** — **0** 👍 · 1 💬
 
-<!-- Log-ID: 2026-12-29T04:34:01.072971+00:00 -->
+<!-- Log-ID: 2026-12-29T20:38:57.289468+00:00 -->
