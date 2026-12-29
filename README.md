@@ -5,7 +5,7 @@
 ### 🛠️ Built with:
 <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg'></code>
 
-📅 **Last Update:** 2026-12-29 20:38 (UTC)
+📅 **Last Update:** 2026-12-29 22:57 (UTC)
 
 ---
 
@@ -13,7 +13,7 @@
 
 * **[Vibe Code 3D Apps That Compile: A three.js API in Java](https://dev.to/codenameone/vibe-code-3d-apps-that-compile-a-threejs-api-in-java-497a)** — **5** 👍 · 1 💬
 * **[Our long-lived headless Chrome kept degrading. We had four leaks and one bad fix](https://dev.to/pedro_switchpdf/our-long-lived-headless-chrome-kept-degrading-we-had-four-leaks-and-one-bad-fix-2efo)** — **0** 👍 · 2 💬
-* **[Log4j createOnDemand not working? What each file appender really does](https://dev.to/ramanathan/log4j-createondemand-not-working-what-each-file-appender-really-does-kjm)** — **0** 👍 · 1 💬
+* **[Rate Limiting Spring Boot APIs Across Pods with Redis and Bucket4j](https://dev.to/cratesium/rate-limiting-spring-boot-apis-with-redis-and-bucket4j-across-every-pod-4bho)** — **0** 👍 · 1 💬
 
 ## 🔖 Top Keycloak
 
@@ -24,8 +24,8 @@
 ## 🔖 Top Devops
 
 * **[🌐 THE UNITED NATIONS OF DEVELOPERS HAS BEEN ESTABLISHED.](https://dev.to/united-nations/the-united-nations-of-developers-has-been-established-3ka3)** — **42** 👍 · 43 💬
-* **[CI/CD is underrated](https://dev.to/thomasbnt/cicd-is-underrated-40j9)** — **24** 👍 · 10 💬
-* **[My AI agent said it cleared two queues. It never made the call.](https://dev.to/aws-builders/my-ai-agent-said-it-cleared-two-queues-it-never-made-the-call-5bg)** — **12** 👍 · 9 💬
+* **[CI/CD is underrated](https://dev.to/thomasbnt/cicd-is-underrated-40j9)** — **25** 👍 · 10 💬
+* **[OpenAI's researchers couldn't say what their own AI agents decided](https://dev.to/ndcodes/openais-researchers-couldnt-say-what-their-own-ai-agents-decided-116g)** — **17** 👍 · 2 💬
 
 ## 🔖 Top Networking
 
@@ -33,4 +33,4 @@
 * **[HSTS and the certificate expiry you can't click past](https://dev.to/xdsai/hsts-and-the-certificate-expiry-you-cant-click-past-3cpf)** — **1** 👍 · 1 💬
 * **[Hardening IP Cameras, NVRs and Access Controllers: A Practical Checklist for Building Projects](https://dev.to/sardsolution/hardening-ip-cameras-nvrs-and-access-controllers-a-practical-checklist-for-building-projects-5g84)** — **0** 👍 · 1 💬
 
-<!-- Log-ID: 2026-12-29T20:38:57.289468+00:00 -->
+<!-- Log-ID: 2026-12-29T22:57:04.425367+00:00 -->
