@@ -5,7 +5,7 @@
 ### 🛠️ Built with:
 <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg'></code>
 
-📅 **Last Update:** 2026-12-28 23:13 (UTC)
+📅 **Last Update:** 2026-12-29 01:23 (UTC)
 
 ---
 
@@ -23,14 +23,14 @@
 
 ## 🔖 Top Devops
 
-* **[The Script That Overwrote the Report It Was Guarding](https://dev.to/debashish_ghosal/the-script-that-overwrote-the-report-it-was-guarding-4md)** — **18** 👍 · 3 💬
 * **[What happens when you resize a running DigitalOcean Droplet](https://dev.to/alexgeorgiev17/what-happens-when-you-resize-a-running-digitalocean-droplet-1jon)** — **7** 👍 · 1 💬
-* **[I indexed 1,846 VPS plans, 570 GPU routes, and 512 LLM APIs. Here are the actual 2026 price floors.](https://dev.to/offersninja/i-indexed-1846-vps-plans-570-gpu-routes-and-512-llm-apis-here-are-the-actual-2026-price-floors-ce2)** — **1** 👍 · 0 💬
+* **[How we catch disguised proxies on shared containers with Mistral (0% false positives, $0.0014/review)](https://dev.to/giorebil/how-we-catch-disguised-proxies-on-shared-containers-with-mistral-0-false-positives-22bh)** — **0** 👍 · 3 💬
+* **[macOS Listed My Driver Extension as Activated and Enabled. It Had Failed to Start.](https://dev.to/hexisteme/macos-listed-my-driver-extension-as-activated-and-enabled-it-had-failed-to-start-4gfe)** — **0** 👍 · 1 💬
 
 ## 🔖 Top Networking
 
-* **[DEV.to feels human, while LinkedIn feels like a robot town.](https://dev.to/thethirdcup/devto-feels-human-while-linkedin-feels-like-a-robot-town-2675)** — **112** 👍 · 101 💬
+* **[DEV.to feels human, while LinkedIn feels like a robot town.](https://dev.to/thethirdcup/devto-feels-human-while-linkedin-feels-like-a-robot-town-2675)** — **117** 👍 · 106 💬
 * **[Sometimes, the best learning resource is another curious person.](https://dev.to/embedded/sometimes-the-best-learning-resource-is-another-curious-person-3g0h)** — **50** 👍 · 18 💬
 * **[Your Laptop Trusts Strangers: How ARP Spoofing Tricks Your Wi-Fi](https://dev.to/sharma07/your-laptop-trusts-strangers-how-arp-spoofing-tricks-your-wi-fi-fc9)** — **5** 👍 · 0 💬
 
-<!-- Log-ID: 2026-12-28T23:13:00.765224+00:00 -->
+<!-- Log-ID: 2026-12-29T01:23:05.115265+00:00 -->
