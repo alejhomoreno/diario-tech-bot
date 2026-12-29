@@ -5,15 +5,15 @@
 ### 🛠️ Built with:
 <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg'></code>
 
-📅 **Last Update:** 2026-12-29 01:23 (UTC)
+📅 **Last Update:** 2026-12-29 04:34 (UTC)
 
 ---
 
 ## 🔖 Top Java
 
+* **[Understanding Variables in Java: Instance, Static and Local Variables](https://dev.to/mukesh_tech_46/understanding-variables-in-java-instance-static-and-local-variables-54le)** — **5** 👍 · 1 💬
 * **[Evaluating Open-Source AI Data Extraction: Schema-Driven Extraction, VLMs and Multi-Page Business Tables](https://dev.to/lyraethyx/evaluating-open-source-ai-data-extraction-schema-driven-extraction-vlms-and-multi-page-business-4ebl)** — **4** 👍 · 0 💬
-* **[Building an Authorization Layer for AI Agent Actions with Spring Boot](https://dev.to/ashwin-giridharan/building-an-authorization-layer-for-ai-agent-actions-with-spring-boot-a)** — **0** 👍 · 1 💬
-* **[My APK worked, Google Play said no: fixing 16 KB page size with libVLC](https://dev.to/notifyhub/my-apk-worked-google-play-said-no-fixing-16-kb-page-size-with-libvlc-1gb7)** — **0** 👍 · 1 💬
+* **[Scaling Spring Boot on ECS with a Shared PostgreSQL Database: Patterns for Safe Concurrency](https://dev.to/lotusteksolution/scaling-spring-boot-on-ecs-with-a-shared-postgresql-database-patterns-for-safe-concurrency-5gbp)** — **0** 👍 · 1 💬
 
 ## 🔖 Top Keycloak
 
@@ -23,14 +23,14 @@
 
 ## 🔖 Top Devops
 
-* **[What happens when you resize a running DigitalOcean Droplet](https://dev.to/alexgeorgiev17/what-happens-when-you-resize-a-running-digitalocean-droplet-1jon)** — **7** 👍 · 1 💬
+* **[Claude Code's Bash(sed *) allow rule ran xargs sed on 2.1.346 and refuses it on 2.1.357. Our own script still got through](https://dev.to/rulestack/claude-codes-bashsed-allow-rule-ran-xargs-sed-on-21346-and-refuses-it-on-21357-our-own-32ab)** — **2** 👍 · 0 💬
 * **[How we catch disguised proxies on shared containers with Mistral (0% false positives, $0.0014/review)](https://dev.to/giorebil/how-we-catch-disguised-proxies-on-shared-containers-with-mistral-0-false-positives-22bh)** — **0** 👍 · 3 💬
-* **[macOS Listed My Driver Extension as Activated and Enabled. It Had Failed to Start.](https://dev.to/hexisteme/macos-listed-my-driver-extension-as-activated-and-enabled-it-had-failed-to-start-4gfe)** — **0** 👍 · 1 💬
+* **[One 100M-Request API, Three Bills: $33.40 on Workers, $179.80 on Lambda](https://dev.to/kartalioai/one-100m-request-api-three-bills-3340-on-workers-17980-on-lambda-48g5)** — **0** 👍 · 1 💬
 
 ## 🔖 Top Networking
 
-* **[DEV.to feels human, while LinkedIn feels like a robot town.](https://dev.to/thethirdcup/devto-feels-human-while-linkedin-feels-like-a-robot-town-2675)** — **117** 👍 · 106 💬
-* **[Sometimes, the best learning resource is another curious person.](https://dev.to/embedded/sometimes-the-best-learning-resource-is-another-curious-person-3g0h)** — **50** 👍 · 18 💬
+* **[DEV.to feels human, while LinkedIn feels like a robot town.](https://dev.to/thethirdcup/devto-feels-human-while-linkedin-feels-like-a-robot-town-2675)** — **118** 👍 · 113 💬
 * **[Your Laptop Trusts Strangers: How ARP Spoofing Tricks Your Wi-Fi](https://dev.to/sharma07/your-laptop-trusts-strangers-how-arp-spoofing-tricks-your-wi-fi-fc9)** — **5** 👍 · 0 💬
+* **[Post-Quantum Certificates Are 8x Bigger. Here's What Breaks.](https://dev.to/dr_delta234/post-quantum-certificates-are-8x-bigger-heres-what-breaks-51pp)** — **1** 👍 · 10 💬
 
-<!-- Log-ID: 2026-12-29T01:23:05.115265+00:00 -->
+<!-- Log-ID: 2026-12-29T04:34:01.072971+00:00 -->
