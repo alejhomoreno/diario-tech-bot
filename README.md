@@ -5,15 +5,15 @@
 ### 🛠️ Built with:
 <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg'></code>
 
-📅 **Last Update:** 2026-12-30 03:15 (UTC)
+📅 **Last Update:** 2026-12-30 23:34 (UTC)
 
 ---
 
 ## 🔖 Top Java
 
-* **[Vibe Code 3D Apps That Compile: A three.js API in Java](https://dev.to/codenameone/vibe-code-3d-apps-that-compile-a-threejs-api-in-java-497a)** — **5** 👍 · 1 💬
-* **[dbapi v2.0.0: Write SQL & Scripts in the Browser, Publish HTTP APIs & MCP Tools (Spring Boot 4 + Java 21)](https://dev.to/crayonhua/dbapi-v200-write-sql-scripts-in-the-browser-publish-http-apis-mcp-tools-spring-boot-4--3mc5)** — **0** 👍 · 0 💬
-* **[From plain JWTs to rotating refresh tokens](https://dev.to/isai7eja/from-plain-jwts-to-rotating-refresh-tokens-3bp8)** — **0** 👍 · 0 💬
+* **[Your Own Support Chat, in the App and on the Web](https://dev.to/codenameone/your-own-support-chat-in-the-app-and-on-the-web-3a6n)** — **5** 👍 · 1 💬
+* **[CVE-2026-97395: When an Iceberg Table Property Redirected Apache Polaris's Server-Side FileIO](https://dev.to/vigneshio/cve-2026-97395-when-an-iceberg-table-property-redirected-apache-polariss-server-side-fileio-473g)** — **1** 👍 · 0 💬
+* **[Designing Transaction Boundaries Around Irreversible External](https://dev.to/czetsuya/designing-transaction-boundaries-around-irreversible-external-1aeg)** — **0** 👍 · 1 💬
 
 ## 🔖 Top Keycloak
 
@@ -23,14 +23,14 @@
 
 ## 🔖 Top Devops
 
-* **[🌐 THE UNITED NATIONS OF DEVELOPERS HAS BEEN ESTABLISHED.](https://dev.to/united-nations/the-united-nations-of-developers-has-been-established-3ka3)** — **42** 👍 · 46 💬
-* **[OpenAI's researchers couldn't say what their own AI agents decided](https://dev.to/ndcodes/openais-researchers-couldnt-say-what-their-own-ai-agents-decided-116g)** — **30** 👍 · 7 💬
-* **[CI/CD is underrated](https://dev.to/thomasbnt/cicd-is-underrated-40j9)** — **27** 👍 · 14 💬
+* **[OpenAI's researchers couldn't say what their own AI agents decided](https://dev.to/ndcodes/openais-researchers-couldnt-say-what-their-own-ai-agents-decided-116g)** — **54** 👍 · 38 💬
+* **[CI/CD is underrated](https://dev.to/thomasbnt/cicd-is-underrated-40j9)** — **44** 👍 · 46 💬
+* **[My AI agent said it cleared two queues. It never made the call.](https://dev.to/aws-builders/my-ai-agent-said-it-cleared-two-queues-it-never-made-the-call-5bg)** — **38** 👍 · 43 💬
 
 ## 🔖 Top Networking
 
-* **[DEV.to feels human, while LinkedIn feels like a robot town.](https://dev.to/thethirdcup/devto-feels-human-while-linkedin-feels-like-a-robot-town-2675)** — **140** 👍 · 134 💬
-* **[Hardening IP Cameras, NVRs and Access Controllers: A Practical Checklist for Building Projects](https://dev.to/sardsolution/hardening-ip-cameras-nvrs-and-access-controllers-a-practical-checklist-for-building-projects-5g84)** — **0** 👍 · 1 💬
-* **[Ping Says Alive, Users Say Dead: Catching Silent UDP/QUIC Drops and MTU Blackholes in One Zero-Dependency Python Command](https://dev.to/brigadirfound/ping-says-alive-users-say-dead-catching-silent-udpquic-drops-and-mtu-blackholes-in-one-2fj2)** — **0** 👍 · 1 💬
+* **[DEV.to feels human, while LinkedIn feels like a robot town.](https://dev.to/thethirdcup/devto-feels-human-while-linkedin-feels-like-a-robot-town-2675)** — **160** 👍 · 150 💬
+* **[Your Browser Doesn't Know Where Google Is. It Asks a Phone Book That Can Lie.](https://dev.to/sharma07/your-browser-doesnt-know-where-google-is-it-asks-a-phone-book-that-can-lie-ib5)** — **5** 👍 · 0 💬
+* **[The fiber loopback test: can this port talk to itself?](https://dev.to/dheerajramasahayam/the-fiber-loopback-test-can-this-port-talk-to-itself-24ge)** — **5** 👍 · 0 💬
 
-<!-- Log-ID: 2026-12-30T03:15:38.727673+00:00 -->
+<!-- Log-ID: 2026-12-30T23:34:53.505078+00:00 -->
