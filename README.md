@@ -5,15 +5,15 @@
 ### 🛠️ Built with:
 <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg'></code>
 
-📅 **Last Update:** 2026-12-31 03:26 (UTC)
+📅 **Last Update:** 2026-12-31 20:25 (UTC)
 
 ---
 
 ## 🔖 Top Java
 
-* **[Your Own Support Chat, in the App and on the Web](https://dev.to/codenameone/your-own-support-chat-in-the-app-and-on-the-web-3a6n)** — **5** 👍 · 2 💬
-* **[CVE-2026-97395: When an Iceberg Table Property Redirected Apache Polaris's Server-Side FileIO](https://dev.to/vigneshio/cve-2026-97395-when-an-iceberg-table-property-redirected-apache-polariss-server-side-fileio-473g)** — **1** 👍 · 0 💬
-* **[LogMind AI: Building a Multimodal Expense Automation Platform with Java, Spring AI, MCP, and Groq](https://dev.to/sumitk25/logmind-ai-building-a-multimodal-expense-automation-platform-with-java-spring-ai-mcp-and-groq-34ik)** — **0** 👍 · 1 💬
+* **[Why Schema Validation Isn’t Enough: Catching “Silent Success” Bugs with TypeScript and Spring Boot](https://dev.to/gaurav101/why-schema-validation-isnt-enough-catching-silent-success-bugs-with-typescript-and-spring-boot-35jn)** — **1** 👍 · 2 💬
+* **[Spring Boot @Profile, @PropertySource: Why Prod Sends No Email](https://dev.to/lotusteksolution/spring-boot-profile-propertysource-why-prod-sends-no-email-2pb7)** — **1** 👍 · 1 💬
+* **[5 date bugs that hide until New Year](https://dev.to/spran1/5-date-bugs-that-hide-until-new-year-10jb)** — **1** 👍 · 0 💬
 
 ## 🔖 Top Keycloak
 
@@ -23,14 +23,14 @@
 
 ## 🔖 Top Devops
 
-* **[OpenAI's researchers couldn't say what their own AI agents decided](https://dev.to/ndcodes/openais-researchers-couldnt-say-what-their-own-ai-agents-decided-116g)** — **54** 👍 · 38 💬
-* **[CI/CD is underrated](https://dev.to/thomasbnt/cicd-is-underrated-40j9)** — **50** 👍 · 51 💬
-* **[My AI agent said it cleared two queues. It never made the call.](https://dev.to/aws-builders/my-ai-agent-said-it-cleared-two-queues-it-never-made-the-call-5bg)** — **40** 👍 · 47 💬
+* **[CI/CD is underrated](https://dev.to/thomasbnt/cicd-is-underrated-40j9)** — **90** 👍 · 67 💬
+* **[AI Agents: My Recap of 2026 and an Outlook to 2027](https://dev.to/expecho/ai-agents-my-recap-of-2026-and-an-outlook-to-2027-42mk)** — **7** 👍 · 4 💬
+* **[What my systemd timer does that my cron job didn't](https://dev.to/alexgeorgiev17/what-my-systemd-timer-does-that-my-cron-job-didnt-52k6)** — **6** 👍 · 1 💬
 
 ## 🔖 Top Networking
 
-* **[DEV.to feels human, while LinkedIn feels like a robot town.](https://dev.to/thethirdcup/devto-feels-human-while-linkedin-feels-like-a-robot-town-2675)** — **161** 👍 · 152 💬
-* **[Your Browser Doesn't Know Where Google Is. It Asks a Phone Book That Can Lie.](https://dev.to/sharma07/your-browser-doesnt-know-where-google-is-it-asks-a-phone-book-that-can-lie-ib5)** — **10** 👍 · 0 💬
-* **[The fiber loopback test: can this port talk to itself?](https://dev.to/dheerajramasahayam/the-fiber-loopback-test-can-this-port-talk-to-itself-24ge)** — **5** 👍 · 0 💬
+* **[2027, if it goes the way I hope](https://dev.to/melnet/2027-if-it-goes-the-way-i-hope-cc7)** — **6** 👍 · 0 💬
+* **[Tracing a Packet Through EKS: Why Your Pod's Traffic Leaves on Two Different Network Interfaces](https://dev.to/monarene/tracing-a-packet-through-eks-why-your-pods-traffic-leaves-on-two-different-network-interfaces-5f7m)** — **2** 👍 · 3 💬
+* **[How the MMDB Format Works: What Makes IP Lookups Fast](https://dev.to/abdullah_afzal/how-the-mmdb-format-works-what-makes-ip-lookups-fast-ka4)** — **1** 👍 · 9 💬
 
-<!-- Log-ID: 2026-12-31T03:26:32.124596+00:00 -->
+<!-- Log-ID: 2026-12-31T20:25:48.854901+00:00 -->
