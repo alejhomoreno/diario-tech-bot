@@ -5,15 +5,15 @@
 ### 🛠️ Built with:
 <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg'></code>
 
-📅 **Last Update:** 2027-01-01 03:32 (UTC)
+📅 **Last Update:** 2027-01-01 20:41 (UTC)
 
 ---
 
 ## 🔖 Top Java
 
-* **[AI Built UIs That Don't Look AI Built](https://dev.to/codenameone/ai-built-uis-that-dont-look-ai-built-2lfa)** — **5** 👍 · 2 💬
+* **[AI Programming: Stable APIs Are the Starting Point, Not the End—A Review of "InfoQ Java Trends Report 2026"](https://dev.to/lincpa/ai-programming-stable-apis-are-the-starting-point-not-the-end-a-review-of-infoq-java-trends-jdn)** — **4** 👍 · 0 💬
+* **[I gave my Java app fewer CPUs. It got 40x faster.](https://dev.to/mossab_arektout/i-gave-my-java-app-fewer-cpus-it-got-40x-faster-585g)** — **2** 👍 · 2 💬
 * **[Spring Modulith: Split Your Monolith, Skip the Microservices](https://dev.to/lotusteksolution/spring-modulith-split-your-monolith-skip-the-microservices-2m0l)** — **1** 👍 · 2 💬
-* **[Spring Boot @Profile, @PropertySource: Why Prod Sends No Email](https://dev.to/lotusteksolution/spring-boot-profile-propertysource-why-prod-sends-no-email-2pb7)** — **1** 👍 · 1 💬
 
 ## 🔖 Top Keycloak
 
@@ -23,14 +23,14 @@
 
 ## 🔖 Top Devops
 
-* **[CI/CD is underrated](https://dev.to/thomasbnt/cicd-is-underrated-40j9)** — **97** 👍 · 71 💬
-* **[What my systemd timer does that my cron job didn't](https://dev.to/alexgeorgiev17/what-my-systemd-timer-does-that-my-cron-job-didnt-52k6)** — **6** 👍 · 2 💬
-* **[I Built a City to Explain My Job](https://dev.to/wamzii/my-portfolio-has-a-traffic-jam-2cgf)** — **2** 👍 · 3 💬
+* **[CI/CD is underrated](https://dev.to/thomasbnt/cicd-is-underrated-40j9)** — **113** 👍 · 72 💬
+* **[Stale Feature Flags: Seven Tills Took 10% Off. One Took It Personally](https://dev.to/thethirdcup/stale-feature-flags-seven-tills-took-10-off-one-took-it-personally-15gf)** — **34** 👍 · 17 💬
+* **[DevSecOps Full Course on AWS: The Plan, the Tools and a Safe Budget](https://dev.to/aws-builders/devsecops-full-course-on-aws-the-plan-the-tools-and-a-safe-budget-1c6p)** — **24** 👍 · 0 💬
 
 ## 🔖 Top Networking
 
-* **[2027, if it goes the way I hope](https://dev.to/melnet/2027-if-it-goes-the-way-i-hope-cc7)** — **6** 👍 · 0 💬
-* **[Tracing a Packet Through EKS: Why Your Pod's Traffic Leaves on Two Different Network Interfaces](https://dev.to/monarene/tracing-a-packet-through-eks-why-your-pods-traffic-leaves-on-two-different-network-interfaces-5f7m)** — **2** 👍 · 3 💬
-* **[How the MMDB Format Works: What Makes IP Lookups Fast](https://dev.to/abdullah_afzal/how-the-mmdb-format-works-what-makes-ip-lookups-fast-ka4)** — **1** 👍 · 9 💬
+* **[Is my Qubes torrent being used?](https://dev.to/melnet/is-my-qubes-torrent-being-used-56db)** — **2** 👍 · 0 💬
+* **[UDP Multicast Groups and Membership Joins: Filtering Packets by Group](https://dev.to/bar_dror_a3d32cb94b1/udp-multicast-groups-and-membership-joins-filtering-packets-by-group-54mg)** — **0** 👍 · 1 💬
+* **[My ISP flagged my home line as a sharing box. It was my own backup sync.](https://dev.to/mariosfong/my-isp-flagged-my-home-line-as-a-sharing-box-it-was-my-own-backup-sync-566k)** — **0** 👍 · 1 💬
 
-<!-- Log-ID: 2027-01-01T03:32:04.472801+00:00 -->
+<!-- Log-ID: 2027-01-01T20:41:23.684051+00:00 -->
