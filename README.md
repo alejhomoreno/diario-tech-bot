@@ -5,15 +5,15 @@
 ### 🛠️ Built with:
 <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg'></code>
 
-📅 **Last Update:** 2026-12-31 22:58 (UTC)
+📅 **Last Update:** 2027-01-01 03:32 (UTC)
 
 ---
 
 ## 🔖 Top Java
 
-* **[Why Schema Validation Isn’t Enough: Catching “Silent Success” Bugs with TypeScript and Spring Boot](https://dev.to/gaurav101/why-schema-validation-isnt-enough-catching-silent-success-bugs-with-typescript-and-spring-boot-35jn)** — **1** 👍 · 2 💬
+* **[AI Built UIs That Don't Look AI Built](https://dev.to/codenameone/ai-built-uis-that-dont-look-ai-built-2lfa)** — **5** 👍 · 2 💬
+* **[Spring Modulith: Split Your Monolith, Skip the Microservices](https://dev.to/lotusteksolution/spring-modulith-split-your-monolith-skip-the-microservices-2m0l)** — **1** 👍 · 2 💬
 * **[Spring Boot @Profile, @PropertySource: Why Prod Sends No Email](https://dev.to/lotusteksolution/spring-boot-profile-propertysource-why-prod-sends-no-email-2pb7)** — **1** 👍 · 1 💬
-* **[5 date bugs that hide until New Year](https://dev.to/spran1/5-date-bugs-that-hide-until-new-year-10jb)** — **1** 👍 · 0 💬
 
 ## 🔖 Top Keycloak
 
@@ -23,9 +23,9 @@
 
 ## 🔖 Top Devops
 
-* **[CI/CD is underrated](https://dev.to/thomasbnt/cicd-is-underrated-40j9)** — **90** 👍 · 67 💬
-* **[AI Agents: My Recap of 2026 and an Outlook to 2027](https://dev.to/expecho/ai-agents-my-recap-of-2026-and-an-outlook-to-2027-42mk)** — **7** 👍 · 4 💬
+* **[CI/CD is underrated](https://dev.to/thomasbnt/cicd-is-underrated-40j9)** — **97** 👍 · 71 💬
 * **[What my systemd timer does that my cron job didn't](https://dev.to/alexgeorgiev17/what-my-systemd-timer-does-that-my-cron-job-didnt-52k6)** — **6** 👍 · 2 💬
+* **[I Built a City to Explain My Job](https://dev.to/wamzii/my-portfolio-has-a-traffic-jam-2cgf)** — **2** 👍 · 3 💬
 
 ## 🔖 Top Networking
 
@@ -33,4 +33,4 @@
 * **[Tracing a Packet Through EKS: Why Your Pod's Traffic Leaves on Two Different Network Interfaces](https://dev.to/monarene/tracing-a-packet-through-eks-why-your-pods-traffic-leaves-on-two-different-network-interfaces-5f7m)** — **2** 👍 · 3 💬
 * **[How the MMDB Format Works: What Makes IP Lookups Fast](https://dev.to/abdullah_afzal/how-the-mmdb-format-works-what-makes-ip-lookups-fast-ka4)** — **1** 👍 · 9 💬
 
-<!-- Log-ID: 2026-12-31T22:58:21.852039+00:00 -->
+<!-- Log-ID: 2027-01-01T03:32:04.472801+00:00 -->
