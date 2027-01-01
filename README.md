@@ -5,7 +5,7 @@
 ### 🛠️ Built with:
 <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg'></code>
 
-📅 **Last Update:** 2027-01-01 20:41 (UTC)
+📅 **Last Update:** 2027-01-01 23:01 (UTC)
 
 ---
 
@@ -23,9 +23,9 @@
 
 ## 🔖 Top Devops
 
-* **[CI/CD is underrated](https://dev.to/thomasbnt/cicd-is-underrated-40j9)** — **113** 👍 · 72 💬
-* **[Stale Feature Flags: Seven Tills Took 10% Off. One Took It Personally](https://dev.to/thethirdcup/stale-feature-flags-seven-tills-took-10-off-one-took-it-personally-15gf)** — **34** 👍 · 17 💬
-* **[DevSecOps Full Course on AWS: The Plan, the Tools and a Safe Budget](https://dev.to/aws-builders/devsecops-full-course-on-aws-the-plan-the-tools-and-a-safe-budget-1c6p)** — **24** 👍 · 0 💬
+* **[CI/CD is underrated](https://dev.to/thomasbnt/cicd-is-underrated-40j9)** — **114** 👍 · 72 💬
+* **[Stale Feature Flags: Seven Tills Took 10% Off. One Took It Personally](https://dev.to/thethirdcup/stale-feature-flags-seven-tills-took-10-off-one-took-it-personally-15gf)** — **38** 👍 · 20 💬
+* **[What If We Had to Set Aside Money to Decommission Software?](https://dev.to/mike_kunze/what-if-we-had-to-set-aside-money-to-decommission-software-3f45)** — **1** 👍 · 1 💬
 
 ## 🔖 Top Networking
 
@@ -33,4 +33,4 @@
 * **[UDP Multicast Groups and Membership Joins: Filtering Packets by Group](https://dev.to/bar_dror_a3d32cb94b1/udp-multicast-groups-and-membership-joins-filtering-packets-by-group-54mg)** — **0** 👍 · 1 💬
 * **[My ISP flagged my home line as a sharing box. It was my own backup sync.](https://dev.to/mariosfong/my-isp-flagged-my-home-line-as-a-sharing-box-it-was-my-own-backup-sync-566k)** — **0** 👍 · 1 💬
 
-<!-- Log-ID: 2027-01-01T20:41:23.684051+00:00 -->
+<!-- Log-ID: 2027-01-01T23:01:02.906237+00:00 -->
