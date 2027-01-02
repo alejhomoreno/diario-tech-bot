@@ -5,7 +5,7 @@
 ### 🛠️ Built with:
 <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg'></code> <code><img height='30' src='https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg'></code>
 
-📅 **Last Update:** 2027-01-01 23:01 (UTC)
+📅 **Last Update:** 2027-01-02 03:05 (UTC)
 
 ---
 
@@ -18,19 +18,19 @@
 ## 🔖 Top Keycloak
 
 * **[Deploying Keycloak — Open-Source Identity and Access Management](https://dev.to/vultr/deploying-keycloak-open-source-identity-and-access-management-3mi2)** — **5** 👍 · 0 💬
-* **[Adding SSE Live Updates Logged Out Users With Multiple Tabs: Fixing the Refresh Token Race](https://dev.to/nazrinsuleymanli/adding-sse-live-updates-logged-out-users-with-multiple-tabs-fixing-the-refresh-token-race-5om)** — **0** 👍 · 2 💬
 * **[Keycloak 27 is due in March: what goes away, and how to spot it on your 26.8](https://dev.to/julesrobineau/keycloak-27-is-due-in-march-what-goes-away-and-how-to-spot-it-on-your-268-38bl)** — **0** 👍 · 1 💬
+* **[Build a Custom Keycloak Authentication Flow](https://dev.to/xgp/build-a-custom-keycloak-authentication-flow-2gh8)** — **0** 👍 · 0 💬
 
 ## 🔖 Top Devops
 
-* **[CI/CD is underrated](https://dev.to/thomasbnt/cicd-is-underrated-40j9)** — **114** 👍 · 72 💬
-* **[Stale Feature Flags: Seven Tills Took 10% Off. One Took It Personally](https://dev.to/thethirdcup/stale-feature-flags-seven-tills-took-10-off-one-took-it-personally-15gf)** — **38** 👍 · 20 💬
-* **[What If We Had to Set Aside Money to Decommission Software?](https://dev.to/mike_kunze/what-if-we-had-to-set-aside-money-to-decommission-software-3f45)** — **1** 👍 · 1 💬
+* **[CI/CD is underrated](https://dev.to/thomasbnt/cicd-is-underrated-40j9)** — **116** 👍 · 73 💬
+* **[Stale Feature Flags: Seven Tills Took 10% Off. One Took It Personally](https://dev.to/thethirdcup/stale-feature-flags-seven-tills-took-10-off-one-took-it-personally-15gf)** — **40** 👍 · 21 💬
+* **[Why a Python wheel passes CI and hits Illegal instruction on older EC2 nodes](https://dev.to/clearlinetools/why-a-python-wheel-passes-ci-and-hits-illegal-instruction-on-older-ec2-nodes-3c2o)** — **1** 👍 · 5 💬
 
 ## 🔖 Top Networking
 
 * **[Is my Qubes torrent being used?](https://dev.to/melnet/is-my-qubes-torrent-being-used-56db)** — **2** 👍 · 0 💬
-* **[UDP Multicast Groups and Membership Joins: Filtering Packets by Group](https://dev.to/bar_dror_a3d32cb94b1/udp-multicast-groups-and-membership-joins-filtering-packets-by-group-54mg)** — **0** 👍 · 1 💬
-* **[My ISP flagged my home line as a sharing box. It was my own backup sync.](https://dev.to/mariosfong/my-isp-flagged-my-home-line-as-a-sharing-box-it-was-my-own-backup-sync-566k)** — **0** 👍 · 1 💬
+* **[Tree-Sitter Dependency Graphs for TS, TSX, and Rust PRs](https://dev.to/anvilci/tree-sitter-dependency-graphs-for-ts-tsx-and-rust-prs-3cbn)** — **0** 👍 · 1 💬
+* **[sysctl Tuning That Actually Matters: File Descriptors, Backlog Queues and Kernel Limits](https://dev.to/sovrab/sysctl-tuning-that-actually-matters-file-descriptors-backlog-queues-and-kernel-limits-1444)** — **0** 👍 · 1 💬
 
-<!-- Log-ID: 2027-01-01T23:01:02.906237+00:00 -->
+<!-- Log-ID: 2027-01-02T03:05:50.972980+00:00 -->
